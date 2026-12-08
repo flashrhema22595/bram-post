@@ -1,0 +1,63 @@
+{
+  "dyk_instagram": {
+    "brand": "Did You Know Daily",
+    "platform": "instagram",
+    "enabled": true,
+    "token_secret": "IG_DYK_TOKEN"
+  },
+  "dyk_facebook": {
+    "brand": "Did You Know Daily",
+    "platform": "facebook",
+    "enabled": false,
+    "page_id": "PUT_PAGE_ID_HERE",
+    "token_secret": "FB_DYK_PAGE_TOKEN"
+  },
+  "dyk_tiktok": {
+    "brand": "Did You Know Daily",
+    "platform": "tiktok",
+    "enabled": false,
+    "token_secret": "TT_DYK_TOKEN"
+  },
+  "dyk_youtube": {
+    "brand": "Did You Know Daily",
+    "platform": "youtube",
+    "enabled": false,
+    "token_secret": "YT_DYK_TOKEN"
+  },
+  "dyk_x": {
+    "brand": "Did You Know Daily",
+    "platform": "x",
+    "enabled": false,
+    "token_secret": "X_DYK_TOKEN"
+  },
+  "bramshop_instagram": {
+    "brand": "BramShop",
+    "platform": "instagram",
+    "enabled": true,
+    "token_secret": "IG_BRAMSHOP_TOKEN"
+  },
+  "bramshop_tiktok": {
+    "brand": "BramShop",
+    "platform": "tiktok",
+    "enabled": false,
+    "token_secret": "TT_BRAMSHOP_TOKEN"
+  },
+  "bet_instagram": {
+    "brand": "Bright Explains TV",
+    "platform": "instagram",
+    "enabled": true,
+    "token_secret": "IG_BET_TOKEN"
+  },
+  "bet_tiktok": {
+    "brand": "Bright Explains TV",
+    "platform": "tiktok",
+    "enabled": false,
+    "token_secret": "TT_BET_TOKEN"
+  },
+  "bet_youtube": {
+    "brand": "Bright Explains TV",
+    "platform": "youtube",
+    "enabled": false,
+    "token_secret": "YT_BET_TOKEN"
+  }
+}
