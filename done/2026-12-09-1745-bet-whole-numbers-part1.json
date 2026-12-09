@@ -6,5 +6,14 @@
   "type": "long",
   "targets": [
     "bet_facebook"
-  ]
+  ],
+  "status": {
+    "bet_facebook": {
+      "state": "posted",
+      "attempts": 1,
+      "posted_at": "2026-12-09T17:02:22.671Z",
+      "id": "2100910673947718",
+      "url": "https://www.facebook.com/1117369528126098/videos/2100910673947718"
+    }
+  }
 }

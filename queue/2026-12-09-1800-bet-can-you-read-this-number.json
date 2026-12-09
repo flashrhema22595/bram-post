@@ -8,5 +8,33 @@
     "bet_instagram",
     "bet_tiktok",
     "bet_facebook"
-  ]
+  ],
+  "status": {
+    "bet_youtube": {
+      "state": "posted",
+      "attempts": 1,
+      "posted_at": "2026-12-09T17:02:25.081Z",
+      "id": "ePFAnxe6ypA",
+      "url": "https://youtube.com/shorts/ePFAnxe6ypA"
+    },
+    "bet_instagram": {
+      "state": "posted",
+      "attempts": 1,
+      "posted_at": "2026-12-09T17:03:26.398Z",
+      "id": "17897883006617192",
+      "url": "https://www.instagram.com/reel/DgvEc1cTlfs/"
+    },
+    "bet_tiktok": {
+      "state": "pending",
+      "attempts": 1,
+      "last_error": "TikTok login failed: Refresh token is invalid or expired."
+    },
+    "bet_facebook": {
+      "state": "posted",
+      "attempts": 1,
+      "posted_at": "2026-12-09T17:03:33.044Z",
+      "id": "1029263932899211",
+      "url": "https://www.facebook.com/reel/1029263932899211"
+    }
+  }
 }

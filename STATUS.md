@@ -1,14 +1,13 @@
 # BramPost status
 
-_Last updated: Wed 9 Dec, 17:43 (Lagos time)_
+_Last updated: Wed 9 Dec, 18:03 (Lagos time)_
 
 ✅ posted · ❌ failed · ⏳ waiting · ⏭️ skipped (account not switched on)
 
-## Coming up (26)
+## Coming up (25)
 | When (Lagos) | Post | Accounts | File |
 |---|---|---|---|
-| Wed 9 Dec, 17:45 | Place Value & Big Numbers Made Simple / Whole Numbers Part 1 | ⏳ bet_facebook | `2026-12-09-1745-bet-whole-numbers-part1.json` |
-| Wed 9 Dec, 18:00 | Can You Read This Number? 🤔 #shorts #maths | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-09-1800-bet-can-you-read-this-number.json` |
+| Wed 9 Dec, 18:00 | Can You Read This Number? 🤔 #shorts #maths | [✅ bet_youtube](https://youtube.com/shorts/ePFAnxe6ypA)<br>[✅ bet_instagram](https://www.instagram.com/reel/DgvEc1cTlfs/)<br>⏳ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/1029263932899211) | `2026-12-09-1800-bet-can-you-read-this-number.json` |
 | Thu 10 Dec, 16:00 | What Is a Computer? Data, Information & the IPO Cycle / Comp | ⏳ bet_youtube<br>⏳ bet_facebook | `2026-12-10-1600-bet-what-is-a-computer-part1.json` |
 | Thu 10 Dec, 18:00 | Adding Fractions: Stop Making This Mistake! #shorts #maths | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-10-1800-bet-adding-fractions.json` |
 | Fri 11 Dec, 16:00 | Electrical Energy & kWh Explained Simply (+ Shortcut) / Phys | ⏳ bet_facebook | `2026-12-11-1600-bet-electrical-energy-kwh-facebook.json` |
@@ -40,6 +39,7 @@ _No failures._ 🎉
 ## Recently finished
 | When (Lagos) | Post | Accounts | File |
 |---|---|---|---|
+| Wed 9 Dec, 17:45 | Place Value & Big Numbers Made Simple / Whole Numbers Part 1 | [✅ bet_facebook](https://www.facebook.com/1117369528126098/videos/2100910673947718) | `2026-12-09-1745-bet-whole-numbers-part1.json` |
 | Wed 9 Dec, 16:15 | BramPost test (will be deleted) | [✅ bet_instagram](https://www.instagram.com/reel/Dgu4okIA0SY/) | `2026-12-09-1615-bet-instagram-test.json` |
 | Wed 9 Dec, 13:45 | BramPost test #test | ✅ bet_tiktok | `2026-12-09-1345-bet-tiktok-test.json` |
 | Wed 9 Dec, 11:00 | BramPost test upload | [✅ bet_youtube](https://youtube.com/shorts/U4Ov067gqMA) | `2026-12-09-1100-bet-test.json` |
