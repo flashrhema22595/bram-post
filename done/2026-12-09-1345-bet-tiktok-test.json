@@ -1,0 +1,18 @@
+{
+  "publish_at": "2026-12-09T13:45:00+01:00",
+  "video": "media/2026-12-09-tiktok-test.mp4",
+  "caption": "BramPost test #test",
+  "targets": [
+    "bet_tiktok"
+  ],
+  "status": {
+    "bet_tiktok": {
+      "state": "posted",
+      "attempts": 1,
+      "posted_at": "2026-12-09T12:56:11.199Z",
+      "id": "v_inbox_file~v2.7717287203684255757",
+      "url": null,
+      "note": "Sent to TikTok inbox — open TikTok and tap the notification to post"
+    }
+  }
+}
