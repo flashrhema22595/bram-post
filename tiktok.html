@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BramPost — Connect TikTok</title><link rel="stylesheet" href="assets/style.css">
+<style>.btn{display:block;width:100%;padding:16px;margin:10px 0;border:0;border-radius:10px;background:#111;color:#fff;font-size:1.05rem;font-weight:700;text-align:center;text-decoration:none}
+.code{font:600 1rem ui-monospace,monospace;word-break:break-all;background:#f1f3f8;padding:14px;border-radius:8px}
+.ok{color:#15803d}.err{color:#b91c1c}</style></head><body>
+<header><div class="wrap"><a class="logo" href="index.html">Bram<span>Post</span></a>
+<nav><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav></div></header>
+<main><div class="wrap" id="app"><h1>Connect TikTok</h1><p>Loading…</p></div></main>
+<footer>BramPost by Bram Technologies</footer>
+<script>
+(async () => {
+  const app = document.getElementById('app');
+  const q = new URLSearchParams(location.search);
+  const cfg = await (await fetch('config.json', { cache: 'no-store' })).json();
+  const accounts = await (await fetch('accounts.json', { cache: 'no-store' })).json();
+
+  if (q.get('code')) {
+    const msg = `CONNECT TIKTOK ${q.get('state')} ${q.get('code')}`;
+    app.innerHTML = `<h1 class="ok">Almost done ✅</h1>
+      <p>Copy this and send it to Claude <b>straight away</b> (it expires in a few minutes):</p>
+      <div class="code" id="c"></div>
+      <button class="btn" id="copy">Copy</button>`;
+    document.getElementById('c').textContent = msg;
+    document.getElementById('copy').onclick = async () => {
+      try { await navigator.clipboard.writeText(msg); document.getElementById('copy').textContent = 'Copied ✓'; } catch {}
+    };
+    return;
+  }
+  if (q.get('error')) {
+    app.innerHTML = `<h1 class="err">TikTok said no</h1><p></p><a class="btn" href="tiktok.html">Try again</a>`;
+    app.querySelector('p').textContent = `${q.get('error')}: ${q.get('error_description') || ''}`;
+    return;
+  }
+  if (!cfg.tiktok_client_key) { app.innerHTML = '<h1>Not set up yet</h1><p>The TikTok client key has not been added to config.json.</p>'; return; }
+
+  app.innerHTML = '<h1>Connect TikTok</h1><p>Tap the account you want to connect, then log into <b>that</b> TikTok account.</p>';
+  for (const [key, a] of Object.entries(accounts)) {
+    if (a.platform !== 'tiktok') continue;
+    const url = 'https://www.tiktok.com/v2/auth/authorize/?' + new URLSearchParams({
+      client_key: cfg.tiktok_client_key, scope: 'user.info.basic,video.upload',
+      response_type: 'code', redirect_uri: cfg.tiktok_redirect_uri, state: key,
+    });
+    const b = document.createElement('a'); b.className = 'btn'; b.href = url; b.textContent = `Connect ${a.brand}`;
+    app.appendChild(b);
+  }
+})();
+</script></body></html>

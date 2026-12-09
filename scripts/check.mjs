@@ -3,9 +3,10 @@ import { readJson, getToken } from './lib.mjs';
 import * as instagram from './platforms/instagram.mjs';
 import * as facebook from './platforms/facebook.mjs';
 import * as youtube from './platforms/youtube.mjs';
+import * as tiktok from './platforms/tiktok.mjs';
 import * as notReady from './platforms/not-ready.mjs';
 
-const PLATFORMS = { instagram, facebook, x: notReady, youtube, tiktok: notReady };
+const PLATFORMS = { instagram, facebook, x: notReady, youtube, tiktok };
 const cfg = readJson('config.json');
 const accounts = readJson('accounts.json');
 let bad = 0;
