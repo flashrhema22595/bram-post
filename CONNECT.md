@@ -1,11 +1,7 @@
 # Connect
 
-_2026-12-09T12:45:31.344Z_
+_2026-12-09T15:54:17.980Z_
 
-Status: CONNECTED
+Status: FAILED
 
-Account: bet_tiktok
-
-TikTok: bright explains Tv
-
-Scopes: user.info.basic,video.upload
+No Facebook Pages found for this login. Did you tick the Page when logging in?
