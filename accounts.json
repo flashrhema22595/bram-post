@@ -57,10 +57,9 @@
   "bet_facebook": {
     "brand": "Bright Explains TV",
     "platform": "facebook",
-    "enabled": false,
-    "page_id": "",
-    "token_secret": "FB_PAGE_TOKEN",
-    "note": "waiting for Page token"
+    "enabled": true,
+    "page_id": "1117369528126098",
+    "token_secret": "FB_PAGE_TOKEN"
   },
   "bet_tiktok": {
     "brand": "Bright Explains TV",
