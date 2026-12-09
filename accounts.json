@@ -54,7 +54,7 @@
   "bet_tiktok": {
     "brand": "Bright Explains TV",
     "platform": "tiktok",
-    "enabled": false,
+    "enabled": true,
     "token_secret": "TT_BET_TOKEN"
   },
   "bet_youtube": {
