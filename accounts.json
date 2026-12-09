@@ -23,7 +23,9 @@
     "brand": "Did You Know Daily",
     "platform": "youtube",
     "enabled": false,
-    "token_secret": "YT_DYK_TOKEN"
+    "token_secret": "YT_DYK_TOKEN",
+    "privacy": "private",
+    "category_id": "27"
   },
   "dyk_x": {
     "brand": "Did You Know Daily",
@@ -59,6 +61,9 @@
     "brand": "Bright Explains TV",
     "platform": "youtube",
     "enabled": false,
-    "token_secret": "YT_BET_TOKEN"
+    "token_secret": "YT_BET_TOKEN",
+    "privacy": "private",
+    "category_id": "27",
+    "note": "uploads private until first test passes"
   }
 }

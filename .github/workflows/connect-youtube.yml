@@ -1,0 +1,26 @@
+name: Connect YouTube
+on:
+  workflow_dispatch:
+    inputs:
+      account:
+        description: Which channel?
+        required: true
+        type: choice
+        options:
+          - bet_youtube
+          - dyk_youtube
+jobs:
+  connect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/connect-youtube.mjs
+        env:
+          ACCOUNT: ${{ inputs.account }}
+          ALL_SECRETS: ${{ toJSON(secrets) }}
+          GH_TOKEN: ${{ secrets.GH_PAT }}
+          GH_REPO: ${{ github.repository }}

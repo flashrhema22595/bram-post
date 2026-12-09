@@ -6,10 +6,11 @@ import fs from 'node:fs';
 import { readJson, writeJson, p, getToken, listJson, captionFor, lagosTime } from './lib.mjs';
 import * as instagram from './platforms/instagram.mjs';
 import * as facebook from './platforms/facebook.mjs';
+import * as youtube from './platforms/youtube.mjs';
 import * as notReady from './platforms/not-ready.mjs';
 import { writeStatus } from './status.mjs';
 
-const PLATFORMS = { instagram, facebook, x: notReady, youtube: notReady, tiktok: notReady };
+const PLATFORMS = { instagram, facebook, x: notReady, youtube, tiktok: notReady };
 const FINAL = new Set(['posted', 'failed', 'skipped']);
 
 const cfg = readJson('config.json');
