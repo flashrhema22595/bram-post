@@ -54,6 +54,14 @@
     "username": "brightexplains_tv",
     "via": "facebook"
   },
+  "bet_facebook": {
+    "brand": "Bright Explains TV",
+    "platform": "facebook",
+    "enabled": false,
+    "page_id": "",
+    "token_secret": "FB_PAGE_TOKEN",
+    "note": "waiting for Page token"
+  },
   "bet_tiktok": {
     "brand": "Bright Explains TV",
     "platform": "tiktok",

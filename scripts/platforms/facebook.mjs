@@ -2,8 +2,23 @@
 // Flow: start -> Meta fetches the video from our public URL -> finish (PUBLISHED).
 import { api } from '../lib.mjs';
 
-export async function publish({ account, token, videoUrl, caption, cfg }) {
+export async function publish({ account, token, videoUrl, caption, cfg, post }) {
   const v = cfg.graph_version;
+
+  // Long (horizontal / over 90s) videos go up as a normal Page video, not a Reel.
+  if (post?.type === 'long') {
+    const r = await api(`https://graph-video.facebook.com/${v}/${account.page_id}/videos`, {
+      method: 'POST',
+      body: new URLSearchParams({
+        file_url: videoUrl,
+        title: (post.title || '').slice(0, 255),
+        description: caption,
+        access_token: token,
+      }),
+    });
+    return { id: r.id, url: `https://www.facebook.com/${account.page_id}/videos/${r.id}` };
+  }
+
   const base = `https://graph.facebook.com/${v}/${account.page_id}/video_reels`;
 
   const start = await api(base, {
