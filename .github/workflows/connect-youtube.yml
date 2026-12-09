@@ -1,14 +1,19 @@
 name: Connect YouTube
 on:
+  push:
+    paths:
+      - 'connect/request.json'
   workflow_dispatch:
     inputs:
       account:
         description: Which channel?
-        required: true
+        required: false
         type: choice
         options:
           - bet_youtube
           - dyk_youtube
+permissions:
+  contents: write
 jobs:
   connect:
     runs-on: ubuntu-latest
