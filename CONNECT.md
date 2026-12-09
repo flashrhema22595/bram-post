@@ -1,9 +1,11 @@
 # Connect
 
-_2026-12-09T12:43:33.253Z_
+_2026-12-09T12:45:31.344Z_
 
-Status: FAILED
+Status: CONNECTED
 
 Account: bet_tiktok
 
-TikTok said: invalid_grant Authorization code is expired.
+TikTok: bright explains Tv
+
+Scopes: user.info.basic,video.upload
