@@ -1,11 +1,16 @@
 {
   "publish_at": "2026-12-14T16:00:00+01:00",
   "video": "media/2026-12-15-monohybrid-cross.mp4",
-  "title": "Monohybrid Cross & Punnett Square Made Simple (+ Shortcut) | Biology",
+  "title": "Monohybrid Cross & Punnett Square Made Simple (+ Shortcut) | Genetics",
   "caption": "Genetics made simple! Learn dominant and recessive genes, genotype vs phenotype, and how to solve a monohybrid cross with a Punnett square — plus a shortcut for the 3:1 ratio. Ages 14–17 | GCSE · IGCSE · WAEC · NECO · JAMB 🔔\n#biology #genetics #punnettsquare #gcse #waec #jamb #studytok",
   "targets": [
     "bet_youtube",
     "bet_instagram",
     "bet_tiktok"
-  ]
+  ],
+  "captions": {
+    "youtube": "Two tall parents can have a short child. Here's how 🧬 How to solve a monohybrid cross with a Punnett square: dominant and recessive genes, genotype vs phenotype, and the 3:1 ratio.\n\nChallenge: Tt × tt gives what ratio? Comment 👇\n\nWatch the full lessons on our channel and subscribe 🔔 @BrightExplains_TV",
+    "instagram": "Two tall parents can have a short child. Here's how 🧬\n\nHow to solve a monohybrid cross with a Punnett square: dominant and recessive genes, genotype vs phenotype, and the 3:1 ratio.\n\n💾 Save this for revision. Challenge: Tt × tt gives what ratio? Comment 👇\n\n#genetics #biology #punnettsquare #studytok",
+    "tiktok": "Two tall parents can have a short child. Here's how 🧬 How to solve a monohybrid cross with a Punnett square: dominant and recessive genes, genotype vs phenotype, and the 3:1 ratio. Challenge: Tt × tt gives what ratio? Comment 👇 #genetics #biology #punnettsquare #studytok #learnontiktok"
+  }
 }

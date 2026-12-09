@@ -1,11 +1,16 @@
 {
   "publish_at": "2026-12-17T16:00:00+01:00",
   "video": "media/2026-12-18-binary-case2.mp4",
-  "title": "Decimal to Binary (Base 10 → Base 2) + Shortcut | Number Bases",
+  "title": "How to Convert Decimal to Binary (Base 10 to Base 2) + Shortcut",
   "caption": "Convert decimal to binary step by step: 45 = ?₂ using repeated division — remainders beside the answer, then read UP ⬆️ Plus a shortcut for objective questions 🔔\n#maths #binary #numberbases #computerscience #gcse #waec #studytok",
   "targets": [
     "bet_youtube",
     "bet_instagram",
     "bet_tiktok"
-  ]
+  ],
+  "captions": {
+    "youtube": "Turn 45 into binary in under 2 minutes ⏱️ How to convert decimal (base 10) to binary (base 2) by repeated division, plus a shortcut for objective questions.\n\nChallenge: convert 38 to base 2. Comment 👇\n\nWatch the full lessons on our channel and subscribe 🔔 @BrightExplains_TV",
+    "instagram": "Turn 45 into binary in under 2 minutes ⏱️\n\nHow to convert decimal (base 10) to binary (base 2) by repeated division, plus a shortcut for objective questions.\n\n💾 Save this for revision. Challenge: convert 38 to base 2. Comment 👇\n\n#binary #numberbases #maths #studytok",
+    "tiktok": "Turn 45 into binary in under 2 minutes ⏱️ How to convert decimal (base 10) to binary (base 2) by repeated division, plus a shortcut for objective questions. Challenge: convert 38 to base 2. Comment 👇 #binary #numberbases #maths #studytok #learnontiktok"
+  }
 }

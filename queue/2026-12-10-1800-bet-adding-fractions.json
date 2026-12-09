@@ -1,12 +1,18 @@
 {
   "publish_at": "2026-12-10T18:00:00+01:00",
   "video": "media/2026-12-11-adding-fractions.mp4",
-  "title": "Adding Fractions: Stop Making This Mistake! #shorts #maths",
+  "title": "How to Add Fractions with Different Denominators (Easy Method)",
   "caption": "½ + ⅓ is NOT 2/5 ❌ Here's the right way to add fractions, step by step ✅ Challenge: ⅔ + ¼ = ? Comment your answer 👇 Follow for more!\n#maths #fractions #mathstricks #gcse #waec #studytok #learnontiktok",
   "targets": [
     "bet_youtube",
     "bet_instagram",
     "bet_tiktok",
     "bet_facebook"
-  ]
+  ],
+  "captions": {
+    "youtube": "½ + ⅓ is NOT 2/5 ❌ How to add fractions with different denominators, step by step, using the LCM.\n\nChallenge: ⅔ + ¼ = ? Comment your answer 👇\n\nWatch the full lessons on our channel and subscribe 🔔 @BrightExplains_TV",
+    "instagram": "½ + ⅓ is NOT 2/5 ❌\n\nHow to add fractions with different denominators, step by step, using the LCM.\n\n💾 Save this for revision. Challenge: ⅔ + ¼ = ? Comment your answer 👇\n\n#fractions #mathstricks #maths #studytok",
+    "tiktok": "½ + ⅓ is NOT 2/5 ❌ How to add fractions with different denominators, step by step, using the LCM. Challenge: ⅔ + ¼ = ? Comment your answer 👇 #fractions #mathstricks #maths #studytok #learnontiktok",
+    "facebook": "½ + ⅓ is NOT 2/5 ❌\n\nHow to add fractions with different denominators, step by step, using the LCM.\n\n👉 Challenge: ⅔ + ¼ = ? Comment your answer 👇\n\nShare this with a student who needs it.\n\nFollow Bright Explains TV for simple Maths, Physics, Chemistry, Biology & Computer lessons for ages 10–18 (GCSE, IGCSE, WAEC, NECO, JAMB, BECE).\n\n#Maths #Fractions"
+  }
 }

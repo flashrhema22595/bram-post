@@ -1,10 +1,13 @@
 {
   "publish_at": "2026-12-16T16:00:00+01:00",
   "video": "media/2026-12-17-binary-case1.mp4",
-  "title": "Binary to Decimal (Base 2 → Base 10) + Shortcut | Number Bases",
+  "title": "How to Convert Binary to Decimal (Base 2 to Base 10) + Shortcut",
   "caption": "Convert binary to decimal step by step: 1110₂ = ? and 11010₂ = ? Plus a fast shortcut for objective questions. Full lesson on YouTube: Bright Explains TV 🔔\n#maths #binary #numberbases #computerscience #gcse #waec #studytok",
   "type": "long",
   "targets": [
     "bet_facebook"
-  ]
+  ],
+  "captions": {
+    "facebook": "1110 in binary = ? in base 10 🤔\n\nHow to convert binary (base 2) to decimal (base 10) step by step, plus a fast shortcut for objective questions.\n\n👉 Challenge: convert 11010₂ to base 10. Comment 👇\n\nShare this with a student who needs it.\n\nFollow Bright Explains TV for simple Maths, Physics, Chemistry, Biology & Computer lessons for ages 10–18 (GCSE, IGCSE, WAEC, NECO, JAMB, BECE).\n\n#Maths #Binary"
+  }
 }

@@ -1,12 +1,18 @@
 {
   "publish_at": "2026-12-13T18:00:00+01:00",
   "video": "media/2026-12-14-bodmas.mp4",
-  "title": "BODMAS: 6 + 4 × 2 = ? Most People Get It Wrong #shorts #maths",
+  "title": "BODMAS: 6 + 4 × 2 = ? (Order of Operations Explained)",
   "caption": "Is it 20 or 14? 🤔 BODMAS explained — O means ORDERS (powers & roots), also called BIDMAS, BEDMAS or PEMDAS. Challenge: 10 − 2 × 3 + 4 = ? 👇 Follow for more!\n#maths #bodmas #pemdas #mathstricks #gcse #studytok #learnontiktok",
   "targets": [
     "bet_youtube",
     "bet_instagram",
     "bet_tiktok",
     "bet_facebook"
-  ]
+  ],
+  "captions": {
+    "youtube": "6 + 4 × 2 = 20 or 14? 🤔 Order of operations explained: BODMAS, BIDMAS, BEDMAS and PEMDAS, where O means orders (powers and roots).\n\nChallenge: 10 − 2 × 3 + 4 = ? Comment your answer 👇\n\nWatch the full lessons on our channel and subscribe 🔔 @BrightExplains_TV",
+    "instagram": "6 + 4 × 2 = 20 or 14? 🤔\n\nOrder of operations explained: BODMAS, BIDMAS, BEDMAS and PEMDAS, where O means orders (powers and roots).\n\n💾 Save this for revision. Challenge: 10 − 2 × 3 + 4 = ? Comment your answer 👇\n\n#bodmas #pemdas #maths #studytok",
+    "tiktok": "6 + 4 × 2 = 20 or 14? 🤔 Order of operations explained: BODMAS, BIDMAS, BEDMAS and PEMDAS, where O means orders (powers and roots). Challenge: 10 − 2 × 3 + 4 = ? Comment your answer 👇 #bodmas #pemdas #maths #studytok #learnontiktok",
+    "facebook": "6 + 4 × 2 = 20 or 14? 🤔\n\nOrder of operations explained: BODMAS, BIDMAS, BEDMAS and PEMDAS, where O means orders (powers and roots).\n\n👉 Challenge: 10 − 2 × 3 + 4 = ? Comment your answer 👇\n\nShare this with a student who needs it.\n\nFollow Bright Explains TV for simple Maths, Physics, Chemistry, Biology & Computer lessons for ages 10–18 (GCSE, IGCSE, WAEC, NECO, JAMB, BECE).\n\n#Maths #BODMAS"
+  }
 }

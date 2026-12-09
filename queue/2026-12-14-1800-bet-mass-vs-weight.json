@@ -1,12 +1,18 @@
 {
   "publish_at": "2026-12-14T18:00:00+01:00",
   "video": "media/2026-12-15-mass-vs-weight.mp4",
-  "title": "Mass vs Weight: Your Weight Is NOT 60 kg! #shorts #physics",
+  "title": "Mass vs Weight: What Is the Difference? (60 kg = 600 N)",
   "caption": "Your mass is 60 kg but your weight is 600 N 🤯 Learn the difference and why you'd weigh less on the Moon. Challenge: what is the weight of a 45 kg student? 👇 Follow for more!\n#physics #massvsweight #gcse #waec #studytok #learnontiktok",
   "targets": [
     "bet_youtube",
     "bet_instagram",
     "bet_tiktok",
     "bet_facebook"
-  ]
+  ],
+  "captions": {
+    "youtube": "Your weight is NOT 60 kg 🤯 The difference between mass and weight, and how to calculate weight with W = mg.\n\nChallenge: what is the weight of a 45 kg student? (g = 10 N/kg) 👇\n\nWatch the full lessons on our channel and subscribe 🔔 @BrightExplains_TV",
+    "instagram": "Your weight is NOT 60 kg 🤯\n\nThe difference between mass and weight, and how to calculate weight with W = mg.\n\n💾 Save this for revision. Challenge: what is the weight of a 45 kg student? (g = 10 N/kg) 👇\n\n#physics #massvsweight #science #studytok",
+    "tiktok": "Your weight is NOT 60 kg 🤯 The difference between mass and weight, and how to calculate weight with W = mg. Challenge: what is the weight of a 45 kg student? (g = 10 N/kg) 👇 #physics #massvsweight #science #studytok #learnontiktok",
+    "facebook": "Your weight is NOT 60 kg 🤯\n\nThe difference between mass and weight, and how to calculate weight with W = mg.\n\n👉 Challenge: what is the weight of a 45 kg student? (g = 10 N/kg) 👇\n\nShare this with a student who needs it.\n\nFollow Bright Explains TV for simple Maths, Physics, Chemistry, Biology & Computer lessons for ages 10–18 (GCSE, IGCSE, WAEC, NECO, JAMB, BECE).\n\n#Physics #Science"
+  }
 }

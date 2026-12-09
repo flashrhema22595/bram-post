@@ -1,12 +1,18 @@
 {
   "publish_at": "2026-12-11T18:00:00+01:00",
   "video": "media/2026-12-12-the-zero-trap.mp4",
-  "title": "The Zero Trap: Most Students Fall For This 😬 #shorts #maths",
+  "title": "Write 'Two Million and Fifty' in Figures: The Zero Trap",
   "caption": "Write \"two million and fifty\" in figures. Did you fall into the ZERO TRAP? 😬 Full lesson on YouTube: Bright Explains TV – Whole Numbers Part 1 🔔\n#maths #placevalue #mathstricks #gcse #waec #studytok #learnontiktok",
   "targets": [
     "bet_youtube",
     "bet_instagram",
     "bet_tiktok",
     "bet_facebook"
-  ]
+  ],
+  "captions": {
+    "youtube": "Write \"two million and fifty\" in figures. Most students fall into this trap 😬 How to write big numbers in figures without missing zeros, using place value.\n\nWhat did you write? Comment before you watch 👇\n\nWatch the full lessons on our channel and subscribe 🔔 @BrightExplains_TV",
+    "instagram": "Write \"two million and fifty\" in figures. Most students fall into this trap 😬\n\nHow to write big numbers in figures without missing zeros, using place value.\n\n💾 Save this for revision. What did you write? Comment before you watch 👇\n\n#placevalue #maths #mathstricks #studytok",
+    "tiktok": "Write \"two million and fifty\" in figures. Most students fall into this trap 😬 How to write big numbers in figures without missing zeros, using place value. What did you write? Comment before you watch 👇 #placevalue #maths #mathstricks #studytok #learnontiktok",
+    "facebook": "Write \"two million and fifty\" in figures. Most students fall into this trap 😬\n\nHow to write big numbers in figures without missing zeros, using place value.\n\n👉 What did you write? Comment before you watch 👇\n\nShare this with a student who needs it.\n\nFollow Bright Explains TV for simple Maths, Physics, Chemistry, Biology & Computer lessons for ages 10–18 (GCSE, IGCSE, WAEC, NECO, JAMB, BECE).\n\n#Maths #PlaceValue"
+  }
 }

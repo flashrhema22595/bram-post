@@ -1,12 +1,18 @@
 {
   "publish_at": "2026-12-12T18:00:00+01:00",
   "video": "media/2026-12-13-who-is-right.mp4",
-  "title": "Who Is Right — Ada or Tunde? 🤔 #shorts #maths",
+  "title": "Who Is Right? 2,000,050 or 2,050 | Place Value Quiz",
   "caption": "Ada wrote 2,000,050. Tunde wrote 2,050. Who is right? 🤔 Comment A or T 👇 Full lesson on YouTube: Bright Explains TV – Whole Numbers Part 1 🔔\n#maths #placevalue #mathsquiz #gcse #waec #studytok #learnontiktok",
   "targets": [
     "bet_youtube",
     "bet_instagram",
     "bet_tiktok",
     "bet_facebook"
-  ]
+  ],
+  "captions": {
+    "youtube": "Ada wrote 2,000,050. Tunde wrote 2,050. Who is right? 🤔 A quick place value quiz on reading and writing big numbers.\n\nComment A for Ada or T for Tunde 👇\n\nWatch the full lessons on our channel and subscribe 🔔 @BrightExplains_TV",
+    "instagram": "Ada wrote 2,000,050. Tunde wrote 2,050. Who is right? 🤔\n\nA quick place value quiz on reading and writing big numbers.\n\n💾 Save this for revision. Comment A for Ada or T for Tunde 👇\n\n#placevalue #mathsquiz #maths #studytok",
+    "tiktok": "Ada wrote 2,000,050. Tunde wrote 2,050. Who is right? 🤔 A quick place value quiz on reading and writing big numbers. Comment A for Ada or T for Tunde 👇 #placevalue #mathsquiz #maths #studytok #learnontiktok",
+    "facebook": "Ada wrote 2,000,050. Tunde wrote 2,050. Who is right? 🤔\n\nA quick place value quiz on reading and writing big numbers.\n\n👉 Comment A for Ada or T for Tunde 👇\n\nShare this with a student who needs it.\n\nFollow Bright Explains TV for simple Maths, Physics, Chemistry, Biology & Computer lessons for ages 10–18 (GCSE, IGCSE, WAEC, NECO, JAMB, BECE).\n\n#Maths #Quiz"
+  }
 }

@@ -6,5 +6,8 @@
   "type": "long",
   "targets": [
     "bet_facebook"
-  ]
+  ],
+  "captions": {
+    "facebook": "Computers only understand 0 and 1. Can you read binary? 💻\n\nConvert binary to decimal and decimal to binary, step by step, with shortcuts for objective questions.\n\n👉 What is 1101 in base 10? Comment 👇\n\nShare this with a student who needs it.\n\nFollow Bright Explains TV for simple Maths, Physics, Chemistry, Biology & Computer lessons for ages 10–18 (GCSE, IGCSE, WAEC, NECO, JAMB, BECE).\n\n#Maths #Binary"
+  }
 }
