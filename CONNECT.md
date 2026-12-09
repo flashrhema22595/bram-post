@@ -1,9 +1,9 @@
-# Connect YouTube
+# Connect
 
-_2026-12-09T10:05:53.516Z_
+_2026-12-09T12:43:33.253Z_
 
-Status: CONNECTED
+Status: FAILED
 
-Account: bet_youtube
+Account: bet_tiktok
 
-Channel: Bright Explains TV
+TikTok said: invalid_grant Authorization code is expired.
