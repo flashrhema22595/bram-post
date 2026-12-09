@@ -7,7 +7,7 @@ const accounts = readJson('accounts.json');
 let bad = 0;
 
 for (const [key, account] of Object.entries(accounts)) {
-  if (!account.enabled || account.platform !== 'instagram') continue;
+  if (!account.enabled || account.platform !== 'instagram' || account.via === 'facebook') continue; // Facebook-side tokens don't use this renewal
   try {
     const r = await api(
       `https://graph.instagram.com/refresh_access_token?grant_type=ig_refresh_token&access_token=${encodeURIComponent(getToken(account))}`
