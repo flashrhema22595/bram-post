@@ -1,11 +1,9 @@
 # Connect YouTube
 
-_2026-12-09T09:58:59.205Z_
+_2026-12-09T10:05:53.516Z_
 
-Status: WAITING
+Status: CONNECTED
 
 Account: bet_youtube
 
-Open: https://www.google.com/device
-
-CODE: JSRN-PPPC
+Channel: Bright Explains TV
