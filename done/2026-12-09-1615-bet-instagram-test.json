@@ -1,0 +1,17 @@
+{
+  "publish_at": "2026-12-09T16:15:00+01:00",
+  "video": "media/2026-12-09-instagram-test.mp4",
+  "caption": "BramPost test (will be deleted)",
+  "targets": [
+    "bet_instagram"
+  ],
+  "status": {
+    "bet_instagram": {
+      "state": "posted",
+      "attempts": 1,
+      "posted_at": "2026-12-09T15:19:44.320Z",
+      "id": "18197373430407272",
+      "url": "https://www.instagram.com/reel/Dgu4okIA0SY/"
+    }
+  }
+}
