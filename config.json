@@ -4,6 +4,6 @@
   "timezone": "Africa/Lagos",
   "max_attempts": 3,
   "give_up_if_video_missing_after_hours": 3,
-  "tiktok_client_key": "",
+  "tiktok_client_key": "sbaw0fz3kst45eukmd",
   "tiktok_redirect_uri": "https://flashrhema22595.github.io/bram-post/tiktok.html"
 }
