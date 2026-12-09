@@ -1,6 +1,6 @@
 # BramPost status
 
-_Last updated: Tue 8 Dec, 23:51 (Lagos time)_
+_Last updated: Wed 9 Dec, 11:08 (Lagos time)_
 
 ✅ posted · ❌ failed · ⏳ waiting · ⏭️ skipped (account not switched on)
 
@@ -11,4 +11,6 @@ _Nothing scheduled._
 _No failures._ 🎉
 
 ## Recently finished
-_Nothing yet._
+| When (Lagos) | Post | Accounts | File |
+|---|---|---|---|
+| Wed 9 Dec, 11:00 | BramPost test upload | [✅ bet_youtube](https://youtube.com/shorts/U4Ov067gqMA) | `2026-12-09-1100-bet-test.json` |

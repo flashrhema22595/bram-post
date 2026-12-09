@@ -1,0 +1,18 @@
+{
+  "publish_at": "2026-12-09T11:00:00+01:00",
+  "video": "media/2026-12-09-brampost-test.mp4",
+  "title": "BramPost test upload",
+  "caption": "Testing BramPost automatic uploads. #test",
+  "targets": [
+    "bet_youtube"
+  ],
+  "status": {
+    "bet_youtube": {
+      "state": "posted",
+      "attempts": 1,
+      "posted_at": "2026-12-09T10:08:50.985Z",
+      "id": "U4Ov067gqMA",
+      "url": "https://youtube.com/shorts/U4Ov067gqMA"
+    }
+  }
+}
