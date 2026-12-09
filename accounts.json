@@ -49,7 +49,9 @@
     "brand": "Bright Explains TV",
     "platform": "instagram",
     "enabled": true,
-    "token_secret": "IG_BET_TOKEN"
+    "token_secret": "IG_BET_TOKEN",
+    "ig_user_id": "17841418821277832",
+    "username": "brightexplains_tv"
   },
   "bet_tiktok": {
     "brand": "Bright Explains TV",
