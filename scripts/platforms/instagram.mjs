@@ -3,7 +3,9 @@
 import { api, sleep } from '../lib.mjs';
 
 export async function publish({ account, token, videoUrl, caption, cfg, log }) {
-  const base = `https://graph.instagram.com/${cfg.graph_version}`;
+  // via: 'facebook' = Instagram linked to a Facebook Page, using the Page token on graph.facebook.com
+  const host = account.via === 'facebook' ? 'graph.facebook.com' : 'graph.instagram.com';
+  const base = `https://${host}/${cfg.graph_version}`;
   const q = (extra = '') => `access_token=${encodeURIComponent(token)}${extra}`;
 
   let igId = account.ig_user_id;
@@ -47,7 +49,11 @@ export async function publish({ account, token, videoUrl, caption, cfg, log }) {
   return { id: pub.id, url };
 }
 
-export async function whoami({ token, cfg }) {
+export async function whoami({ account, token, cfg }) {
+  if (account.via === 'facebook') {
+    const ig = await api(`https://graph.facebook.com/${cfg.graph_version}/${account.ig_user_id}?fields=username&access_token=${encodeURIComponent(token)}`);
+    return `@${ig.username} (via Facebook Page)`;
+  }
   const me = await api(
     `https://graph.instagram.com/${cfg.graph_version}/me?fields=user_id,username,account_type&access_token=${encodeURIComponent(token)}`
   );
