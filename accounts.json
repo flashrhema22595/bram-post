@@ -62,8 +62,7 @@
     "platform": "youtube",
     "enabled": true,
     "token_secret": "YT_BET_TOKEN",
-    "privacy": "private",
-    "category_id": "27",
-    "note": "uploads private until first test passes"
+    "privacy": "public",
+    "category_id": "27"
   }
 }
