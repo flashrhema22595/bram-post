@@ -60,7 +60,7 @@
   "bet_youtube": {
     "brand": "Bright Explains TV",
     "platform": "youtube",
-    "enabled": false,
+    "enabled": true,
     "token_secret": "YT_BET_TOKEN",
     "privacy": "private",
     "category_id": "27",
