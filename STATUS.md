@@ -1,37 +1,44 @@
 # BramPost status
 
-_Last updated: Wed 9 Dec, 18:03 (Lagos time)_
+_Last updated: Thu 10 Dec, 07:24 (Lagos time)_
 
 ✅ posted · ❌ failed · ⏳ waiting · ⏭️ skipped (account not switched on)
 
-## Coming up (25)
+## Coming up (32)
 | When (Lagos) | Post | Accounts | File |
 |---|---|---|---|
 | Wed 9 Dec, 18:00 | Can You Read This Number? 🤔 #shorts #maths | [✅ bet_youtube](https://youtube.com/shorts/ePFAnxe6ypA)<br>[✅ bet_instagram](https://www.instagram.com/reel/DgvEc1cTlfs/)<br>⏳ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/1029263932899211) | `2026-12-09-1800-bet-can-you-read-this-number.json` |
 | Thu 10 Dec, 16:00 | What Is a Computer? Data, Information & the IPO Cycle / Comp | ⏳ bet_youtube<br>⏳ bet_facebook | `2026-12-10-1600-bet-what-is-a-computer-part1.json` |
-| Thu 10 Dec, 18:00 | Adding Fractions: Stop Making This Mistake! #shorts #maths | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-10-1800-bet-adding-fractions.json` |
+| Thu 10 Dec, 18:00 | How to Add Fractions with Different Denominators (Easy Metho | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-10-1800-bet-adding-fractions.json` |
 | Fri 11 Dec, 16:00 | Electrical Energy & kWh Explained Simply (+ Shortcut) / Phys | ⏳ bet_facebook | `2026-12-11-1600-bet-electrical-energy-kwh-facebook.json` |
 | Fri 11 Dec, 16:00 | Electrical Energy & kWh Explained Simply (+ Shortcut) / Phys | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok | `2026-12-11-1600-bet-electrical-energy-kwh.json` |
-| Fri 11 Dec, 18:00 | The Zero Trap: Most Students Fall For This 😬 #shorts #maths | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-11-1800-bet-the-zero-trap.json` |
+| Fri 11 Dec, 18:00 | Write 'Two Million and Fifty' in Figures: The Zero Trap | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-11-1800-bet-the-zero-trap.json` |
 | Sat 12 Dec, 16:00 | Bearings Made Simple: Compass & 3-Figure Bearings (+ Shortcu | ⏳ bet_facebook | `2026-12-12-1600-bet-bearings-facebook.json` |
 | Sat 12 Dec, 16:00 | Bearings Made Simple: Compass & 3-Figure Bearings (+ Shortcu | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok | `2026-12-12-1600-bet-bearings.json` |
-| Sat 12 Dec, 18:00 | Who Is Right — Ada or Tunde? 🤔 #shorts #maths | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-12-1800-bet-who-is-right.json` |
+| Sat 12 Dec, 18:00 | Who Is Right? 2,000,050 or 2,050 / Place Value Quiz | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-12-1800-bet-who-is-right.json` |
 | Sun 13 Dec, 16:00 | Hardware vs Software, Characteristics & Limitations / Comput | ⏳ bet_youtube<br>⏳ bet_facebook | `2026-12-13-1600-bet-what-is-a-computer-part2.json` |
-| Sun 13 Dec, 18:00 | BODMAS: 6 + 4 × 2 = ? Most People Get It Wrong #shorts #math | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-13-1800-bet-bodmas.json` |
+| Sun 13 Dec, 18:00 | BODMAS: 6 + 4 × 2 = ? (Order of Operations Explained) | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-13-1800-bet-bodmas.json` |
 | Mon 14 Dec, 16:00 | Monohybrid Cross & Punnett Square Made Simple (+ Shortcut) / | ⏳ bet_facebook | `2026-12-14-1600-bet-monohybrid-cross-facebook.json` |
 | Mon 14 Dec, 16:00 | Monohybrid Cross & Punnett Square Made Simple (+ Shortcut) / | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok | `2026-12-14-1600-bet-monohybrid-cross.json` |
-| Mon 14 Dec, 18:00 | Mass vs Weight: Your Weight Is NOT 60 kg! #shorts #physics | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-14-1800-bet-mass-vs-weight.json` |
+| Mon 14 Dec, 18:00 | Mass vs Weight: What Is the Difference? (60 kg = 600 N) | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-14-1800-bet-mass-vs-weight.json` |
 | Tue 15 Dec, 16:00 | Binary Numbers Made Simple: Base 2 ↔ Base 10 (+ Shortcut) /  | ⏳ bet_facebook | `2026-12-15-1600-bet-binary-full-lesson.json` |
-| Tue 15 Dec, 18:00 | The Mole Made Simple #shorts #chemistry | ⏳ bet_facebook | `2026-12-15-1800-bet-the-mole-facebook.json` |
-| Tue 15 Dec, 18:00 | The Mole Made Simple #shorts #chemistry | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok | `2026-12-15-1800-bet-the-mole.json` |
-| Wed 16 Dec, 16:00 | Binary to Decimal (Base 2 → Base 10) + Shortcut / Number Bas | ⏳ bet_facebook | `2026-12-16-1600-bet-binary-case1-facebook.json` |
-| Wed 16 Dec, 16:00 | Binary to Decimal (Base 2 → Base 10) + Shortcut / Number Bas | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok | `2026-12-16-1600-bet-binary-case1.json` |
-| Wed 16 Dec, 18:00 | Dividing Fractions: Keep, Change, Flip! #shorts #maths | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-16-1800-bet-dividing-fractions.json` |
-| Thu 17 Dec, 16:00 | Decimal to Binary (Base 10 → Base 2) + Shortcut / Number Bas | ⏳ bet_facebook | `2026-12-17-1600-bet-binary-case2-facebook.json` |
-| Thu 17 Dec, 16:00 | Decimal to Binary (Base 10 → Base 2) + Shortcut / Number Bas | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok | `2026-12-17-1600-bet-binary-case2.json` |
-| Thu 17 Dec, 18:00 | Write Chemical Formulas in 60 Seconds (Criss-Cross) #shorts  | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-17-1800-bet-chemical-formulas.json` |
-| Fri 18 Dec, 16:00 | Respiration Is NOT Breathing! #shorts #biology | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-18-1600-bet-respiration-vs-breathing.json` |
-| Fri 18 Dec, 18:00 | RAM vs ROM Explained Simply #shorts #computer | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-18-1800-bet-ram-vs-rom.json` |
+| Tue 15 Dec, 18:00 | The Mole Concept Made Simple / Chemistry | ⏳ bet_facebook | `2026-12-15-1800-bet-the-mole-facebook.json` |
+| Tue 15 Dec, 18:00 | The Mole Concept Made Simple / Chemistry | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok | `2026-12-15-1800-bet-the-mole.json` |
+| Wed 16 Dec, 16:00 | How to Convert Binary to Decimal (Base 2 to Base 10) + Short | ⏳ bet_facebook | `2026-12-16-1600-bet-binary-case1-facebook.json` |
+| Wed 16 Dec, 16:00 | How to Convert Binary to Decimal (Base 2 to Base 10) + Short | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok | `2026-12-16-1600-bet-binary-case1.json` |
+| Wed 16 Dec, 18:00 | How to Divide Fractions: Keep, Change, Flip | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-16-1800-bet-dividing-fractions.json` |
+| Thu 17 Dec, 16:00 | How to Convert Decimal to Binary (Base 10 to Base 2) + Short | ⏳ bet_facebook | `2026-12-17-1600-bet-binary-case2-facebook.json` |
+| Thu 17 Dec, 16:00 | How to Convert Decimal to Binary (Base 10 to Base 2) + Short | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok | `2026-12-17-1600-bet-binary-case2.json` |
+| Thu 17 Dec, 18:00 | How to Write Chemical Formulas (Criss-Cross Method) | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-17-1800-bet-chemical-formulas.json` |
+| Fri 18 Dec, 16:00 | Respiration vs Breathing: What Is the Difference? / Biology | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-18-1600-bet-respiration-vs-breathing.json` |
+| Fri 18 Dec, 18:00 | RAM vs ROM: What Is the Difference? / Computer Basics | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-18-1800-bet-ram-vs-rom.json` |
+| Sat 19 Dec, 16:00 | Parts of a Computer System: System Unit, Monitor, Keyboard & | ⏳ bet_youtube<br>⏳ bet_facebook | `2026-12-19-1600-bet-parts-of-a-computer-system.json` |
+| Sun 20 Dec, 16:00 | Roman Numerals Made Simple: Read & Write Them Easily / Whole | ⏳ bet_youtube<br>⏳ bet_facebook | `2026-12-20-1600-bet-roman-numerals.json` |
+| Tue 22 Dec, 16:00 | Memory vs Storage: RAM, ROM & Hard Disk Explained Simply | ⏳ bet_youtube<br>⏳ bet_facebook | `2026-12-22-1600-bet-memory-vs-storage.json` |
+| Thu 24 Dec, 16:00 | Living and Non-living Things: MRS GREN Explained / Biology | ⏳ bet_youtube<br>⏳ bet_facebook | `2026-12-24-1600-bet-living-and-non-living.json` |
+| Sat 26 Dec, 16:00 | What Is Physics? Measuring Length, SI Units & Parallax Error | ⏳ bet_youtube<br>⏳ bet_facebook | `2026-12-26-1600-bet-what-is-physics.json` |
+| Mon 28 Dec, 16:00 | Comparing, Ordering & Rounding Whole Numbers / Whole Numbers | ⏳ bet_youtube<br>⏳ bet_facebook | `2026-12-28-1600-bet-comparing-ordering-rounding.json` |
+| Wed 30 Dec, 16:00 | What Is Chemistry? Branches, Uses & Lab Safety Rules | ⏳ bet_youtube<br>⏳ bet_facebook | `2026-12-30-1600-bet-what-is-chemistry.json` |
 
 ## Needs attention (0)
 _No failures._ 🎉
