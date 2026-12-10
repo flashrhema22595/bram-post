@@ -1,6 +1,6 @@
 # BramPost status
 
-_Last updated: Thu 10 Dec, 15:07 (Lagos time)_
+_Last updated: Fri 11 Dec, 00:27 (Lagos time)_
 
 ✅ posted · ❌ failed · ⏳ waiting · ⏭️ skipped (account not switched on)
 
@@ -8,7 +8,7 @@ _Last updated: Thu 10 Dec, 15:07 (Lagos time)_
 | When (Lagos) | Post | Accounts | File |
 |---|---|---|---|
 | Thu 10 Dec, 16:00 | What Is a Computer? Data, Information & the IPO Cycle / Comp | ⏳ bet_facebook | `2026-12-10-1600-bet-what-is-a-computer-part1-facebook.json` |
-| Thu 10 Dec, 18:00 | How to Add Fractions with Different Denominators (Easy Metho | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-10-1800-bet-adding-fractions.json` |
+| Thu 10 Dec, 18:00 | How to Add Fractions with Different Denominators (Easy Metho | [✅ bet_youtube](https://youtube.com/shorts/OV0amttH0q4)<br>[✅ bet_instagram](https://www.instagram.com/reel/DgyVLN3BIZ4/)<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-10-1800-bet-adding-fractions.json` |
 | Fri 11 Dec, 16:00 | Electrical Energy & kWh Explained Simply (+ Shortcut) / Phys | ⏳ bet_facebook | `2026-12-11-1600-bet-electrical-energy-kwh-facebook.json` |
 | Fri 11 Dec, 16:00 | Electrical Energy & kWh Explained Simply (+ Shortcut) / Phys | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok | `2026-12-11-1600-bet-electrical-energy-kwh.json` |
 | Fri 11 Dec, 18:00 | Write 'Two Million and Fifty' in Figures: The Zero Trap | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-11-1800-bet-the-zero-trap.json` |
