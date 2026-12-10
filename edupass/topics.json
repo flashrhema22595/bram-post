@@ -8,16 +8,25 @@
     "WAEC Biology syllabus",
     "JAMB UTME Mathematics syllabus",
     "JAMB UTME Physics syllabus",
+    "BECE English Studies syllabus",
+    "JAMB Use of English syllabus",
+    "WAEC and JAMB Economics syllabuses",
+    "JAMB Literature in English syllabus (general principles only; set texts excluded)",
     "Digital Technologies JSS1–JSS2: Bright's lesson notes (new NERDC curriculum); JSS3: published NERDC-based scheme (draft); SS1–SS2: Bright's lesson notes; SS3: WAEC/JAMB Computer Studies (draft)"
   ],
   "subjects": {
     "MTH": "Mathematics",
+    "ENG": "English Language",
     "PHY": "Physics",
     "CHM": "Chemistry",
     "BIO": "Biology",
+    "ECO": "Economics",
+    "LIT": "Literature in English",
     "DT": "Digital Technologies / Computer Studies"
   },
   "subject_names_for_jss": {
+    "ENG": "English Studies",
+    "LIT": "English Studies",
     "PHY": "Intermediate Science",
     "CHM": "Intermediate Science",
     "BIO": "Intermediate Science",
@@ -1174,6 +1183,409 @@
       "name": "Permutation and combination",
       "class_range": "SS3",
       "exams": [
+        "JAMB"
+      ],
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "ENG-COMPREHENSION",
+      "subject": "ENG",
+      "name": "Reading and comprehension",
+      "class_range": "JSS1 – SS3",
+      "exams": [
+        "BECE",
+        "WAEC",
+        "NECO",
+        "JAMB"
+      ],
+      "status": "draft",
+      "subtopics": [
+        {
+          "code": "ENG-COMPREHENSION-MAINIDEA",
+          "name": "Main and supporting ideas"
+        },
+        {
+          "code": "ENG-COMPREHENSION-CONTEXT",
+          "name": "Meaning of words in context"
+        },
+        {
+          "code": "ENG-COMPREHENSION-INFERENCE",
+          "name": "Inference and deduction"
+        },
+        {
+          "code": "ENG-COMPREHENSION-FACTOPINION",
+          "name": "Fact and opinion"
+        },
+        {
+          "code": "ENG-COMPREHENSION-MOOD",
+          "name": "Writer's mood, tone and purpose"
+        },
+        {
+          "code": "ENG-COMPREHENSION-CLOZE",
+          "name": "Cloze passages"
+        },
+        {
+          "code": "ENG-COMPREHENSION-SPEED",
+          "name": "Reading for speed (skimming and scanning)"
+        }
+      ]
+    },
+    {
+      "code": "ENG-SUMMARY",
+      "subject": "ENG",
+      "name": "Summary writing",
+      "class_range": "JSS2 – SS3",
+      "exams": [
+        "WAEC",
+        "NECO"
+      ],
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "ENG-ESSAY",
+      "subject": "ENG",
+      "name": "Composition and essay writing",
+      "class_range": "JSS1 – SS3",
+      "exams": [
+        "WAEC",
+        "NECO"
+      ],
+      "status": "draft",
+      "subtopics": [
+        {
+          "code": "ENG-ESSAY-NARRATIVE",
+          "name": "Narrative essays"
+        },
+        {
+          "code": "ENG-ESSAY-DESCRIPTIVE",
+          "name": "Descriptive essays"
+        },
+        {
+          "code": "ENG-ESSAY-EXPOSITORY",
+          "name": "Expository essays"
+        },
+        {
+          "code": "ENG-ESSAY-ARGUMENT",
+          "name": "Argumentative essays and debates"
+        },
+        {
+          "code": "ENG-ESSAY-SPEECH",
+          "name": "Speeches, articles and reports"
+        }
+      ]
+    },
+    {
+      "code": "ENG-LETTER",
+      "subject": "ENG",
+      "name": "Letter writing",
+      "class_range": "JSS1 – SS3",
+      "exams": [
+        "WAEC",
+        "NECO"
+      ],
+      "status": "draft",
+      "subtopics": [
+        {
+          "code": "ENG-LETTER-FORMAL",
+          "name": "Formal letters"
+        },
+        {
+          "code": "ENG-LETTER-INFORMAL",
+          "name": "Informal letters"
+        },
+        {
+          "code": "ENG-LETTER-SEMIFORMAL",
+          "name": "Semi-formal letters"
+        }
+      ]
+    },
+    {
+      "code": "ENG-PARTS",
+      "subject": "ENG",
+      "name": "Parts of speech",
+      "class_range": "JSS1 – SS1",
+      "exams": [
+        "BECE",
+        "WAEC",
+        "NECO",
+        "JAMB"
+      ],
+      "status": "draft",
+      "subtopics": [
+        {
+          "code": "ENG-PARTS-NOUNS",
+          "name": "Nouns"
+        },
+        {
+          "code": "ENG-PARTS-PRONOUNS",
+          "name": "Pronouns"
+        },
+        {
+          "code": "ENG-PARTS-VERBS",
+          "name": "Verbs"
+        },
+        {
+          "code": "ENG-PARTS-ADJECTIVES",
+          "name": "Adjectives"
+        },
+        {
+          "code": "ENG-PARTS-ADVERBS",
+          "name": "Adverbs"
+        },
+        {
+          "code": "ENG-PARTS-PREPOSITIONS",
+          "name": "Prepositions"
+        },
+        {
+          "code": "ENG-PARTS-CONJUNCTIONS",
+          "name": "Conjunctions"
+        }
+      ]
+    },
+    {
+      "code": "ENG-TENSE",
+      "subject": "ENG",
+      "name": "Tenses and verb forms",
+      "class_range": "JSS1 – SS2",
+      "exams": [
+        "BECE",
+        "WAEC",
+        "NECO",
+        "JAMB"
+      ],
+      "status": "draft",
+      "subtopics": [
+        {
+          "code": "ENG-TENSE-TENSES",
+          "name": "Tenses and aspect"
+        },
+        {
+          "code": "ENG-TENSE-MODALS",
+          "name": "Modal verbs"
+        },
+        {
+          "code": "ENG-TENSE-ACTPASS",
+          "name": "Active and passive voice"
+        }
+      ]
+    },
+    {
+      "code": "ENG-CONCORD",
+      "subject": "ENG",
+      "name": "Concord (subject–verb agreement)",
+      "class_range": "JSS2 – SS3",
+      "exams": [
+        "BECE",
+        "WAEC",
+        "NECO",
+        "JAMB"
+      ],
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "ENG-SENTENCE",
+      "subject": "ENG",
+      "name": "Phrases, clauses and sentence patterns",
+      "class_range": "JSS2 – SS3",
+      "exams": [
+        "BECE",
+        "WAEC",
+        "NECO",
+        "JAMB"
+      ],
+      "status": "draft",
+      "subtopics": [
+        {
+          "code": "ENG-SENTENCE-PHRASES",
+          "name": "Phrases"
+        },
+        {
+          "code": "ENG-SENTENCE-CLAUSES",
+          "name": "Clauses"
+        },
+        {
+          "code": "ENG-SENTENCE-TYPES",
+          "name": "Sentence types and patterns"
+        }
+      ]
+    },
+    {
+      "code": "ENG-REPORTED",
+      "subject": "ENG",
+      "name": "Direct and indirect speech",
+      "class_range": "JSS2 – SS2",
+      "exams": [
+        "BECE",
+        "WAEC",
+        "NECO",
+        "JAMB"
+      ],
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "ENG-QTAGS",
+      "subject": "ENG",
+      "name": "Question tags",
+      "class_range": "JSS2 – SS3",
+      "exams": [
+        "BECE",
+        "WAEC",
+        "NECO",
+        "JAMB"
+      ],
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "ENG-DEGREE",
+      "subject": "ENG",
+      "name": "Degrees of comparison",
+      "class_range": "JSS1 – SS1",
+      "exams": [
+        "BECE",
+        "WAEC",
+        "NECO",
+        "JAMB"
+      ],
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "ENG-PUNCT",
+      "subject": "ENG",
+      "name": "Punctuation and spelling",
+      "class_range": "JSS1 – SS3",
+      "exams": [
+        "BECE",
+        "WAEC",
+        "NECO",
+        "JAMB"
+      ],
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "ENG-LEXIS",
+      "subject": "ENG",
+      "name": "Vocabulary: synonyms, antonyms and homonyms",
+      "class_range": "JSS1 – SS3",
+      "exams": [
+        "BECE",
+        "WAEC",
+        "NECO",
+        "JAMB"
+      ],
+      "status": "draft",
+      "subtopics": [
+        {
+          "code": "ENG-LEXIS-SYNONYMS",
+          "name": "Synonyms"
+        },
+        {
+          "code": "ENG-LEXIS-ANTONYMS",
+          "name": "Antonyms"
+        },
+        {
+          "code": "ENG-LEXIS-HOMONYMS",
+          "name": "Homonyms and homophones"
+        },
+        {
+          "code": "ENG-LEXIS-REGISTER",
+          "name": "Vocabulary of fields (register)"
+        }
+      ]
+    },
+    {
+      "code": "ENG-IDIOMS",
+      "subject": "ENG",
+      "name": "Idioms and figurative expressions",
+      "class_range": "JSS3 – SS3",
+      "exams": [
+        "BECE",
+        "WAEC",
+        "NECO",
+        "JAMB"
+      ],
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "ENG-VOWELS",
+      "subject": "ENG",
+      "name": "Vowel sounds",
+      "class_range": "JSS1 – SS3",
+      "exams": [
+        "BECE",
+        "WAEC",
+        "NECO",
+        "JAMB"
+      ],
+      "status": "draft",
+      "subtopics": [
+        {
+          "code": "ENG-VOWELS-MONO",
+          "name": "Pure vowels (monophthongs)"
+        },
+        {
+          "code": "ENG-VOWELS-DIPH",
+          "name": "Diphthongs"
+        }
+      ]
+    },
+    {
+      "code": "ENG-CONSONANTS",
+      "subject": "ENG",
+      "name": "Consonant sounds and clusters",
+      "class_range": "JSS1 – SS3",
+      "exams": [
+        "BECE",
+        "WAEC",
+        "NECO",
+        "JAMB"
+      ],
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "ENG-RHYME",
+      "subject": "ENG",
+      "name": "Rhymes and sound matching",
+      "class_range": "SS1 – SS3",
+      "exams": [
+        "WAEC",
+        "NECO",
+        "JAMB"
+      ],
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "ENG-STRESS",
+      "subject": "ENG",
+      "name": "Word stress",
+      "class_range": "JSS2 – SS3",
+      "exams": [
+        "BECE",
+        "WAEC",
+        "NECO",
+        "JAMB"
+      ],
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "ENG-INTONATION",
+      "subject": "ENG",
+      "name": "Emphatic stress and intonation",
+      "class_range": "JSS3 – SS3",
+      "exams": [
+        "BECE",
+        "WAEC",
+        "NECO",
         "JAMB"
       ],
       "status": "draft",
@@ -2689,6 +3101,647 @@
       "subject": "BIO",
       "name": "Evolution",
       "class_range": "SS3",
+      "exams": [
+        "WAEC",
+        "NECO",
+        "JAMB"
+      ],
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "ECO-INTRO",
+      "subject": "ECO",
+      "name": "Meaning and scope of economics",
+      "class_range": "SS1",
+      "exams": [
+        "WAEC",
+        "NECO",
+        "JAMB"
+      ],
+      "status": "draft",
+      "subtopics": [
+        {
+          "code": "ECO-INTRO-SCARCITY",
+          "name": "Scarcity, choice, scale of preference and opportunity cost"
+        },
+        {
+          "code": "ECO-INTRO-PPC",
+          "name": "Production possibility curve"
+        },
+        {
+          "code": "ECO-INTRO-ACTIVITIES",
+          "name": "Economic activities"
+        }
+      ]
+    },
+    {
+      "code": "ECO-FACTORS",
+      "subject": "ECO",
+      "name": "Factors of production and their rewards",
+      "class_range": "SS1",
+      "exams": [
+        "WAEC",
+        "NECO",
+        "JAMB"
+      ],
+      "status": "draft",
+      "subtopics": [
+        {
+          "code": "ECO-FACTORS-LAND",
+          "name": "Land"
+        },
+        {
+          "code": "ECO-FACTORS-LABOUR",
+          "name": "Labour"
+        },
+        {
+          "code": "ECO-FACTORS-CAPITAL",
+          "name": "Capital"
+        },
+        {
+          "code": "ECO-FACTORS-ENTREP",
+          "name": "Entrepreneurship"
+        }
+      ]
+    },
+    {
+      "code": "ECO-SYSTEMS",
+      "subject": "ECO",
+      "name": "Economic systems",
+      "class_range": "SS1",
+      "exams": [
+        "WAEC",
+        "NECO",
+        "JAMB"
+      ],
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "ECO-TOOLS",
+      "subject": "ECO",
+      "name": "Tools of economic analysis",
+      "class_range": "SS1",
+      "exams": [
+        "WAEC",
+        "NECO",
+        "JAMB"
+      ],
+      "status": "draft",
+      "subtopics": [
+        {
+          "code": "ECO-TOOLS-GRAPHS",
+          "name": "Tables, graphs and charts"
+        },
+        {
+          "code": "ECO-TOOLS-STATS",
+          "name": "Mean, median and mode"
+        }
+      ]
+    },
+    {
+      "code": "ECO-DEMAND",
+      "subject": "ECO",
+      "name": "Demand",
+      "class_range": "SS1",
+      "exams": [
+        "WAEC",
+        "NECO",
+        "JAMB"
+      ],
+      "status": "draft",
+      "subtopics": [
+        {
+          "code": "ECO-DEMAND-LAW",
+          "name": "Law of demand and demand curve"
+        },
+        {
+          "code": "ECO-DEMAND-TYPES",
+          "name": "Types of demand"
+        },
+        {
+          "code": "ECO-DEMAND-DETERMINANTS",
+          "name": "Determinants of demand"
+        },
+        {
+          "code": "ECO-DEMAND-SHIFT",
+          "name": "Shift vs movement along the curve"
+        },
+        {
+          "code": "ECO-DEMAND-ELASTICITY",
+          "name": "Elasticity of demand"
+        }
+      ]
+    },
+    {
+      "code": "ECO-SUPPLY",
+      "subject": "ECO",
+      "name": "Supply",
+      "class_range": "SS1",
+      "exams": [
+        "WAEC",
+        "NECO",
+        "JAMB"
+      ],
+      "status": "draft",
+      "subtopics": [
+        {
+          "code": "ECO-SUPPLY-LAW",
+          "name": "Law of supply and supply curve"
+        },
+        {
+          "code": "ECO-SUPPLY-TYPES",
+          "name": "Types of supply"
+        },
+        {
+          "code": "ECO-SUPPLY-DETERMINANTS",
+          "name": "Determinants of supply"
+        },
+        {
+          "code": "ECO-SUPPLY-ELASTICITY",
+          "name": "Elasticity of supply"
+        }
+      ]
+    },
+    {
+      "code": "ECO-UTILITY",
+      "subject": "ECO",
+      "name": "Consumer behaviour and utility",
+      "class_range": "SS2",
+      "exams": [
+        "WAEC",
+        "NECO",
+        "JAMB"
+      ],
+      "status": "draft",
+      "subtopics": [
+        {
+          "code": "ECO-UTILITY-UTILITY",
+          "name": "Total, average and marginal utility"
+        },
+        {
+          "code": "ECO-UTILITY-INDIFF",
+          "name": "Indifference curves and budget lines"
+        }
+      ]
+    },
+    {
+      "code": "ECO-PRICE",
+      "subject": "ECO",
+      "name": "Price determination",
+      "class_range": "SS2",
+      "exams": [
+        "WAEC",
+        "NECO",
+        "JAMB"
+      ],
+      "status": "draft",
+      "subtopics": [
+        {
+          "code": "ECO-PRICE-EQUILIBRIUM",
+          "name": "Market equilibrium"
+        },
+        {
+          "code": "ECO-PRICE-CONTROLS",
+          "name": "Price control, rationing and black market"
+        }
+      ]
+    },
+    {
+      "code": "ECO-PRODUCTION",
+      "subject": "ECO",
+      "name": "Theory of production",
+      "class_range": "SS2",
+      "exams": [
+        "WAEC",
+        "NECO",
+        "JAMB"
+      ],
+      "status": "draft",
+      "subtopics": [
+        {
+          "code": "ECO-PRODUCTION-DIVLABOUR",
+          "name": "Division of labour and specialisation"
+        },
+        {
+          "code": "ECO-PRODUCTION-SCALE",
+          "name": "Economies of scale"
+        },
+        {
+          "code": "ECO-PRODUCTION-PRODUCTIVITY",
+          "name": "Total, average and marginal product"
+        }
+      ]
+    },
+    {
+      "code": "ECO-COST",
+      "subject": "ECO",
+      "name": "Costs and revenue",
+      "class_range": "SS2",
+      "exams": [
+        "WAEC",
+        "NECO",
+        "JAMB"
+      ],
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "ECO-MARKET",
+      "subject": "ECO",
+      "name": "Market structures",
+      "class_range": "SS2 – SS3",
+      "exams": [
+        "WAEC",
+        "NECO",
+        "JAMB"
+      ],
+      "status": "draft",
+      "subtopics": [
+        {
+          "code": "ECO-MARKET-PERFECT",
+          "name": "Perfect competition"
+        },
+        {
+          "code": "ECO-MARKET-MONOPOLY",
+          "name": "Monopoly"
+        },
+        {
+          "code": "ECO-MARKET-MONOCOMP",
+          "name": "Monopolistic competition and oligopoly"
+        }
+      ]
+    },
+    {
+      "code": "ECO-BUSINESS",
+      "subject": "ECO",
+      "name": "Business organisations",
+      "class_range": "SS1 – SS2",
+      "exams": [
+        "WAEC",
+        "NECO",
+        "JAMB"
+      ],
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "ECO-DISTRIB",
+      "subject": "ECO",
+      "name": "Distributive trade",
+      "class_range": "SS1",
+      "exams": [
+        "WAEC",
+        "NECO"
+      ],
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "ECO-POPULATION",
+      "subject": "ECO",
+      "name": "Population and the labour market",
+      "class_range": "SS2",
+      "exams": [
+        "WAEC",
+        "NECO",
+        "JAMB"
+      ],
+      "status": "draft",
+      "subtopics": [
+        {
+          "code": "ECO-POPULATION-POP",
+          "name": "Population"
+        },
+        {
+          "code": "ECO-POPULATION-LABOUR",
+          "name": "Labour market and wages"
+        },
+        {
+          "code": "ECO-POPULATION-UNEMPLOY",
+          "name": "Unemployment"
+        }
+      ]
+    },
+    {
+      "code": "ECO-AGRIC",
+      "subject": "ECO",
+      "name": "Agriculture in Nigeria",
+      "class_range": "SS2",
+      "exams": [
+        "WAEC",
+        "NECO",
+        "JAMB"
+      ],
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "ECO-INDUSTRY",
+      "subject": "ECO",
+      "name": "Industrialisation and location of industry",
+      "class_range": "SS2",
+      "exams": [
+        "WAEC",
+        "NECO",
+        "JAMB"
+      ],
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "ECO-MONEY",
+      "subject": "ECO",
+      "name": "Money and inflation",
+      "class_range": "SS2 – SS3",
+      "exams": [
+        "WAEC",
+        "NECO",
+        "JAMB"
+      ],
+      "status": "draft",
+      "subtopics": [
+        {
+          "code": "ECO-MONEY-MONEY",
+          "name": "Money: types and functions"
+        },
+        {
+          "code": "ECO-MONEY-INFLATION",
+          "name": "Inflation and deflation"
+        }
+      ]
+    },
+    {
+      "code": "ECO-FININST",
+      "subject": "ECO",
+      "name": "Financial institutions",
+      "class_range": "SS2 – SS3",
+      "exams": [
+        "WAEC",
+        "NECO",
+        "JAMB"
+      ],
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "ECO-NATINCOME",
+      "subject": "ECO",
+      "name": "National income",
+      "class_range": "SS3",
+      "exams": [
+        "WAEC",
+        "NECO",
+        "JAMB"
+      ],
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "ECO-PUBFIN",
+      "subject": "ECO",
+      "name": "Public finance and taxation",
+      "class_range": "SS3",
+      "exams": [
+        "WAEC",
+        "NECO",
+        "JAMB"
+      ],
+      "status": "draft",
+      "subtopics": [
+        {
+          "code": "ECO-PUBFIN-TAX",
+          "name": "Taxation"
+        },
+        {
+          "code": "ECO-PUBFIN-BUDGET",
+          "name": "Budget and public debt"
+        }
+      ]
+    },
+    {
+      "code": "ECO-DEVELOP",
+      "subject": "ECO",
+      "name": "Economic growth, development and planning",
+      "class_range": "SS3",
+      "exams": [
+        "WAEC",
+        "NECO",
+        "JAMB"
+      ],
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "ECO-TRADE",
+      "subject": "ECO",
+      "name": "International trade and balance of payments",
+      "class_range": "SS3",
+      "exams": [
+        "WAEC",
+        "NECO",
+        "JAMB"
+      ],
+      "status": "draft",
+      "subtopics": [
+        {
+          "code": "ECO-TRADE-TRADE",
+          "name": "Comparative advantage and terms of trade"
+        },
+        {
+          "code": "ECO-TRADE-BOP",
+          "name": "Balance of payments"
+        },
+        {
+          "code": "ECO-TRADE-EXCHANGE",
+          "name": "Exchange rates"
+        }
+      ]
+    },
+    {
+      "code": "ECO-INTEGRATION",
+      "subject": "ECO",
+      "name": "Economic integration (ECOWAS)",
+      "class_range": "SS3",
+      "exams": [
+        "WAEC",
+        "NECO"
+      ],
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "ECO-INTORG",
+      "subject": "ECO",
+      "name": "International economic organisations",
+      "class_range": "SS3",
+      "exams": [
+        "WAEC",
+        "NECO",
+        "JAMB"
+      ],
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "ECO-RESOURCES",
+      "subject": "ECO",
+      "name": "Natural resources and the Nigerian economy",
+      "class_range": "SS3",
+      "exams": [
+        "WAEC",
+        "NECO",
+        "JAMB"
+      ],
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "LIT-INTRO",
+      "subject": "LIT",
+      "name": "Introduction to literature, folktales and myths",
+      "class_range": "JSS1 – SS1",
+      "exams": [
+        "BECE",
+        "WAEC",
+        "NECO",
+        "JAMB"
+      ],
+      "status": "draft",
+      "subtopics": [
+        {
+          "code": "LIT-INTRO-FOLKTALES",
+          "name": "Folktales"
+        },
+        {
+          "code": "LIT-INTRO-MYTHS",
+          "name": "Myths and legends"
+        }
+      ]
+    },
+    {
+      "code": "LIT-DRAMA",
+      "subject": "LIT",
+      "name": "Drama: types and techniques",
+      "class_range": "JSS1 – SS3",
+      "exams": [
+        "BECE",
+        "WAEC",
+        "NECO",
+        "JAMB"
+      ],
+      "status": "draft",
+      "subtopics": [
+        {
+          "code": "LIT-DRAMA-TYPES",
+          "name": "Types of drama"
+        },
+        {
+          "code": "LIT-DRAMA-TECHNIQUES",
+          "name": "Dramatic techniques"
+        }
+      ]
+    },
+    {
+      "code": "LIT-PROSE",
+      "subject": "LIT",
+      "name": "Prose: types and narrative techniques",
+      "class_range": "JSS1 – SS3",
+      "exams": [
+        "BECE",
+        "WAEC",
+        "NECO",
+        "JAMB"
+      ],
+      "status": "draft",
+      "subtopics": [
+        {
+          "code": "LIT-PROSE-TYPES",
+          "name": "Types of prose"
+        },
+        {
+          "code": "LIT-PROSE-POV",
+          "name": "Point of view"
+        },
+        {
+          "code": "LIT-PROSE-CHARACTER",
+          "name": "Characterisation"
+        }
+      ]
+    },
+    {
+      "code": "LIT-POETRY",
+      "subject": "LIT",
+      "name": "Poetry: types and devices",
+      "class_range": "JSS1 – SS3",
+      "exams": [
+        "BECE",
+        "WAEC",
+        "NECO",
+        "JAMB"
+      ],
+      "status": "draft",
+      "subtopics": [
+        {
+          "code": "LIT-POETRY-TYPES",
+          "name": "Types of poetry"
+        },
+        {
+          "code": "LIT-POETRY-DEVICES",
+          "name": "Poetic devices and imagery"
+        },
+        {
+          "code": "LIT-POETRY-SOUND",
+          "name": "Rhyme, rhythm and sound devices"
+        }
+      ]
+    },
+    {
+      "code": "LIT-FIGURES",
+      "subject": "LIT",
+      "name": "Figures of speech",
+      "class_range": "JSS1 – SS3",
+      "exams": [
+        "BECE",
+        "WAEC",
+        "NECO",
+        "JAMB"
+      ],
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "LIT-TERMS",
+      "subject": "LIT",
+      "name": "General literary terms",
+      "class_range": "JSS3 – SS3",
+      "exams": [
+        "WAEC",
+        "NECO",
+        "JAMB"
+      ],
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "LIT-APPRECIATION",
+      "subject": "LIT",
+      "name": "Literary appreciation (unseen prose, poetry and drama)",
+      "class_range": "SS1 – SS3",
+      "exams": [
+        "WAEC",
+        "NECO",
+        "JAMB"
+      ],
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "LIT-SETTEXT",
+      "subject": "LIT",
+      "name": "Prescribed set texts (change by exam year — practice only)",
+      "class_range": "SS2 – SS3",
       "exams": [
         "WAEC",
         "NECO",
