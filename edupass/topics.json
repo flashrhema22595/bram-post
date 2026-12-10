@@ -8,7 +8,7 @@
     "WAEC Biology syllabus",
     "JAMB UTME Mathematics syllabus",
     "JAMB UTME Physics syllabus",
-    "Digital Technologies: drafted from WAEC/JAMB Computer Studies — not yet checked against an official copy"
+    "Digital Technologies JSS1–JSS2: Bright's lesson notes (new NERDC curriculum); JSS3: published NERDC-based scheme (draft); SS: WAEC/JAMB Computer Studies (draft)"
   ],
   "subjects": {
     "MTH": "Mathematics",
@@ -2700,7 +2700,7 @@
     {
       "code": "DT-COMPUTER",
       "subject": "DT",
-      "name": "Introduction to computers",
+      "name": "Introduction to digital technology and computers",
       "class_range": "JSS1",
       "exams": [
         "BECE",
@@ -2731,13 +2731,24 @@
     {
       "code": "DT-HISTORY",
       "subject": "DT",
-      "name": "History and generations of computers",
+      "name": "Historical development of digital devices",
       "class_range": "JSS1 – SS1",
       "exams": [
         "BECE",
         "WAEC",
         "NECO",
         "JAMB"
+      ],
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "DT-CAREERS",
+      "subject": "DT",
+      "name": "Careers in ICT, robotics and AI",
+      "class_range": "JSS1 – JSS3",
+      "exams": [
+        "BECE"
       ],
       "status": "draft",
       "subtopics": []
@@ -2804,6 +2815,10 @@
         {
           "code": "DT-MEMORY-STORAGE",
           "name": "Memory vs storage devices"
+        },
+        {
+          "code": "DT-MEMORY-UNITS",
+          "name": "Storage units (bit, byte, KB, MB, GB)"
         }
       ]
     },
@@ -2821,28 +2836,12 @@
       "subtopics": []
     },
     {
-      "code": "DT-NUMSYS",
+      "code": "DT-BOOT",
       "subject": "DT",
-      "name": "Number systems in computing",
-      "class_range": "JSS2 – SS1",
+      "name": "Booting and shutting down a computer",
+      "class_range": "JSS1",
       "exams": [
-        "BECE",
-        "WAEC",
-        "NECO",
-        "JAMB"
-      ],
-      "status": "draft",
-      "subtopics": []
-    },
-    {
-      "code": "DT-LOGIC",
-      "subject": "DT",
-      "name": "Logic gates and truth tables",
-      "class_range": "SS2",
-      "exams": [
-        "WAEC",
-        "NECO",
-        "JAMB"
+        "BECE"
       ],
       "status": "draft",
       "subtopics": []
@@ -2876,7 +2875,7 @@
       "subtopics": [
         {
           "code": "DT-APPS-WORD",
-          "name": "Word processing"
+          "name": "Word processing (MS Word)"
         },
         {
           "code": "DT-APPS-SPREADSHEET",
@@ -2884,7 +2883,7 @@
         },
         {
           "code": "DT-APPS-PRESENT",
-          "name": "Presentations"
+          "name": "Presentations (PowerPoint)"
         },
         {
           "code": "DT-APPS-DATABASE",
@@ -2893,10 +2892,45 @@
       ]
     },
     {
-      "code": "DT-INTERNET",
+      "code": "DT-GRAPHICS",
       "subject": "DT",
-      "name": "Internet and email",
-      "class_range": "JSS2 – SS2",
+      "name": "Graphic design and 3D modelling",
+      "class_range": "JSS1",
+      "exams": [
+        "BECE"
+      ],
+      "status": "draft",
+      "subtopics": [
+        {
+          "code": "DT-GRAPHICS-DESIGN",
+          "name": "Introduction to graphic design"
+        },
+        {
+          "code": "DT-GRAPHICS-CANVA",
+          "name": "Designing with Canva"
+        },
+        {
+          "code": "DT-GRAPHICS-PAINT3D",
+          "name": "3D modelling with Paint 3D"
+        }
+      ]
+    },
+    {
+      "code": "DT-MEDIA",
+      "subject": "DT",
+      "name": "Digital media",
+      "class_range": "JSS1",
+      "exams": [
+        "BECE"
+      ],
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "DT-DATAPROC",
+      "subject": "DT",
+      "name": "Data processing and file organisation",
+      "class_range": "JSS1 – SS3",
       "exams": [
         "BECE",
         "WAEC",
@@ -2909,9 +2943,145 @@
     {
       "code": "DT-NETWORK",
       "subject": "DT",
-      "name": "Computer networks",
-      "class_range": "SS2",
+      "name": "Computer communication and networks",
+      "class_range": "JSS1 – SS2",
       "exams": [
+        "BECE",
+        "WAEC",
+        "NECO",
+        "JAMB"
+      ],
+      "status": "draft",
+      "subtopics": [
+        {
+          "code": "DT-NETWORK-COMMS",
+          "name": "Basic computer communication"
+        },
+        {
+          "code": "DT-NETWORK-COMPONENTS",
+          "name": "Components of a network"
+        },
+        {
+          "code": "DT-NETWORK-TOPOLOGY",
+          "name": "Network topologies"
+        }
+      ]
+    },
+    {
+      "code": "DT-INTERNET",
+      "subject": "DT",
+      "name": "Internet and web services",
+      "class_range": "JSS1 – SS2",
+      "exams": [
+        "BECE",
+        "WAEC",
+        "NECO",
+        "JAMB"
+      ],
+      "status": "draft",
+      "subtopics": [
+        {
+          "code": "DT-INTERNET-CONCEPTS",
+          "name": "Basic internet concepts"
+        },
+        {
+          "code": "DT-INTERNET-WEB",
+          "name": "Web services and browsers"
+        },
+        {
+          "code": "DT-INTERNET-SEARCH",
+          "name": "Search engines"
+        },
+        {
+          "code": "DT-INTERNET-EMAIL",
+          "name": "Email and online communication"
+        }
+      ]
+    },
+    {
+      "code": "DT-SAFETY",
+      "subject": "DT",
+      "name": "Online safety, ethics and viruses",
+      "class_range": "JSS1 – SS3",
+      "exams": [
+        "BECE",
+        "WAEC",
+        "NECO",
+        "JAMB"
+      ],
+      "status": "draft",
+      "subtopics": [
+        {
+          "code": "DT-SAFETY-RULES",
+          "name": "Online safety rules"
+        },
+        {
+          "code": "DT-SAFETY-PRIVACY",
+          "name": "Online privacy and security"
+        },
+        {
+          "code": "DT-SAFETY-SPAM",
+          "name": "Spam and online threats"
+        },
+        {
+          "code": "DT-SAFETY-VIRUS",
+          "name": "Viruses and antivirus"
+        },
+        {
+          "code": "DT-SAFETY-IP",
+          "name": "Intellectual property"
+        },
+        {
+          "code": "DT-SAFETY-DEVICE",
+          "name": "Safety features on digital devices"
+        },
+        {
+          "code": "DT-SAFETY-CITIZEN",
+          "name": "Digital citizenship and the Cybercrime Act"
+        }
+      ]
+    },
+    {
+      "code": "DT-CYBER",
+      "subject": "DT",
+      "name": "Cybersecurity and data protection",
+      "class_range": "JSS2 – SS3",
+      "exams": [
+        "BECE",
+        "WAEC",
+        "NECO",
+        "JAMB"
+      ],
+      "status": "draft",
+      "subtopics": [
+        {
+          "code": "DT-CYBER-AWARE",
+          "name": "Cybersecurity awareness"
+        },
+        {
+          "code": "DT-CYBER-DATAPROT",
+          "name": "Data protection"
+        }
+      ]
+    },
+    {
+      "code": "DT-EWASTE",
+      "subject": "DT",
+      "name": "Computer waste management",
+      "class_range": "JSS1",
+      "exams": [
+        "BECE"
+      ],
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "DT-NUMSYS",
+      "subject": "DT",
+      "name": "Number systems in computing",
+      "class_range": "JSS2 – SS1",
+      "exams": [
+        "BECE",
         "WAEC",
         "NECO",
         "JAMB"
@@ -2920,12 +3090,11 @@
       "subtopics": []
     },
     {
-      "code": "DT-SAFETY",
+      "code": "DT-LOGIC",
       "subject": "DT",
-      "name": "Computer ethics, safety and viruses",
-      "class_range": "JSS1 – SS3",
+      "name": "Logic gates and truth tables",
+      "class_range": "SS2",
       "exams": [
-        "BECE",
         "WAEC",
         "NECO",
         "JAMB"
@@ -2957,21 +3126,96 @@
         {
           "code": "DT-PROGRAM-LANG",
           "name": "Programming languages and coding"
+        },
+        {
+          "code": "DT-PROGRAM-BLOCK",
+          "name": "Block coding"
+        },
+        {
+          "code": "DT-PROGRAM-VARIABLES",
+          "name": "Variables"
+        },
+        {
+          "code": "DT-PROGRAM-CONDITIONS",
+          "name": "Conditions (if/else)"
+        },
+        {
+          "code": "DT-PROGRAM-LOOPS",
+          "name": "Loops"
+        },
+        {
+          "code": "DT-PROGRAM-DEBUG",
+          "name": "Debugging"
+        },
+        {
+          "code": "DT-PROGRAM-GAMES",
+          "name": "Game development with visual programming"
         }
       ]
     },
     {
-      "code": "DT-DATAPROC",
+      "code": "DT-WEB",
       "subject": "DT",
-      "name": "Data processing and file organisation",
-      "class_range": "SS2 – SS3",
+      "name": "Web design (HTML and CSS)",
+      "class_range": "JSS3 – SS3",
       "exams": [
+        "BECE",
         "WAEC",
         "NECO",
         "JAMB"
       ],
       "status": "draft",
       "subtopics": []
+    },
+    {
+      "code": "DT-APPDEV",
+      "subject": "DT",
+      "name": "Building mobile apps",
+      "class_range": "JSS3",
+      "exams": [
+        "BECE"
+      ],
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "DT-EMERGING",
+      "subject": "DT",
+      "name": "Emerging technologies",
+      "class_range": "JSS2 – SS3",
+      "exams": [
+        "BECE",
+        "WAEC",
+        "NECO",
+        "JAMB"
+      ],
+      "status": "draft",
+      "subtopics": [
+        {
+          "code": "DT-EMERGING-AI",
+          "name": "Artificial intelligence"
+        },
+        {
+          "code": "DT-EMERGING-AIUSES",
+          "name": "Real-life applications of AI"
+        },
+        {
+          "code": "DT-EMERGING-ROBOTICS",
+          "name": "Introduction to robotics"
+        },
+        {
+          "code": "DT-EMERGING-ROBOTPARTS",
+          "name": "Parts and movements of a robot"
+        },
+        {
+          "code": "DT-EMERGING-CLOUD",
+          "name": "Cloud computing"
+        },
+        {
+          "code": "DT-EMERGING-IOT",
+          "name": "IoT and blockchain"
+        }
+      ]
     },
     {
       "code": "DT-SYSDEV",
@@ -2994,20 +3238,6 @@
       "exams": [
         "WAEC",
         "NECO"
-      ],
-      "status": "draft",
-      "subtopics": []
-    },
-    {
-      "code": "DT-EMERGING",
-      "subject": "DT",
-      "name": "Emerging technologies (AI, robotics, IoT)",
-      "class_range": "JSS3 – SS3",
-      "exams": [
-        "BECE",
-        "WAEC",
-        "NECO",
-        "JAMB"
       ],
       "status": "draft",
       "subtopics": []
