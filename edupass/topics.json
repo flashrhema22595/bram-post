@@ -8,7 +8,7 @@
     "WAEC Biology syllabus",
     "JAMB UTME Mathematics syllabus",
     "JAMB UTME Physics syllabus",
-    "Digital Technologies JSS1–JSS2: Bright's lesson notes (new NERDC curriculum); JSS3: published NERDC-based scheme (draft); SS: WAEC/JAMB Computer Studies (draft)"
+    "Digital Technologies JSS1–JSS2: Bright's lesson notes (new NERDC curriculum); JSS3: published NERDC-based scheme (draft); SS1–SS2: Bright's lesson notes; SS3: WAEC/JAMB Computer Studies (draft)"
   ],
   "subjects": {
     "MTH": "Mathematics",
@@ -2888,6 +2888,18 @@
         {
           "code": "DT-APPS-DATABASE",
           "name": "Databases"
+        },
+        {
+          "code": "DT-APPS-MAILMERGE",
+          "name": "Advanced word processing (mail merge, macros, templates)"
+        },
+        {
+          "code": "DT-APPS-PIVOT",
+          "name": "Advanced spreadsheets (pivot tables, financial models)"
+        },
+        {
+          "code": "DT-APPS-DBMGMT",
+          "name": "Practical database management"
         }
       ]
     },
@@ -3061,6 +3073,22 @@
         {
           "code": "DT-CYBER-DATAPROT",
           "name": "Data protection"
+        },
+        {
+          "code": "DT-CYBER-THREATS",
+          "name": "Cyber threats"
+        },
+        {
+          "code": "DT-CYBER-DEFENSE",
+          "name": "Cyber defence"
+        },
+        {
+          "code": "DT-CYBER-HACKING",
+          "name": "Ethical hacking and penetration testing"
+        },
+        {
+          "code": "DT-CYBER-LAWS",
+          "name": "Cyber laws and digital rights"
         }
       ]
     },
@@ -3078,7 +3106,7 @@
     {
       "code": "DT-NUMSYS",
       "subject": "DT",
-      "name": "Number systems in computing",
+      "name": "Number systems and data representation",
       "class_range": "JSS2 – SS1",
       "exams": [
         "BECE",
@@ -3087,7 +3115,16 @@
         "JAMB"
       ],
       "status": "draft",
-      "subtopics": []
+      "subtopics": [
+        {
+          "code": "DT-NUMSYS-CONVERT",
+          "name": "Binary, octal and hexadecimal"
+        },
+        {
+          "code": "DT-NUMSYS-DATAREP",
+          "name": "Data representation (bits, characters, ASCII)"
+        }
+      ]
     },
     {
       "code": "DT-LOGIC",
@@ -3150,13 +3187,25 @@
         {
           "code": "DT-PROGRAM-GAMES",
           "name": "Game development with visual programming"
+        },
+        {
+          "code": "DT-PROGRAM-PYTHONJS",
+          "name": "Python and JavaScript"
+        },
+        {
+          "code": "DT-PROGRAM-DATATYPES",
+          "name": "Data types and operators"
+        },
+        {
+          "code": "DT-PROGRAM-FUNCTIONS",
+          "name": "Functions"
         }
       ]
     },
     {
       "code": "DT-WEB",
       "subject": "DT",
-      "name": "Web design (HTML and CSS)",
+      "name": "Web design and publishing",
       "class_range": "JSS3 – SS3",
       "exams": [
         "BECE",
@@ -3165,15 +3214,31 @@
         "JAMB"
       ],
       "status": "draft",
-      "subtopics": []
+      "subtopics": [
+        {
+          "code": "DT-WEB-HTMLCSS",
+          "name": "HTML and CSS basics"
+        },
+        {
+          "code": "DT-WEB-SITES",
+          "name": "Building multi-page websites"
+        },
+        {
+          "code": "DT-WEB-HOSTING",
+          "name": "Domains, hosting and publishing"
+        }
+      ]
     },
     {
       "code": "DT-APPDEV",
       "subject": "DT",
-      "name": "Building mobile apps",
-      "class_range": "JSS3",
+      "name": "Mobile app development",
+      "class_range": "JSS3 – SS2",
       "exams": [
-        "BECE"
+        "BECE",
+        "WAEC",
+        "NECO",
+        "JAMB"
       ],
       "status": "draft",
       "subtopics": []
@@ -3212,10 +3277,67 @@
           "name": "Cloud computing"
         },
         {
+          "code": "DT-EMERGING-CLOUDMODELS",
+          "name": "Cloud service models (SaaS, PaaS, IaaS)"
+        },
+        {
           "code": "DT-EMERGING-IOT",
-          "name": "IoT and blockchain"
+          "name": "Internet of Things (IoT)"
+        },
+        {
+          "code": "DT-EMERGING-BLOCKCHAIN",
+          "name": "Blockchain and cryptocurrency"
+        },
+        {
+          "code": "DT-EMERGING-ML",
+          "name": "Machine learning basics"
         }
       ]
+    },
+    {
+      "code": "DT-SOCIAL",
+      "subject": "DT",
+      "name": "Social media technologies",
+      "class_range": "SS1",
+      "exams": [
+        "WAEC",
+        "NECO"
+      ],
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "DT-DATASCI",
+      "subject": "DT",
+      "name": "Data science and big data",
+      "class_range": "SS2",
+      "exams": [
+        "WAEC",
+        "NECO"
+      ],
+      "status": "draft",
+      "subtopics": [
+        {
+          "code": "DT-DATASCI-BASICS",
+          "name": "Data collection, storage and cleaning"
+        },
+        {
+          "code": "DT-DATASCI-BIGDATA",
+          "name": "Big data and analytics"
+        }
+      ]
+    },
+    {
+      "code": "DT-ENTREP",
+      "subject": "DT",
+      "name": "Digital entrepreneurship (e-commerce, freelancing)",
+      "class_range": "SS2",
+      "exams": [
+        "WAEC",
+        "NECO"
+      ],
+      "status": "draft",
+      "subtopics": []
     },
     {
       "code": "DT-SYSDEV",
@@ -3233,8 +3355,8 @@
     {
       "code": "DT-MAINT",
       "subject": "DT",
-      "name": "Computer maintenance",
-      "class_range": "SS2",
+      "name": "Computer maintenance and safety",
+      "class_range": "SS1 – SS2",
       "exams": [
         "WAEC",
         "NECO"
