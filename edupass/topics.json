@@ -12,6 +12,8 @@
     "JAMB Use of English syllabus",
     "WAEC and JAMB Economics syllabuses",
     "JAMB Literature in English syllabus (general principles only; set texts excluded)",
+    "WAEC Government syllabus",
+    "WAEC Civic Education syllabus",
     "Digital Technologies JSS1–JSS2: Bright's lesson notes (new NERDC curriculum); JSS3: published NERDC-based scheme (draft); SS1–SS2: Bright's lesson notes; SS3: WAEC/JAMB Computer Studies (draft)"
   ],
   "subjects": {
@@ -22,8 +24,17 @@
     "BIO": "Biology",
     "ECO": "Economics",
     "LIT": "Literature in English",
-    "DT": "Digital Technologies / Computer Studies"
+    "DT": "Digital Technologies / Computer Studies",
+    "GOV": "Government",
+    "CIV": "Civic Education"
   },
+  "practice_only_subjects": [
+    "GOV",
+    "CIV"
+  ],
+  "practice_only_topics": [
+    "LIT-SETTEXT"
+  ],
   "subject_names_for_jss": {
     "ENG": "English Studies",
     "LIT": "English Studies",
@@ -4410,6 +4421,564 @@
       "subject": "DT",
       "name": "Computer maintenance and safety",
       "class_range": "SS1 – SS2",
+      "exams": [
+        "WAEC",
+        "NECO"
+      ],
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "GOV-MEANING",
+      "subject": "GOV",
+      "name": "Meaning and scope of government",
+      "class_range": "SS1",
+      "exams": [
+        "WAEC",
+        "NECO",
+        "JAMB"
+      ],
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "GOV-CONCEPTS",
+      "subject": "GOV",
+      "name": "Basic concepts (state, nation, power, authority, sovereignty, legitimacy)",
+      "class_range": "SS1",
+      "exams": [
+        "WAEC",
+        "NECO",
+        "JAMB"
+      ],
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "GOV-IDEOLOGY",
+      "subject": "GOV",
+      "name": "Political ideologies and forms of rule",
+      "class_range": "SS1 – SS2",
+      "exams": [
+        "WAEC",
+        "NECO",
+        "JAMB"
+      ],
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "GOV-PRINCIPLES",
+      "subject": "GOV",
+      "name": "Principles of government",
+      "class_range": "SS1 – SS2",
+      "exams": [
+        "WAEC",
+        "NECO",
+        "JAMB"
+      ],
+      "status": "draft",
+      "subtopics": [
+        {
+          "code": "GOV-PRINCIPLES-RULELAW",
+          "name": "Rule of law"
+        },
+        {
+          "code": "GOV-PRINCIPLES-RIGHTS",
+          "name": "Fundamental human rights"
+        },
+        {
+          "code": "GOV-PRINCIPLES-SEPPOWERS",
+          "name": "Separation of powers and checks and balances"
+        },
+        {
+          "code": "GOV-PRINCIPLES-CONSTITUTIONALISM",
+          "name": "Constitutionalism and representative government"
+        },
+        {
+          "code": "GOV-PRINCIPLES-DECENTRAL",
+          "name": "Centralisation and decentralisation"
+        }
+      ]
+    },
+    {
+      "code": "GOV-CONSTITUTION",
+      "subject": "GOV",
+      "name": "Constitutions",
+      "class_range": "SS1",
+      "exams": [
+        "WAEC",
+        "NECO",
+        "JAMB"
+      ],
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "GOV-ORGANS",
+      "subject": "GOV",
+      "name": "Organs of government",
+      "class_range": "SS1",
+      "exams": [
+        "WAEC",
+        "NECO",
+        "JAMB"
+      ],
+      "status": "draft",
+      "subtopics": [
+        {
+          "code": "GOV-ORGANS-EXEC",
+          "name": "The executive"
+        },
+        {
+          "code": "GOV-ORGANS-LEGIS",
+          "name": "The legislature"
+        },
+        {
+          "code": "GOV-ORGANS-JUDIC",
+          "name": "The judiciary and judicial independence"
+        }
+      ]
+    },
+    {
+      "code": "GOV-SYSTEMS",
+      "subject": "GOV",
+      "name": "Systems of government",
+      "class_range": "SS1 – SS2",
+      "exams": [
+        "WAEC",
+        "NECO",
+        "JAMB"
+      ],
+      "status": "draft",
+      "subtopics": [
+        {
+          "code": "GOV-SYSTEMS-UNITARY",
+          "name": "Unitary system"
+        },
+        {
+          "code": "GOV-SYSTEMS-FEDERAL",
+          "name": "Federal system"
+        },
+        {
+          "code": "GOV-SYSTEMS-CONFED",
+          "name": "Confederal system"
+        },
+        {
+          "code": "GOV-SYSTEMS-PRESIDENTIAL",
+          "name": "Presidential system"
+        },
+        {
+          "code": "GOV-SYSTEMS-PARLIAMENTARY",
+          "name": "Parliamentary system"
+        }
+      ]
+    },
+    {
+      "code": "GOV-CITIZEN",
+      "subject": "GOV",
+      "name": "Citizenship",
+      "class_range": "SS1",
+      "exams": [
+        "WAEC",
+        "NECO",
+        "JAMB"
+      ],
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "GOV-PARTIES",
+      "subject": "GOV",
+      "name": "Political parties and party systems",
+      "class_range": "SS2",
+      "exams": [
+        "WAEC",
+        "NECO",
+        "JAMB"
+      ],
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "GOV-PRESSURE",
+      "subject": "GOV",
+      "name": "Pressure groups, public opinion and mass media",
+      "class_range": "SS2",
+      "exams": [
+        "WAEC",
+        "NECO",
+        "JAMB"
+      ],
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "GOV-ELECTIONS",
+      "subject": "GOV",
+      "name": "Electoral systems and processes",
+      "class_range": "SS2",
+      "exams": [
+        "WAEC",
+        "NECO",
+        "JAMB"
+      ],
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "GOV-CIVILSERVICE",
+      "subject": "GOV",
+      "name": "Civil service, public corporations and local government",
+      "class_range": "SS2 – SS3",
+      "exams": [
+        "WAEC",
+        "NECO",
+        "JAMB"
+      ],
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "GOV-PRECOLONIAL",
+      "subject": "GOV",
+      "name": "Pre-colonial political systems",
+      "class_range": "SS2",
+      "exams": [
+        "WAEC",
+        "NECO",
+        "JAMB"
+      ],
+      "status": "draft",
+      "subtopics": [
+        {
+          "code": "GOV-PRECOLONIAL-HAUSA",
+          "name": "Hausa/Fulani"
+        },
+        {
+          "code": "GOV-PRECOLONIAL-YORUBA",
+          "name": "Yoruba"
+        },
+        {
+          "code": "GOV-PRECOLONIAL-IGBO",
+          "name": "Igbo"
+        }
+      ]
+    },
+    {
+      "code": "GOV-COLONIAL",
+      "subject": "GOV",
+      "name": "Colonial administration",
+      "class_range": "SS2",
+      "exams": [
+        "WAEC",
+        "NECO",
+        "JAMB"
+      ],
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "GOV-NATIONALISM",
+      "subject": "GOV",
+      "name": "Nationalism",
+      "class_range": "SS2 – SS3",
+      "exams": [
+        "WAEC",
+        "NECO",
+        "JAMB"
+      ],
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "GOV-PREIND",
+      "subject": "GOV",
+      "name": "Pre-independence constitutions of Nigeria",
+      "class_range": "SS3",
+      "exams": [
+        "WAEC",
+        "NECO",
+        "JAMB"
+      ],
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "GOV-POSTIND",
+      "subject": "GOV",
+      "name": "Post-independence constitutions of Nigeria",
+      "class_range": "SS3",
+      "exams": [
+        "WAEC",
+        "NECO",
+        "JAMB"
+      ],
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "GOV-NGPARTIES",
+      "subject": "GOV",
+      "name": "Political parties in Nigeria",
+      "class_range": "SS3",
+      "exams": [
+        "WAEC",
+        "NECO",
+        "JAMB"
+      ],
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "GOV-MILITARY",
+      "subject": "GOV",
+      "name": "Military rule in Nigeria",
+      "class_range": "SS3",
+      "exams": [
+        "WAEC",
+        "NECO",
+        "JAMB"
+      ],
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "GOV-FEDNIG",
+      "subject": "GOV",
+      "name": "Federalism in Nigeria",
+      "class_range": "SS3",
+      "exams": [
+        "WAEC",
+        "NECO",
+        "JAMB"
+      ],
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "GOV-FOREIGN",
+      "subject": "GOV",
+      "name": "Nigeria's foreign policy",
+      "class_range": "SS3",
+      "exams": [
+        "WAEC",
+        "NECO",
+        "JAMB"
+      ],
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "GOV-INTORG",
+      "subject": "GOV",
+      "name": "International organisations (UN, Commonwealth, AU, ECOWAS)",
+      "class_range": "SS3",
+      "exams": [
+        "WAEC",
+        "NECO",
+        "JAMB"
+      ],
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "CIV-VALUES",
+      "subject": "CIV",
+      "name": "Values",
+      "class_range": "SS1",
+      "exams": [
+        "WAEC",
+        "NECO"
+      ],
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "CIV-CITIZEN",
+      "subject": "CIV",
+      "name": "Citizenship and nationalism",
+      "class_range": "SS1",
+      "exams": [
+        "WAEC",
+        "NECO"
+      ],
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "CIV-RIGHTS",
+      "subject": "CIV",
+      "name": "Human rights",
+      "class_range": "SS1 – SS2",
+      "exams": [
+        "WAEC",
+        "NECO"
+      ],
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "CIV-LAW",
+      "subject": "CIV",
+      "name": "Law and order",
+      "class_range": "SS1",
+      "exams": [
+        "WAEC",
+        "NECO"
+      ],
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "CIV-PARENTING",
+      "subject": "CIV",
+      "name": "Responsible parenthood",
+      "class_range": "SS1",
+      "exams": [
+        "WAEC",
+        "NECO"
+      ],
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "CIV-TRAFFIC",
+      "subject": "CIV",
+      "name": "Traffic regulations",
+      "class_range": "SS1",
+      "exams": [
+        "WAEC",
+        "NECO"
+      ],
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "CIV-RELATIONS",
+      "subject": "CIV",
+      "name": "Interpersonal and inter-communal relationships",
+      "class_range": "SS1 – SS2",
+      "exams": [
+        "WAEC",
+        "NECO"
+      ],
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "CIV-CULTISM",
+      "subject": "CIV",
+      "name": "Cultism",
+      "class_range": "SS2",
+      "exams": [
+        "WAEC",
+        "NECO"
+      ],
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "CIV-DRUGS",
+      "subject": "CIV",
+      "name": "Drugs and drug abuse",
+      "class_range": "SS1 – SS2",
+      "exams": [
+        "WAEC",
+        "NECO"
+      ],
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "CIV-TRAFFICKING",
+      "subject": "CIV",
+      "name": "Human trafficking",
+      "class_range": "SS2",
+      "exams": [
+        "WAEC",
+        "NECO"
+      ],
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "CIV-HIV",
+      "subject": "CIV",
+      "name": "HIV/AIDS",
+      "class_range": "SS2",
+      "exams": [
+        "WAEC",
+        "NECO"
+      ],
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "CIV-YOUTH",
+      "subject": "CIV",
+      "name": "Youth empowerment",
+      "class_range": "SS2 – SS3",
+      "exams": [
+        "WAEC",
+        "NECO"
+      ],
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "CIV-GOVT",
+      "subject": "CIV",
+      "name": "Structure and functions of government",
+      "class_range": "SS2",
+      "exams": [
+        "WAEC",
+        "NECO"
+      ],
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "CIV-DEMOCRACY",
+      "subject": "CIV",
+      "name": "Democracy, rule of law and national development",
+      "class_range": "SS2 – SS3",
+      "exams": [
+        "WAEC",
+        "NECO"
+      ],
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "CIV-APATHY",
+      "subject": "CIV",
+      "name": "Political apathy",
+      "class_range": "SS3",
+      "exams": [
+        "WAEC",
+        "NECO"
+      ],
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "CIV-CIVILSOC",
+      "subject": "CIV",
+      "name": "Civil society and popular participation",
+      "class_range": "SS3",
+      "exams": [
+        "WAEC",
+        "NECO"
+      ],
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "CIV-PUBSERVICE",
+      "subject": "CIV",
+      "name": "Public service in a democracy",
+      "class_range": "SS3",
       "exams": [
         "WAEC",
         "NECO"
