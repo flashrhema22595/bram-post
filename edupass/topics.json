@@ -26,11 +26,15 @@
     "LIT": "Literature in English",
     "DT": "Digital Technologies / Computer Studies",
     "GOV": "Government",
-    "CIV": "Civic Education"
+    "CIV": "Civic Education",
+    "CRS": "Christian Religious Studies",
+    "MKT": "Marketing"
   },
   "practice_only_subjects": [
     "GOV",
-    "CIV"
+    "CIV",
+    "CRS",
+    "MKT"
   ],
   "practice_only_topics": [
     "LIT-SETTEXT"
@@ -4979,6 +4983,412 @@
       "subject": "CIV",
       "name": "Public service in a democracy",
       "class_range": "SS3",
+      "exams": [
+        "WAEC",
+        "NECO"
+      ],
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "CRS-CREATION",
+      "subject": "CRS",
+      "name": "Creation and the fall of man",
+      "class_range": "SS1 – SS3",
+      "exams": [
+        "WAEC",
+        "NECO",
+        "JAMB"
+      ],
+      "status": "draft",
+      "subtopics": [
+        {
+          "code": "CRS-CREATION-CREATION",
+          "name": "The creation"
+        },
+        {
+          "code": "CRS-CREATION-FALL",
+          "name": "The fall of man"
+        },
+        {
+          "code": "CRS-CREATION-NOAH",
+          "name": "Noah and the flood"
+        }
+      ]
+    },
+    {
+      "code": "CRS-PATRIARCHS",
+      "subject": "CRS",
+      "name": "The patriarchs (Abraham, Isaac, Jacob, Joseph)",
+      "class_range": "SS1 – SS3",
+      "exams": [
+        "WAEC",
+        "NECO",
+        "JAMB"
+      ],
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "CRS-MOSES",
+      "subject": "CRS",
+      "name": "Moses, the Exodus and the wilderness journey",
+      "class_range": "SS1 – SS3",
+      "exams": [
+        "WAEC",
+        "NECO",
+        "JAMB"
+      ],
+      "status": "draft",
+      "subtopics": [
+        {
+          "code": "CRS-MOSES-EXODUS",
+          "name": "Moses and the Exodus"
+        },
+        {
+          "code": "CRS-MOSES-COMMANDMENTS",
+          "name": "The Ten Commandments and the covenant"
+        },
+        {
+          "code": "CRS-MOSES-WILDERNESS",
+          "name": "The wilderness journey"
+        }
+      ]
+    },
+    {
+      "code": "CRS-JUDGES",
+      "subject": "CRS",
+      "name": "The judges, Eli and Samuel",
+      "class_range": "SS1 – SS3",
+      "exams": [
+        "WAEC",
+        "NECO",
+        "JAMB"
+      ],
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "CRS-MONARCHY",
+      "subject": "CRS",
+      "name": "The monarchy (Saul, David, Solomon) and the divided kingdom",
+      "class_range": "SS1 – SS3",
+      "exams": [
+        "WAEC",
+        "NECO",
+        "JAMB"
+      ],
+      "status": "draft",
+      "subtopics": [
+        {
+          "code": "CRS-MONARCHY-KINGS",
+          "name": "Saul, David and Solomon"
+        },
+        {
+          "code": "CRS-MONARCHY-DIVISION",
+          "name": "Division of the kingdom"
+        }
+      ]
+    },
+    {
+      "code": "CRS-PROPHETS",
+      "subject": "CRS",
+      "name": "The prophets",
+      "class_range": "SS1 – SS3",
+      "exams": [
+        "WAEC",
+        "NECO",
+        "JAMB"
+      ],
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "CRS-EXILE",
+      "subject": "CRS",
+      "name": "Exile and return",
+      "class_range": "SS1 – SS3",
+      "exams": [
+        "WAEC",
+        "NECO",
+        "JAMB"
+      ],
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "CRS-LEADERSHIP",
+      "subject": "CRS",
+      "name": "Leadership and covenant in the Old Testament",
+      "class_range": "SS1 – SS3",
+      "exams": [
+        "WAEC",
+        "NECO",
+        "JAMB"
+      ],
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "CRS-JESUSLIFE",
+      "subject": "CRS",
+      "name": "Birth and early life of Jesus",
+      "class_range": "SS1 – SS3",
+      "exams": [
+        "WAEC",
+        "NECO",
+        "JAMB"
+      ],
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "CRS-MINISTRY",
+      "subject": "CRS",
+      "name": "The ministry of Jesus",
+      "class_range": "SS1 – SS3",
+      "exams": [
+        "WAEC",
+        "NECO",
+        "JAMB"
+      ],
+      "status": "draft",
+      "subtopics": [
+        {
+          "code": "CRS-MINISTRY-TEACHINGS",
+          "name": "Teachings of Jesus"
+        },
+        {
+          "code": "CRS-MINISTRY-MIRACLES",
+          "name": "Miracles of Jesus"
+        }
+      ]
+    },
+    {
+      "code": "CRS-PASSION",
+      "subject": "CRS",
+      "name": "The passion, death and resurrection of Jesus",
+      "class_range": "SS1 – SS3",
+      "exams": [
+        "WAEC",
+        "NECO",
+        "JAMB"
+      ],
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "CRS-EARLYCHURCH",
+      "subject": "CRS",
+      "name": "The early church",
+      "class_range": "SS1 – SS3",
+      "exams": [
+        "WAEC",
+        "NECO",
+        "JAMB"
+      ],
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "CRS-EPISTLES",
+      "subject": "CRS",
+      "name": "The epistles",
+      "class_range": "SS1 – SS3",
+      "exams": [
+        "WAEC",
+        "NECO",
+        "JAMB"
+      ],
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "CRS-LIVING",
+      "subject": "CRS",
+      "name": "Christian living",
+      "class_range": "SS1 – SS3",
+      "exams": [
+        "WAEC",
+        "NECO",
+        "JAMB"
+      ],
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "MKT-CONCEPTS",
+      "subject": "MKT",
+      "name": "Basic concepts of marketing",
+      "class_range": "SS1 – SS3",
+      "exams": [
+        "WAEC",
+        "NECO"
+      ],
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "MKT-ENV",
+      "subject": "MKT",
+      "name": "The marketing environment",
+      "class_range": "SS1 – SS3",
+      "exams": [
+        "WAEC",
+        "NECO"
+      ],
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "MKT-CONSUMER",
+      "subject": "MKT",
+      "name": "Consumer behaviour",
+      "class_range": "SS1 – SS3",
+      "exams": [
+        "WAEC",
+        "NECO"
+      ],
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "MKT-SEGMENT",
+      "subject": "MKT",
+      "name": "Market segmentation",
+      "class_range": "SS1 – SS3",
+      "exams": [
+        "WAEC",
+        "NECO"
+      ],
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "MKT-RESEARCH",
+      "subject": "MKT",
+      "name": "Marketing research",
+      "class_range": "SS1 – SS3",
+      "exams": [
+        "WAEC",
+        "NECO"
+      ],
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "MKT-PRODUCT",
+      "subject": "MKT",
+      "name": "Product",
+      "class_range": "SS1 – SS3",
+      "exams": [
+        "WAEC",
+        "NECO"
+      ],
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "MKT-PRICE",
+      "subject": "MKT",
+      "name": "Price",
+      "class_range": "SS1 – SS3",
+      "exams": [
+        "WAEC",
+        "NECO"
+      ],
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "MKT-PROMOTION",
+      "subject": "MKT",
+      "name": "Promotion",
+      "class_range": "SS1 – SS3",
+      "exams": [
+        "WAEC",
+        "NECO"
+      ],
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "MKT-DISTRIB",
+      "subject": "MKT",
+      "name": "Distribution",
+      "class_range": "SS1 – SS3",
+      "exams": [
+        "WAEC",
+        "NECO"
+      ],
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "MKT-TRANSPORT",
+      "subject": "MKT",
+      "name": "Transportation",
+      "class_range": "SS1 – SS3",
+      "exams": [
+        "WAEC",
+        "NECO"
+      ],
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "MKT-WAREHOUSE",
+      "subject": "MKT",
+      "name": "Warehousing",
+      "class_range": "SS1 – SS3",
+      "exams": [
+        "WAEC",
+        "NECO"
+      ],
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "MKT-SERVICES",
+      "subject": "MKT",
+      "name": "Marketing of services",
+      "class_range": "SS1 – SS3",
+      "exams": [
+        "WAEC",
+        "NECO"
+      ],
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "MKT-INTL",
+      "subject": "MKT",
+      "name": "International marketing",
+      "class_range": "SS1 – SS3",
+      "exams": [
+        "WAEC",
+        "NECO"
+      ],
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "MKT-INSTITUTIONS",
+      "subject": "MKT",
+      "name": "Marketing institutions in Nigeria",
+      "class_range": "SS1 – SS3",
+      "exams": [
+        "WAEC",
+        "NECO"
+      ],
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "MKT-ETHICS",
+      "subject": "MKT",
+      "name": "Business ethics in marketing",
+      "class_range": "SS1 – SS3",
       "exams": [
         "WAEC",
         "NECO"
