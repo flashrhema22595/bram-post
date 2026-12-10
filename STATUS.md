@@ -1,14 +1,13 @@
 # BramPost status
 
-_Last updated: Thu 10 Dec, 07:24 (Lagos time)_
+_Last updated: Thu 10 Dec, 15:07 (Lagos time)_
 
 ✅ posted · ❌ failed · ⏳ waiting · ⏭️ skipped (account not switched on)
 
-## Coming up (32)
+## Coming up (35)
 | When (Lagos) | Post | Accounts | File |
 |---|---|---|---|
-| Wed 9 Dec, 18:00 | Can You Read This Number? 🤔 #shorts #maths | [✅ bet_youtube](https://youtube.com/shorts/ePFAnxe6ypA)<br>[✅ bet_instagram](https://www.instagram.com/reel/DgvEc1cTlfs/)<br>⏳ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/1029263932899211) | `2026-12-09-1800-bet-can-you-read-this-number.json` |
-| Thu 10 Dec, 16:00 | What Is a Computer? Data, Information & the IPO Cycle / Comp | ⏳ bet_youtube<br>⏳ bet_facebook | `2026-12-10-1600-bet-what-is-a-computer-part1.json` |
+| Thu 10 Dec, 16:00 | What Is a Computer? Data, Information & the IPO Cycle / Comp | ⏳ bet_facebook | `2026-12-10-1600-bet-what-is-a-computer-part1-facebook.json` |
 | Thu 10 Dec, 18:00 | How to Add Fractions with Different Denominators (Easy Metho | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-10-1800-bet-adding-fractions.json` |
 | Fri 11 Dec, 16:00 | Electrical Energy & kWh Explained Simply (+ Shortcut) / Phys | ⏳ bet_facebook | `2026-12-11-1600-bet-electrical-energy-kwh-facebook.json` |
 | Fri 11 Dec, 16:00 | Electrical Energy & kWh Explained Simply (+ Shortcut) / Phys | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok | `2026-12-11-1600-bet-electrical-energy-kwh.json` |
@@ -39,13 +38,23 @@ _Last updated: Thu 10 Dec, 07:24 (Lagos time)_
 | Sat 26 Dec, 16:00 | What Is Physics? Measuring Length, SI Units & Parallax Error | ⏳ bet_youtube<br>⏳ bet_facebook | `2026-12-26-1600-bet-what-is-physics.json` |
 | Mon 28 Dec, 16:00 | Comparing, Ordering & Rounding Whole Numbers / Whole Numbers | ⏳ bet_youtube<br>⏳ bet_facebook | `2026-12-28-1600-bet-comparing-ordering-rounding.json` |
 | Wed 30 Dec, 16:00 | What Is Chemistry? Branches, Uses & Lab Safety Rules | ⏳ bet_youtube<br>⏳ bet_facebook | `2026-12-30-1600-bet-what-is-chemistry.json` |
+| Fri 1 Jan, 16:00 | Approximation: Decimal Places Made Simple / Rounding Decimal | ⏳ bet_youtube<br>⏳ bet_facebook | `2027-01-01-1600-bet-approximation-decimal-places.json` |
+| Sun 3 Jan, 16:00 | Significant Figures Made Simple: Counting & Rounding (JSS1 – | ⏳ bet_youtube<br>⏳ bet_facebook | `2027-01-03-1600-bet-approximation-significant-figures.json` |
+| Tue 5 Jan, 16:00 | Approximating Calculations: Estimate Answers Fast (JSS1 – JS | ⏳ bet_youtube<br>⏳ bet_facebook | `2027-01-05-1600-bet-approximating-calculations.json` |
+| Thu 7 Jan, 16:00 | Approximation: 10 BECE-Style Exam Questions Solved (JSS1 – J | ⏳ bet_youtube<br>⏳ bet_facebook | `2027-01-07-1600-bet-approximation-exam-questions.json` |
 
-## Needs attention (0)
-_No failures._ 🎉
+## Needs attention (1)
+| When (Lagos) | Post | Accounts | File |
+|---|---|---|---|
+| Wed 9 Dec, 18:00 | Can You Read This Number? 🤔 #shorts #maths | [✅ bet_youtube](https://youtube.com/shorts/ePFAnxe6ypA)<br>[✅ bet_instagram](https://www.instagram.com/reel/DgvEc1cTlfs/)<br>❌ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/1029263932899211) | `2026-12-09-1800-bet-can-you-read-this-number.json` |
+
+Open the file in `done/` to read the error.
 
 ## Recently finished
 | When (Lagos) | Post | Accounts | File |
 |---|---|---|---|
+| Thu 10 Dec, 15:00 | What Is a Computer? Data, Information & the IPO Cycle / Comp | [✅ bet_youtube](https://youtube.com/shorts/wWCglmNP270) | `2026-12-10-1600-bet-what-is-a-computer-part1.json` |
+| Wed 9 Dec, 18:00 | Can You Read This Number? 🤔 #shorts #maths | [✅ bet_youtube](https://youtube.com/shorts/ePFAnxe6ypA)<br>[✅ bet_instagram](https://www.instagram.com/reel/DgvEc1cTlfs/)<br>❌ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/1029263932899211) | `2026-12-09-1800-bet-can-you-read-this-number.json` |
 | Wed 9 Dec, 17:45 | Place Value & Big Numbers Made Simple / Whole Numbers Part 1 | [✅ bet_facebook](https://www.facebook.com/1117369528126098/videos/2100910673947718) | `2026-12-09-1745-bet-whole-numbers-part1.json` |
 | Wed 9 Dec, 16:15 | BramPost test (will be deleted) | [✅ bet_instagram](https://www.instagram.com/reel/Dgu4okIA0SY/) | `2026-12-09-1615-bet-instagram-test.json` |
 | Wed 9 Dec, 13:45 | BramPost test #test | ✅ bet_tiktok | `2026-12-09-1345-bet-tiktok-test.json` |
