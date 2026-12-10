@@ -77,7 +77,28 @@
       "name": "Factors, multiples, LCM and HCF",
       "class_range": "JSS1",
       "status": "draft",
-      "subtopics": []
+      "subtopics": [
+        {
+          "code": "MTH-FACTORS-PRIMES",
+          "name": "Factors, multiples and prime numbers",
+          "status": "draft"
+        },
+        {
+          "code": "MTH-FACTORS-PRIMEFACT",
+          "name": "Prime factorisation (factor tree and index form)",
+          "status": "draft"
+        },
+        {
+          "code": "MTH-FACTORS-LCM",
+          "name": "Lowest common multiple (LCM)",
+          "status": "draft"
+        },
+        {
+          "code": "MTH-FACTORS-HCF",
+          "name": "Highest common factor (HCF)",
+          "status": "draft"
+        }
+      ]
     },
     {
       "code": "MTH-FRAC",
