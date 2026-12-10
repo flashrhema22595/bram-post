@@ -1,0 +1,8 @@
+{
+  "_about": "Topic labels for videos posted before labels existed. Do not add to this; new videos carry a \"topic\" field in their queue file.",
+  "videos": {
+    "2026-12-09-1745-bet-whole-numbers-part1.json": "MTH-WHOLE-PLACEVALUE",
+    "2026-12-09-1800-bet-can-you-read-this-number.json": "MTH-WHOLE-PLACEVALUE",
+    "2026-12-10-1600-bet-what-is-a-computer-part1.json": "DT-COMPUTER-DATAINFO"
+  }
+}

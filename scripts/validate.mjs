@@ -3,6 +3,9 @@ import fs from 'node:fs';
 import { readJson, p, listJson, captionFor } from './lib.mjs';
 
 const accounts = readJson('accounts.json');
+// EduPassCBT topic codes — every Bright Explains TV video must carry one (see CLAUDE.md)
+const topicDoc = fs.existsSync(p('edupass/topics.json')) ? readJson('edupass/topics.json') : { topics: [] };
+const TOPIC_CODES = new Set(topicDoc.topics.flatMap(t => [t.code, ...(t.subtopics || []).map(s => s.code)]));
 const LIMITS = { instagram: 2200, facebook: 5000, tiktok: 2200, youtube: 5000, x: 280 };
 const MAX_MB = 95; // GitHub refuses files over 100 MB
 let errors = 0, warnings = 0;
@@ -28,6 +31,12 @@ for (const f of listJson('queue')) {
       const mb = fs.statSync(p(post.video)).size / 1e6;
       if (mb > MAX_MB) err(f, `video is ${mb.toFixed(0)} MB — keep it under ${MAX_MB} MB`);
     }
+  }
+
+  if ((post.targets || []).some(k => k.startsWith('bet_'))) {
+    const codes = [].concat(post.topic || []);
+    if (!codes.length) warn(f, 'Bright Explains TV video has no "topic" — EduPassCBT cannot link it (see edupass/topics.json)');
+    for (const c of codes) if (!TOPIC_CODES.has(c)) err(f, `unknown topic "${c}" — use a code from edupass/topics.json, or add the topic there first`);
   }
 
   if (!Array.isArray(post.targets) || !post.targets.length) err(f, 'targets must be a list of account names');

@@ -37,6 +37,34 @@ files and push.** Never touch tokens; they live in GitHub Secrets.
 - Do NOT add a `status` field. The bot adds it.
 - One video can be used by several queue files.
 
+## Bright Explains TV: always add a `topic` (EduPassCBT link)
+
+Every Bright Explains TV post (any `bet_` target) must carry a `topic` field, placed
+right after `title`:
+
+```json
+  "title": "Significant Figures Made Simple: Counting & Rounding (JSS1 – JSS2)",
+  "topic": "MTH-APPROX-SF",
+```
+
+- Codes come from **`edupass/topics.json`** — the single master topic list shared with
+  the EduPassCBT exam app. Use the most specific code (a subtopic like `MTH-APPROX-SF`
+  rather than the topic `MTH-APPROX`). A video covering two subtopics can use a list:
+  `"topic": ["DT-COMPUTER-HWSW", "DT-COMPUTER-CHARS"]`.
+- A short and the long lesson on the same subtopic both get the same code. A
+  past-questions video gets the topic-level code (e.g. `MTH-APPROX`).
+- If the topic isn't in the list yet, **add it to `edupass/topics.json` first**
+  (`"status": "draft"`, class range like `"JSS1 – JSS2"`, no term/week labels).
+  Never rename or delete an existing code — EduPassCBT questions point to them.
+- Plan new lesson series from `edupass/topics.json`, so videos and exam questions use
+  the same topic names.
+- `node scripts/validate.mjs` warns on a missing topic and fails on an unknown code.
+
+Once a video is posted, EduPassCBT picks up its YouTube link automatically
+(`node scripts/edupass-lessons.mjs` → `edupass/lessons.json`), and every exam question on
+that topic shows "📺 Watch the lesson". `edupass/posted-video-topics.json` labels the few
+videos posted before this rule existed — don't add to it.
+
 ## Accounts (see accounts.json for the live list)
 
 | Brand | Accounts |

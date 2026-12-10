@@ -1,0 +1,551 @@
+{
+  "_about": "Master topic list shared by Bright Explains TV (videos) and EduPassCBT (questions). Codes never change once used. status=draft means Bright has not checked it yet.",
+  "subjects": {
+    "MTH": "Mathematics",
+    "DT": "Digital Technologies",
+    "PHY": "Physics",
+    "CHM": "Chemistry",
+    "BIO": "Biology"
+  },
+  "topics": [
+    {
+      "code": "MTH-WHOLE",
+      "subject": "MTH",
+      "name": "Whole numbers and place value",
+      "class_range": "JSS1",
+      "status": "draft",
+      "subtopics": [
+        {
+          "code": "MTH-WHOLE-PLACEVALUE",
+          "name": "Place value, reading and writing large numbers"
+        },
+        {
+          "code": "MTH-WHOLE-ROMAN",
+          "name": "Roman numerals"
+        },
+        {
+          "code": "MTH-WHOLE-ORDERROUND",
+          "name": "Comparing, ordering and rounding whole numbers"
+        }
+      ]
+    },
+    {
+      "code": "MTH-OPS",
+      "subject": "MTH",
+      "name": "Basic operations",
+      "class_range": "JSS1",
+      "status": "draft",
+      "subtopics": [
+        {
+          "code": "MTH-OPS-BODMAS",
+          "name": "Order of operations (BODMAS)"
+        }
+      ]
+    },
+    {
+      "code": "MTH-BASES",
+      "subject": "MTH",
+      "name": "Number bases",
+      "class_range": "JSS1 – JSS2",
+      "status": "draft",
+      "subtopics": [
+        {
+          "code": "MTH-BASES-BINARY",
+          "name": "What a base is; binary numbers"
+        },
+        {
+          "code": "MTH-BASES-BIN2DEC",
+          "name": "Converting base 2 to base 10"
+        },
+        {
+          "code": "MTH-BASES-DEC2BIN",
+          "name": "Converting base 10 to base 2"
+        },
+        {
+          "code": "MTH-BASES-OTHER",
+          "name": "Bases 2 to 9 and converting between them"
+        },
+        {
+          "code": "MTH-BASES-ADDSUB",
+          "name": "Adding and subtracting in different bases"
+        }
+      ]
+    },
+    {
+      "code": "MTH-FACTORS",
+      "subject": "MTH",
+      "name": "Factors, multiples, LCM and HCF",
+      "class_range": "JSS1",
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "MTH-FRAC",
+      "subject": "MTH",
+      "name": "Fractions, decimals and percentages",
+      "class_range": "JSS1 – JSS2",
+      "status": "draft",
+      "subtopics": [
+        {
+          "code": "MTH-FRAC-ADD",
+          "name": "Adding and subtracting fractions"
+        },
+        {
+          "code": "MTH-FRAC-MULTIPLY",
+          "name": "Multiplying fractions"
+        },
+        {
+          "code": "MTH-FRAC-DIVIDE",
+          "name": "Dividing fractions"
+        },
+        {
+          "code": "MTH-FRAC-DECIMALS",
+          "name": "Fractions and decimals"
+        },
+        {
+          "code": "MTH-FRAC-PERCENT",
+          "name": "Percentages"
+        }
+      ]
+    },
+    {
+      "code": "MTH-DIRECTED",
+      "subject": "MTH",
+      "name": "Directed numbers",
+      "class_range": "JSS1 – JSS2",
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "MTH-SQUARES",
+      "subject": "MTH",
+      "name": "Squares and square roots",
+      "class_range": "JSS1 – JSS2",
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "MTH-APPROX",
+      "subject": "MTH",
+      "name": "Approximation",
+      "class_range": "JSS1 – JSS2",
+      "status": "draft",
+      "subtopics": [
+        {
+          "code": "MTH-APPROX-DP",
+          "name": "Rounding and decimal places"
+        },
+        {
+          "code": "MTH-APPROX-SF",
+          "name": "Significant figures"
+        },
+        {
+          "code": "MTH-APPROX-ESTIMATE",
+          "name": "Approximating calculations (estimation)"
+        }
+      ]
+    },
+    {
+      "code": "MTH-STDFORM",
+      "subject": "MTH",
+      "name": "Standard form",
+      "class_range": "JSS2",
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "MTH-INDICES",
+      "subject": "MTH",
+      "name": "Indices",
+      "class_range": "JSS2 – JSS3",
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "MTH-RATIO",
+      "subject": "MTH",
+      "name": "Ratio, rate and proportion",
+      "class_range": "JSS2 – JSS3",
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "MTH-ARITH",
+      "subject": "MTH",
+      "name": "Everyday arithmetic",
+      "class_range": "JSS2 – JSS3",
+      "status": "draft",
+      "subtopics": [
+        {
+          "code": "MTH-ARITH-PROFITLOSS",
+          "name": "Profit and loss"
+        },
+        {
+          "code": "MTH-ARITH-SIMPLEINT",
+          "name": "Simple interest"
+        },
+        {
+          "code": "MTH-ARITH-DISCOUNT",
+          "name": "Discount and commission"
+        }
+      ]
+    },
+    {
+      "code": "MTH-COMPINT",
+      "subject": "MTH",
+      "name": "Compound interest",
+      "class_range": "JSS3",
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "MTH-ALGEXPR",
+      "subject": "MTH",
+      "name": "Algebraic expressions and simplification",
+      "class_range": "JSS1 – JSS2",
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "MTH-LINEQ",
+      "subject": "MTH",
+      "name": "Simple linear equations",
+      "class_range": "JSS1 – JSS2",
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "MTH-EXPAND",
+      "subject": "MTH",
+      "name": "Expansion and factorisation",
+      "class_range": "JSS2 – JSS3",
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "MTH-SUBJECT",
+      "subject": "MTH",
+      "name": "Substitution and change of subject",
+      "class_range": "JSS3",
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "MTH-INEQ",
+      "subject": "MTH",
+      "name": "Linear inequalities",
+      "class_range": "JSS2 – JSS3",
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "MTH-GRAPHS",
+      "subject": "MTH",
+      "name": "Graphs of linear equations",
+      "class_range": "JSS2 – JSS3",
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "MTH-SIMEQ",
+      "subject": "MTH",
+      "name": "Simultaneous linear equations",
+      "class_range": "JSS3",
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "MTH-VARIATION",
+      "subject": "MTH",
+      "name": "Variation",
+      "class_range": "JSS3",
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "MTH-ANGLES",
+      "subject": "MTH",
+      "name": "Angles",
+      "class_range": "JSS1 – JSS2",
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "MTH-PLANE",
+      "subject": "MTH",
+      "name": "Plane shapes: perimeter and area",
+      "class_range": "JSS1 – JSS2",
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "MTH-CIRCLE",
+      "subject": "MTH",
+      "name": "Circles: circumference and area",
+      "class_range": "JSS2",
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "MTH-POLYGON",
+      "subject": "MTH",
+      "name": "Angles in polygons",
+      "class_range": "JSS2",
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "MTH-SOLIDS",
+      "subject": "MTH",
+      "name": "3D shapes: surface area and volume",
+      "class_range": "JSS1 – JSS3",
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "MTH-CONSTRUCT",
+      "subject": "MTH",
+      "name": "Construction",
+      "class_range": "JSS2 – JSS3",
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "MTH-PYTHAG",
+      "subject": "MTH",
+      "name": "Pythagoras' theorem",
+      "class_range": "JSS2 – JSS3",
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "MTH-BEARINGS",
+      "subject": "MTH",
+      "name": "Scale drawing and bearings",
+      "class_range": "JSS2 – JSS3",
+      "status": "draft",
+      "subtopics": [
+        {
+          "code": "MTH-BEARINGS-COMPASS",
+          "name": "Compass and three-figure bearings"
+        }
+      ]
+    },
+    {
+      "code": "MTH-SIMILAR",
+      "subject": "MTH",
+      "name": "Similar shapes and enlargement",
+      "class_range": "JSS3",
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "MTH-TRIG",
+      "subject": "MTH",
+      "name": "Trigonometry",
+      "class_range": "JSS3",
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "MTH-DATA",
+      "subject": "MTH",
+      "name": "Data presentation",
+      "class_range": "JSS1 – JSS3",
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "MTH-AVERAGES",
+      "subject": "MTH",
+      "name": "Mean, median, mode and range",
+      "class_range": "JSS2 – JSS3",
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "MTH-PROB",
+      "subject": "MTH",
+      "name": "Probability",
+      "class_range": "JSS2 – JSS3",
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "DT-COMPUTER",
+      "subject": "DT",
+      "name": "Introduction to computers",
+      "class_range": "JSS1",
+      "status": "draft",
+      "subtopics": [
+        {
+          "code": "DT-COMPUTER-DATAINFO",
+          "name": "Data, information and the IPO cycle"
+        },
+        {
+          "code": "DT-COMPUTER-HWSW",
+          "name": "Hardware and software"
+        },
+        {
+          "code": "DT-COMPUTER-CHARS",
+          "name": "Characteristics and limitations of computers"
+        },
+        {
+          "code": "DT-COMPUTER-PARTS",
+          "name": "Parts of a computer system"
+        }
+      ]
+    },
+    {
+      "code": "DT-MEMORY",
+      "subject": "DT",
+      "name": "Computer memory and storage",
+      "class_range": "JSS1 – JSS2",
+      "status": "draft",
+      "subtopics": [
+        {
+          "code": "DT-MEMORY-RAMROM",
+          "name": "RAM and ROM"
+        },
+        {
+          "code": "DT-MEMORY-STORAGE",
+          "name": "Memory vs storage devices"
+        }
+      ]
+    },
+    {
+      "code": "PHY-INTRO",
+      "subject": "PHY",
+      "name": "What is physics",
+      "class_range": "JSS1 – SS1",
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "PHY-MEAS",
+      "subject": "PHY",
+      "name": "Measurement",
+      "class_range": "JSS1 – SS1",
+      "status": "draft",
+      "subtopics": [
+        {
+          "code": "PHY-MEAS-LENGTH",
+          "name": "Measuring length, SI units and parallax error"
+        }
+      ]
+    },
+    {
+      "code": "PHY-MASSWEIGHT",
+      "subject": "PHY",
+      "name": "Mass and weight",
+      "class_range": "JSS1 – SS1",
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "PHY-ELEC",
+      "subject": "PHY",
+      "name": "Current electricity",
+      "class_range": "SS2 – SS3",
+      "status": "draft",
+      "subtopics": [
+        {
+          "code": "PHY-ELEC-OHM",
+          "name": "Current, voltage and resistance (Ohm's law)"
+        },
+        {
+          "code": "PHY-ELEC-CIRCUITS",
+          "name": "Series and parallel circuits"
+        },
+        {
+          "code": "PHY-ELEC-ENERGY",
+          "name": "Electrical power, energy and kWh"
+        },
+        {
+          "code": "PHY-ELEC-COST",
+          "name": "Cost of electricity and safety"
+        }
+      ]
+    },
+    {
+      "code": "CHM-INTRO",
+      "subject": "CHM",
+      "name": "What is chemistry (branches, uses, lab safety)",
+      "class_range": "JSS1 – SS1",
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "CHM-FORMULA",
+      "subject": "CHM",
+      "name": "Symbols, formulae and equations",
+      "class_range": "SS1",
+      "status": "draft",
+      "subtopics": [
+        {
+          "code": "CHM-FORMULA-WRITING",
+          "name": "Writing chemical formulae"
+        },
+        {
+          "code": "CHM-FORMULA-BALANCING",
+          "name": "Balancing chemical equations"
+        }
+      ]
+    },
+    {
+      "code": "CHM-MOLE",
+      "subject": "CHM",
+      "name": "The mole concept",
+      "class_range": "SS1 – SS2",
+      "status": "draft",
+      "subtopics": [
+        {
+          "code": "CHM-MOLE-CONCEPT",
+          "name": "The mole and Avogadro's number"
+        },
+        {
+          "code": "CHM-MOLE-MOLARMASS",
+          "name": "Molar mass, mass and moles"
+        },
+        {
+          "code": "CHM-MOLE-GASVOL",
+          "name": "Moles of gases"
+        }
+      ]
+    },
+    {
+      "code": "BIO-LIVING",
+      "subject": "BIO",
+      "name": "Living and non-living things",
+      "class_range": "JSS1 – SS1",
+      "status": "draft",
+      "subtopics": [
+        {
+          "code": "BIO-LIVING-CHARACTERISTICS",
+          "name": "Characteristics of living things (MRS GREN)"
+        }
+      ]
+    },
+    {
+      "code": "BIO-RESPIRATION",
+      "subject": "BIO",
+      "name": "Respiration",
+      "class_range": "SS1 – SS2",
+      "status": "draft",
+      "subtopics": []
+    },
+    {
+      "code": "BIO-GENETICS",
+      "subject": "BIO",
+      "name": "Genetics",
+      "class_range": "SS2 – SS3",
+      "status": "draft",
+      "subtopics": [
+        {
+          "code": "BIO-GENETICS-MONOHYBRID",
+          "name": "Monohybrid cross and Punnett square"
+        }
+      ]
+    }
+  ]
+}
