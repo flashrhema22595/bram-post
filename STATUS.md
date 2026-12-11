@@ -1,13 +1,12 @@
 # BramPost status
 
-_Last updated: Fri 11 Dec, 07:15 (Lagos time)_
+_Last updated: Fri 11 Dec, 07:45 (Lagos time)_
 
 ✅ posted · ❌ failed · ⏳ waiting · ⏭️ skipped (account not switched on)
 
-## Coming up (34)
+## Coming up (33)
 | When (Lagos) | Post | Accounts | File |
 |---|---|---|---|
-| Thu 10 Dec, 18:00 | How to Add Fractions with Different Denominators (Easy Metho | [✅ bet_youtube](https://youtube.com/shorts/OV0amttH0q4)<br>[✅ bet_instagram](https://www.instagram.com/reel/DgyVLN3BIZ4/)<br>⏳ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/1190413353497679) | `2026-12-10-1800-bet-adding-fractions.json` |
 | Fri 11 Dec, 16:00 | Electrical Energy & kWh Explained Simply (+ Shortcut) / Phys | ⏳ bet_facebook | `2026-12-11-1600-bet-electrical-energy-kwh-facebook.json` |
 | Fri 11 Dec, 16:00 | Electrical Energy & kWh Explained Simply (+ Shortcut) / Phys | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok | `2026-12-11-1600-bet-electrical-energy-kwh.json` |
 | Fri 11 Dec, 18:00 | Write 'Two Million and Fifty' in Figures: The Zero Trap | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-11-1800-bet-the-zero-trap.json` |
@@ -52,6 +51,8 @@ Open the file in `done/` to read the error.
 ## Recently finished
 | When (Lagos) | Post | Accounts | File |
 |---|---|---|---|
+| Fri 11 Dec, 07:30 | Can You Read This Number? 🤔 #shorts #maths | ✅ bet_tiktok | `2026-12-11-0730-bet-can-you-read-this-number-tiktok.json` |
+| Thu 10 Dec, 18:00 | How to Add Fractions with Different Denominators (Easy Metho | [✅ bet_youtube](https://youtube.com/shorts/OV0amttH0q4)<br>[✅ bet_instagram](https://www.instagram.com/reel/DgyVLN3BIZ4/)<br>✅ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/1190413353497679) | `2026-12-10-1800-bet-adding-fractions.json` |
 | Thu 10 Dec, 16:00 | What Is a Computer? Data, Information & the IPO Cycle / Comp | [✅ bet_facebook](https://www.facebook.com/1117369528126098/videos/1452700523721964) | `2026-12-10-1600-bet-what-is-a-computer-part1-facebook.json` |
 | Thu 10 Dec, 15:00 | What Is a Computer? Data, Information & the IPO Cycle / Comp | [✅ bet_youtube](https://youtube.com/shorts/wWCglmNP270) | `2026-12-10-1600-bet-what-is-a-computer-part1.json` |
 | Wed 9 Dec, 18:00 | Can You Read This Number? 🤔 #shorts #maths | [✅ bet_youtube](https://youtube.com/shorts/ePFAnxe6ypA)<br>[✅ bet_instagram](https://www.instagram.com/reel/DgvEc1cTlfs/)<br>❌ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/1029263932899211) | `2026-12-09-1800-bet-can-you-read-this-number.json` |

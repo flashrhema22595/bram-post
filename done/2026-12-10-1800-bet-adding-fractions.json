@@ -32,9 +32,12 @@
       "url": "https://www.instagram.com/reel/DgyVLN3BIZ4/"
     },
     "bet_tiktok": {
-      "state": "pending",
-      "attempts": 2,
-      "last_error": "TikTok login failed: Refresh token is invalid or expired."
+      "state": "posted",
+      "attempts": 3,
+      "posted_at": "2026-12-11T06:45:29.604Z",
+      "id": "v_inbox_file~v2.7717933826999257102",
+      "url": null,
+      "note": "Sent to TikTok inbox — open TikTok and tap the notification to post"
     },
     "bet_facebook": {
       "state": "posted",
