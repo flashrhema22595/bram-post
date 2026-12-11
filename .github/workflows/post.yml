@@ -21,6 +21,8 @@ jobs:
         run: node scripts/post.mjs
         env:
           ALL_SECRETS: ${{ toJSON(secrets) }}
+          GH_TOKEN: ${{ secrets.GH_PAT }}
+          GH_REPO: ${{ github.repository }}
       - name: Save status back to the repo
         if: always()
         run: |

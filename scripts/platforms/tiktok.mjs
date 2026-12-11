@@ -2,11 +2,12 @@
 // they tap the notification and post it (adding the caption). No audit needed.
 // Needs secrets TT_CLIENT_KEY, TT_CLIENT_SECRET and the account's refresh token.
 import fs from 'node:fs';
+import { execFileSync } from 'node:child_process';
 import { p, secrets, getToken } from '../lib.mjs';
 
 const API = 'https://open.tiktokapis.com';
 
-export async function accessToken(refreshToken) {
+export async function accessToken(refreshToken, account) {
   const s = secrets();
   const key = s.TT_CLIENT_KEY || process.env.TT_CLIENT_KEY;
   const secret = s.TT_CLIENT_SECRET || process.env.TT_CLIENT_SECRET;
@@ -18,6 +19,13 @@ export async function accessToken(refreshToken) {
   });
   const j = await r.json();
   if (!j.access_token) throw new Error(`TikTok login failed: ${j.error_description || j.error || r.status}`);
+  // TikTok can hand out a NEW refresh token and retire the old one. Save it, or the next post fails.
+  if (account && j.refresh_token && j.refresh_token !== refreshToken && process.env.GH_TOKEN) {
+    try {
+      execFileSync('gh', ['secret', 'set', account.token_secret], { input: j.refresh_token, stdio: ['pipe', 'ignore', 'inherit'] });
+      secrets()[account.token_secret] = j.refresh_token;
+    } catch (e) { console.log(`  (could not save new TikTok token: ${e.message})`); }
+  }
   return j.access_token;
 }
 
@@ -33,8 +41,8 @@ async function call(path, at, body) {
   return j.data;
 }
 
-export async function publish({ token, videoUrl, post }) {
-  const at = await accessToken(token);
+export async function publish({ account, token, videoUrl, post }) {
+  const at = await accessToken(token, account);
   const bytes = post.video && fs.existsSync(p(post.video))
     ? fs.readFileSync(p(post.video))
     : Buffer.from(await (await fetch(videoUrl)).arrayBuffer());
@@ -66,7 +74,7 @@ export async function publish({ token, videoUrl, post }) {
 }
 
 export async function whoami({ account }) {
-  const at = await accessToken(getToken(account));
+  const at = await accessToken(getToken(account), account);
   const r = await fetch(`${API}/v2/user/info/?fields=display_name`, { headers: { Authorization: `Bearer ${at}` } });
   const j = await r.json();
   return `TikTok "${j.data?.user?.display_name || '?'}" (inbox upload)`;
