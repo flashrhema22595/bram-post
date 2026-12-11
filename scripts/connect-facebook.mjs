@@ -17,10 +17,18 @@ function report(md) {
 
 const req = JSON.parse(fs.readFileSync('connect/facebook.json', 'utf8'));
 const cfg = readJson('config.json');
-const user = secrets().FB_USER_TOKEN;
+let user = secrets().FB_USER_TOKEN;
 if (!user) { report('Status: FAILED\n\nMissing secret FB_USER_TOKEN'); process.exit(1); }
 
 const base = `https://graph.facebook.com/${cfg.graph_version}`;
+
+// Swap the short (1-2 hour) user token for a long one, so the Page token never expires.
+const { FB_APP_ID, FB_APP_SECRET } = secrets();
+if (FB_APP_ID && FB_APP_SECRET) {
+  const x = await (await fetch(`${base}/oauth/access_token?grant_type=fb_exchange_token&client_id=${encodeURIComponent(FB_APP_ID)}&client_secret=${encodeURIComponent(FB_APP_SECRET)}&fb_exchange_token=${encodeURIComponent(user)}`)).json();
+  if (x.access_token) user = x.access_token;
+  else { report(`Status: FAILED\n\nCould not extend the token: ${x.error?.message || JSON.stringify(x)}`); process.exit(1); }
+}
 const r = await fetch(`${base}/me/accounts?fields=name,id,access_token,instagram_business_account{id,username}&limit=100&access_token=${encodeURIComponent(user)}`);
 const j = await r.json();
 if (j.error) { report(`Status: FAILED\n\nMeta said: ${j.error.message}`); process.exit(1); }
