@@ -14,9 +14,11 @@
   },
   "status": {
     "bet_facebook": {
-      "state": "pending",
-      "attempts": 1,
-      "last_error": "HTTP 400: Error validating access token: Session has expired on Wednesday, 09-Dec-26 10:00:00 PST. The current time is Thursday, 10-Dec-26 15:26:15 PST."
+      "state": "posted",
+      "attempts": 2,
+      "posted_at": "2026-12-11T06:15:36.996Z",
+      "id": "1452700523721964",
+      "url": "https://www.facebook.com/1117369528126098/videos/1452700523721964"
     }
   }
 }
