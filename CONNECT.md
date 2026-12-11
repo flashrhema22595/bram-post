@@ -1,13 +1,11 @@
 # Connect
 
-_2026-12-11T05:57:09.116Z_
+_2026-12-11T06:24:08.206Z_
 
 Status: CONNECTED
 
-Page: Bright Explains TV (id 1117369528126098)
+Account: bet_tiktok
 
-Page token saved as FB_PAGE_TOKEN — expires: never
+TikTok: bright explains Tv
 
-Linked Instagram: NONE — link the Instagram account to this Page
-
-All pages seen: Bright Explains TV
+Scopes: user.info.basic,video.upload
