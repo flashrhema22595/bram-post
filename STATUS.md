@@ -1,14 +1,12 @@
 # BramPost status
 
-_Last updated: Sat 12 Dec, 15:45 (Lagos time)_
+_Last updated: Sat 12 Dec, 16:03 (Lagos time)_
 
 ✅ posted · ❌ failed · ⏳ waiting · ⏭️ skipped (account not switched on)
 
-## Coming up (30)
+## Coming up (28)
 | When (Lagos) | Post | Accounts | File |
 |---|---|---|---|
-| Sat 12 Dec, 16:00 | Bearings Made Simple: Compass & 3-Figure Bearings (+ Shortcu | ⏳ bet_facebook | `2026-12-12-1600-bet-bearings-facebook.json` |
-| Sat 12 Dec, 16:00 | Bearings Made Simple: Compass & 3-Figure Bearings (+ Shortcu | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok | `2026-12-12-1600-bet-bearings.json` |
 | Sat 12 Dec, 18:00 | Who Is Right? 2,000,050 or 2,050 / Place Value Quiz | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-12-1800-bet-who-is-right.json` |
 | Sun 13 Dec, 16:00 | Hardware vs Software, Characteristics & Limitations / Comput | ⏳ bet_youtube<br>⏳ bet_facebook | `2026-12-13-1600-bet-what-is-a-computer-part2.json` |
 | Sun 13 Dec, 18:00 | BODMAS: 6 + 4 × 2 = ? (Order of Operations Explained) | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-13-1800-bet-bodmas.json` |
@@ -48,6 +46,8 @@ Open the file in `done/` to read the error.
 ## Recently finished
 | When (Lagos) | Post | Accounts | File |
 |---|---|---|---|
+| Sat 12 Dec, 16:00 | Bearings Made Simple: Compass & 3-Figure Bearings (+ Shortcu | [✅ bet_facebook](https://www.facebook.com/1117369528126098/videos/2002989094444750) | `2026-12-12-1600-bet-bearings-facebook.json` |
+| Sat 12 Dec, 16:00 | Bearings Made Simple: Compass & 3-Figure Bearings (+ Shortcu | [✅ bet_youtube](https://youtube.com/shorts/CZLN86svrVY)<br>[✅ bet_instagram](https://www.instagram.com/reel/Dg2k5dahkY9/)<br>✅ bet_tiktok | `2026-12-12-1600-bet-bearings.json` |
 | Fri 11 Dec, 18:00 | Write 'Two Million and Fifty' in Figures: The Zero Trap | [✅ bet_youtube](https://youtube.com/shorts/AXUnZ_xtWoU)<br>[✅ bet_instagram](https://www.instagram.com/reel/Dg0N1b8ievC/)<br>✅ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/1176331358153744) | `2026-12-11-1800-bet-the-zero-trap.json` |
 | Fri 11 Dec, 16:00 | Electrical Energy & kWh Explained Simply (+ Shortcut) / Phys | [✅ bet_facebook](https://www.facebook.com/1117369528126098/videos/1138737622494653) | `2026-12-11-1600-bet-electrical-energy-kwh-facebook.json` |
 | Fri 11 Dec, 16:00 | Electrical Energy & kWh Explained Simply (+ Shortcut) / Phys | [✅ bet_youtube](https://youtube.com/shorts/PwOFtuCa2ng)<br>[✅ bet_instagram](https://www.instagram.com/reel/Dg0AHZRqzDi/)<br>✅ bet_tiktok | `2026-12-11-1600-bet-electrical-energy-kwh.json` |
