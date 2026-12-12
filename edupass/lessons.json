@@ -1,7 +1,14 @@
 {
-  "generated_at": "2026-12-10T14:19:46.015Z",
+  "generated_at": "2026-12-12T15:27:29.153Z",
   "lessons": {
     "MTH-WHOLE-PLACEVALUE": [
+      {
+        "title": "Write 'Two Million and Fifty' in Figures: The Zero Trap",
+        "kind": "short",
+        "youtube_id": "AXUnZ_xtWoU",
+        "url": "https://youtube.com/shorts/AXUnZ_xtWoU",
+        "posted_at": "2026-12-11T17:00:37.591Z"
+      },
       {
         "title": "Can You Read This Number? 🤔 #shorts #maths",
         "kind": "short",
@@ -17,6 +24,33 @@
         "youtube_id": "wWCglmNP270",
         "url": "https://www.youtube.com/watch?v=wWCglmNP270",
         "posted_at": "2026-12-10T14:07:25.535Z"
+      }
+    ],
+    "MTH-FRAC-ADD": [
+      {
+        "title": "How to Add Fractions with Different Denominators (Easy Method)",
+        "kind": "short",
+        "youtube_id": "OV0amttH0q4",
+        "url": "https://youtube.com/shorts/OV0amttH0q4",
+        "posted_at": "2026-12-10T23:26:17.859Z"
+      }
+    ],
+    "PHY-ELEC-ENERGY": [
+      {
+        "title": "Electrical Energy & kWh Explained Simply (+ Shortcut) | Physics",
+        "kind": "short",
+        "youtube_id": "PwOFtuCa2ng",
+        "url": "https://youtube.com/shorts/PwOFtuCa2ng",
+        "posted_at": "2026-12-11T15:00:44.310Z"
+      }
+    ],
+    "MTH-BEARINGS-COMPASS": [
+      {
+        "title": "Bearings Made Simple: Compass & 3-Figure Bearings (+ Shortcut) | Maths",
+        "kind": "short",
+        "youtube_id": "CZLN86svrVY",
+        "url": "https://youtube.com/shorts/CZLN86svrVY",
+        "posted_at": "2026-12-12T15:00:36.181Z"
       }
     ]
   }

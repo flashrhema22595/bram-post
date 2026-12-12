@@ -97,6 +97,9 @@ for (const file of listJson('queue')) {
 
 writeStatus(cfg, accounts);
 
+// Refresh the EduPassCBT video links (edupass/lessons.json) so newly posted lessons show "Watch the lesson".
+try { await import('./edupass-lessons.mjs'); } catch (e) { log(`  ⚠ edupass lessons not updated: ${e.message}`); }
+
 if (newFailures > 0) {
   log(`\n${newFailures} post(s) failed. See STATUS.md.`);
   process.exitCode = 1; // makes GitHub email you
