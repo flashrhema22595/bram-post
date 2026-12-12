@@ -52,5 +52,19 @@ for (const f of listJson('queue')) {
   }
 }
 
+// Videos uploaded straight to YouTube
+if (fs.existsSync(p('edupass/extra-videos.json'))) {
+  const F = 'edupass/extra-videos.json';
+  let ev; try { ev = readJson(F); } catch (e) { err(F, `not valid JSON: ${e.message}`); }
+  for (const [n, v] of (ev?.videos || []).entries()) {
+    const at = `${F} video ${n + 1}`;
+    if (!/(?:youtu\.be\/|[?&]v=|\/shorts\/|\/embed\/|\/live\/)[\w-]{11}/.test(v.youtube || '')) err(at, 'needs a YouTube link in "youtube"');
+    const codes = [].concat(v.topic || []);
+    if (!codes.length) err(at, 'needs a "topic" code');
+    for (const c of codes) if (!TOPIC_CODES.has(c)) err(at, `unknown topic "${c}"`);
+    if (!(v.title || '').trim()) err(at, 'needs a "title"');
+  }
+}
+
 console.log(`\n${errors} error(s), ${warnings} warning(s)`);
 process.exit(errors ? 1 : 0);

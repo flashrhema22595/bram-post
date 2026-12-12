@@ -1,0 +1,5 @@
+{
+  "_about": "Videos uploaded straight to YouTube (not through BramPost). Add one block per video: the YouTube link, the topic code from edupass/topics.json, and the title. EduPassCBT shows them as 'Watch the lesson' within about 15 minutes.",
+  "videos": [
+  ]
+}

@@ -61,9 +61,19 @@ right after `title`:
 - `node scripts/validate.mjs` warns on a missing topic and fails on an unknown code.
 
 Once a video is posted, EduPassCBT picks up its YouTube link automatically
-(`node scripts/edupass-lessons.mjs` → `edupass/lessons.json`), and every exam question on
+(the posting job runs `scripts/edupass-lessons.mjs` → `edupass/lessons.json`, which the app fetches when it opens), and every exam question on
 that topic shows "📺 Watch the lesson". `edupass/posted-video-topics.json` labels the few
 videos posted before this rule existed — don't add to it.
+
+Videos Bright uploads straight to YouTube (not through BramPost) go in
+**`edupass/extra-videos.json`**, one block per video:
+
+```json
+{ "youtube": "https://youtu.be/VIDEO_ID", "topic": "MTH-BEARINGS-COMPASS", "title": "Bearings Made Simple" }
+```
+
+A `/shorts/` link counts as a short; any other link as a full lesson. The next posting run
+(within 15 minutes) adds it to `lessons.json`. `validate.mjs` checks the link, code and title.
 
 ## Accounts (see accounts.json for the live list)
 
