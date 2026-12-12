@@ -1,6 +1,6 @@
 # BramPost status
 
-_Last updated: Sat 12 Dec, 08:15 (Lagos time)_
+_Last updated: Sat 12 Dec, 08:30 (Lagos time)_
 
 ✅ posted · ❌ failed · ⏳ waiting · ⏭️ skipped (account not switched on)
 
@@ -26,17 +26,17 @@ _Last updated: Sat 12 Dec, 08:15 (Lagos time)_
 | Thu 17 Dec, 18:00 | How to Write Chemical Formulas (Criss-Cross Method) | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-17-1800-bet-chemical-formulas.json` |
 | Fri 18 Dec, 16:00 | Respiration vs Breathing: What Is the Difference? / Biology | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-18-1600-bet-respiration-vs-breathing.json` |
 | Fri 18 Dec, 18:00 | RAM vs ROM: What Is the Difference? / Computer Basics | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-18-1800-bet-ram-vs-rom.json` |
-| Sat 19 Dec, 16:00 | Parts of a Computer System: System Unit, Monitor, Keyboard & | ⏳ bet_youtube<br>⏳ bet_facebook | `2026-12-19-1600-bet-parts-of-a-computer-system.json` |
-| Sun 20 Dec, 16:00 | Roman Numerals Made Simple: Read & Write Them Easily / Whole | ⏳ bet_youtube<br>⏳ bet_facebook | `2026-12-20-1600-bet-roman-numerals.json` |
-| Tue 22 Dec, 16:00 | Memory vs Storage: RAM, ROM & Hard Disk Explained Simply | ⏳ bet_youtube<br>⏳ bet_facebook | `2026-12-22-1600-bet-memory-vs-storage.json` |
-| Thu 24 Dec, 16:00 | Living and Non-living Things: MRS GREN Explained / Biology | ⏳ bet_youtube<br>⏳ bet_facebook | `2026-12-24-1600-bet-living-and-non-living.json` |
-| Sat 26 Dec, 16:00 | What Is Physics? Measuring Length, SI Units & Parallax Error | ⏳ bet_youtube<br>⏳ bet_facebook | `2026-12-26-1600-bet-what-is-physics.json` |
+| Mon 21 Dec, 16:00 | Roman Numerals Made Simple: Read & Write Them Easily / Whole | ⏳ bet_youtube<br>⏳ bet_facebook | `2026-12-21-1600-bet-roman-numerals.json` |
+| Wed 23 Dec, 16:00 | What Is Physics? Measuring Length, SI Units & Parallax Error | ⏳ bet_youtube<br>⏳ bet_facebook | `2026-12-23-1600-bet-what-is-physics.json` |
+| Fri 25 Dec, 16:00 | Parts of a Computer System: System Unit, Monitor, Keyboard & | ⏳ bet_youtube<br>⏳ bet_facebook | `2026-12-25-1600-bet-parts-of-a-computer-system.json` |
 | Mon 28 Dec, 16:00 | Comparing, Ordering & Rounding Whole Numbers / Whole Numbers | ⏳ bet_youtube<br>⏳ bet_facebook | `2026-12-28-1600-bet-comparing-ordering-rounding.json` |
-| Wed 30 Dec, 16:00 | What Is Chemistry? Branches, Uses & Lab Safety Rules | ⏳ bet_youtube<br>⏳ bet_facebook | `2026-12-30-1600-bet-what-is-chemistry.json` |
-| Fri 1 Jan, 16:00 | Approximation: Decimal Places Made Simple / Rounding Decimal | ⏳ bet_youtube<br>⏳ bet_facebook | `2027-01-01-1600-bet-approximation-decimal-places.json` |
-| Sun 3 Jan, 16:00 | Significant Figures Made Simple: Counting & Rounding (JSS1 – | ⏳ bet_youtube<br>⏳ bet_facebook | `2027-01-03-1600-bet-approximation-significant-figures.json` |
-| Tue 5 Jan, 16:00 | Approximating Calculations: Estimate Answers Fast (JSS1 – JS | ⏳ bet_youtube<br>⏳ bet_facebook | `2027-01-05-1600-bet-approximating-calculations.json` |
-| Thu 7 Jan, 16:00 | Approximation: 10 BECE-Style Exam Questions Solved (JSS1 – J | ⏳ bet_youtube<br>⏳ bet_facebook | `2027-01-07-1600-bet-approximation-exam-questions.json` |
+| Wed 30 Dec, 16:00 | Living and Non-living Things: MRS GREN Explained / Biology | ⏳ bet_youtube<br>⏳ bet_facebook | `2026-12-30-1600-bet-living-and-non-living.json` |
+| Fri 1 Jan, 16:00 | Memory vs Storage: RAM, ROM & Hard Disk Explained Simply | ⏳ bet_youtube<br>⏳ bet_facebook | `2027-01-01-1600-bet-memory-vs-storage.json` |
+| Mon 4 Jan, 16:00 | Approximation: Decimal Places Made Simple / Rounding Decimal | ⏳ bet_youtube<br>⏳ bet_facebook | `2027-01-04-1600-bet-approximation-decimal-places.json` |
+| Wed 6 Jan, 16:00 | What Is Chemistry? Branches, Uses & Lab Safety Rules | ⏳ bet_youtube<br>⏳ bet_facebook | `2027-01-06-1600-bet-what-is-chemistry.json` |
+| Mon 11 Jan, 16:00 | Significant Figures Made Simple: Counting & Rounding (JSS1 – | ⏳ bet_youtube<br>⏳ bet_facebook | `2027-01-11-1600-bet-approximation-significant-figures.json` |
+| Mon 18 Jan, 16:00 | Approximating Calculations: Estimate Answers Fast (JSS1 – JS | ⏳ bet_youtube<br>⏳ bet_facebook | `2027-01-18-1600-bet-approximating-calculations.json` |
+| Sun 24 Jan, 16:00 | Approximation: 10 BECE-Style Exam Questions Solved (JSS1 – J | ⏳ bet_youtube<br>⏳ bet_facebook | `2027-01-24-1600-bet-approximation-exam-questions.json` |
 
 ## Needs attention (1)
 | When (Lagos) | Post | Accounts | File |
