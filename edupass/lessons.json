@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T15:00:33.312Z",
+  "generated_at": "2026-12-13T17:01:50.712Z",
   "lessons": {
     "MTH-WHOLE-PLACEVALUE": [
       {
@@ -76,6 +76,15 @@
         "youtube_id": "Ljqki52J5tw",
         "url": "https://www.youtube.com/watch?v=Ljqki52J5tw",
         "posted_at": "2026-12-13T15:00:27.148Z"
+      }
+    ],
+    "MTH-OPS-BODMAS": [
+      {
+        "title": "BODMAS: 6 + 4 × 2 = ? (Order of Operations Explained)",
+        "kind": "short",
+        "youtube_id": "r6Me1J81ngo",
+        "url": "https://youtube.com/shorts/r6Me1J81ngo",
+        "posted_at": "2026-12-13T17:00:26.843Z"
       }
     ]
   }
