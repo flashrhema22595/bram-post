@@ -1,13 +1,12 @@
 # BramPost status
 
-_Last updated: Sun 13 Dec, 15:45 (Lagos time)_
+_Last updated: Sun 13 Dec, 16:00 (Lagos time)_
 
 ✅ posted · ❌ failed · ⏳ waiting · ⏭️ skipped (account not switched on)
 
-## Coming up (27)
+## Coming up (26)
 | When (Lagos) | Post | Accounts | File |
 |---|---|---|---|
-| Sun 13 Dec, 16:00 | Hardware vs Software, Characteristics & Limitations / Comput | ⏳ bet_youtube<br>⏳ bet_facebook | `2026-12-13-1600-bet-what-is-a-computer-part2.json` |
 | Sun 13 Dec, 18:00 | BODMAS: 6 + 4 × 2 = ? (Order of Operations Explained) | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-13-1800-bet-bodmas.json` |
 | Mon 14 Dec, 16:00 | Monohybrid Cross & Punnett Square Made Simple (+ Shortcut) / | ⏳ bet_facebook | `2026-12-14-1600-bet-monohybrid-cross-facebook.json` |
 | Mon 14 Dec, 16:00 | Monohybrid Cross & Punnett Square Made Simple (+ Shortcut) / | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok | `2026-12-14-1600-bet-monohybrid-cross.json` |
@@ -45,6 +44,7 @@ Open the file in `done/` to read the error.
 ## Recently finished
 | When (Lagos) | Post | Accounts | File |
 |---|---|---|---|
+| Sun 13 Dec, 16:00 | Hardware vs Software, Characteristics & Limitations / Comput | [✅ bet_youtube](https://youtube.com/shorts/Ljqki52J5tw)<br>[✅ bet_facebook](https://www.facebook.com/1117369528126098/videos/1688689539587325) | `2026-12-13-1600-bet-what-is-a-computer-part2.json` |
 | Sat 12 Dec, 18:00 | Who Is Right? 2,000,050 or 2,050 / Place Value Quiz | [✅ bet_youtube](https://youtube.com/shorts/iAeWFnP7g1Q)<br>[✅ bet_instagram](https://www.instagram.com/reel/Dg2ynd_iL-I/)<br>✅ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/1951081319601923) | `2026-12-12-1800-bet-who-is-right.json` |
 | Sat 12 Dec, 16:00 | Bearings Made Simple: Compass & 3-Figure Bearings (+ Shortcu | [✅ bet_facebook](https://www.facebook.com/1117369528126098/videos/2002989094444750) | `2026-12-12-1600-bet-bearings-facebook.json` |
 | Sat 12 Dec, 16:00 | Bearings Made Simple: Compass & 3-Figure Bearings (+ Shortcu | [✅ bet_youtube](https://youtube.com/shorts/CZLN86svrVY)<br>[✅ bet_instagram](https://www.instagram.com/reel/Dg2k5dahkY9/)<br>✅ bet_tiktok | `2026-12-12-1600-bet-bearings.json` |

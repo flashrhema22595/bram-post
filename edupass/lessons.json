@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T17:01:31.253Z",
+  "generated_at": "2026-12-13T15:00:33.312Z",
   "lessons": {
     "MTH-WHOLE-PLACEVALUE": [
       {
@@ -58,6 +58,24 @@
         "youtube_id": "CZLN86svrVY",
         "url": "https://youtube.com/shorts/CZLN86svrVY",
         "posted_at": "2026-12-12T15:00:36.181Z"
+      }
+    ],
+    "DT-COMPUTER-HWSW": [
+      {
+        "title": "Hardware vs Software, Characteristics & Limitations | Computer Part 2",
+        "kind": "lesson",
+        "youtube_id": "Ljqki52J5tw",
+        "url": "https://www.youtube.com/watch?v=Ljqki52J5tw",
+        "posted_at": "2026-12-13T15:00:27.148Z"
+      }
+    ],
+    "DT-COMPUTER-CHARS": [
+      {
+        "title": "Hardware vs Software, Characteristics & Limitations | Computer Part 2",
+        "kind": "lesson",
+        "youtube_id": "Ljqki52J5tw",
+        "url": "https://www.youtube.com/watch?v=Ljqki52J5tw",
+        "posted_at": "2026-12-13T15:00:27.148Z"
       }
     ]
   }
