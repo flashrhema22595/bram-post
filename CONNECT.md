@@ -1,11 +1,11 @@
-# Connect
+# Connect YouTube
 
-_2026-12-14T13:57:05.621Z_
+_2026-12-14T14:13:56.312Z_
 
-Status: CONNECTED
+Status: WAITING
 
-Account: dyk_tiktok
+Account: dyk_youtube
 
-TikTok: Did You Know Daily
+Open: https://www.google.com/device
 
-Scopes: user.info.basic,video.upload
+CODE: TBVF-VWLY
