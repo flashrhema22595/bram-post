@@ -16,8 +16,9 @@
   "dyk_tiktok": {
     "brand": "Did You Know Daily",
     "platform": "tiktok",
-    "enabled": false,
-    "token_secret": "TT_DYK_TOKEN"
+    "enabled": true,
+    "token_secret": "TT_DYK_TOKEN",
+    "username": "didyouknowdaily.hq"
   },
   "dyk_youtube": {
     "brand": "Did You Know Daily",
