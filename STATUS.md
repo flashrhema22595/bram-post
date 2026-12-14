@@ -1,10 +1,10 @@
 # BramPost status
 
-_Last updated: Mon 14 Dec, 16:51 (Lagos time)_
+_Last updated: Mon 14 Dec, 17:02 (Lagos time)_
 
 ✅ posted · ❌ failed · ⏳ waiting · ⏭️ skipped (account not switched on)
 
-## Coming up (60)
+## Coming up (81)
 | When (Lagos) | Post | Accounts | File |
 |---|---|---|---|
 | Mon 14 Dec, 18:00 | Mass vs Weight: What Is the Difference? (60 kg = 600 N) | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-14-1800-bet-mass-vs-weight.json` |
@@ -64,9 +64,30 @@ _Last updated: Mon 14 Dec, 16:51 (Lagos time)_
 | Thu 7 Jan, 18:00 | A Hummingbird's Heart Beats 1,000+ Times a Minute #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2027-01-07-1800-dyk-hummingbird-heart.json` |
 | Fri 8 Jan, 18:00 | Every Window Starts as Sand #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2027-01-08-1800-dyk-glass-from-sand.json` |
 | Sat 9 Jan, 18:00 | Babies Have About 300 Bones. Adults Have 206. #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2027-01-09-1800-dyk-babies-more-bones.json` |
+| Sun 10 Jan, 18:00 | This Animal Poops Perfect Cubes 🟫 #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2027-01-10-1800-dyk-wombat-cube-poop.json` |
 | Mon 11 Jan, 16:00 | BECE Maths: Significant Figures — Why 4,567 Is NOT 46 | ⏳ bet_youtube<br>⏳ bet_facebook | `2027-01-11-1600-bet-approximation-significant-figures.json` |
+| Mon 11 Jan, 18:00 | The Moon Is Slowly Leaving Earth 🌕 #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2027-01-11-1800-dyk-moon-is-leaving.json` |
+| Tue 12 Jan, 18:00 | Metal Isn't Colder Than Wood. Your Skin Is Lying #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2027-01-12-1800-dyk-metal-not-colder.json` |
+| Wed 13 Jan, 18:00 | Your Brain Runs on Just 20 Watts 🧠 #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2027-01-13-1800-dyk-brain-20-watts.json` |
+| Thu 14 Jan, 18:00 | This Shrimp Hits Twice With One Punch 🦐 #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2027-01-14-1800-dyk-mantis-shrimp-punch.json` |
+| Fri 15 Jan, 18:00 | It May Rain Diamonds on Neptune 💎 #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2027-01-15-1800-dyk-diamond-rain-neptune.json` |
+| Sat 16 Jan, 18:00 | Why Your Recorded Voice Sounds So Weird #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2027-01-16-1800-dyk-recorded-voice.json` |
+| Sun 17 Jan, 18:00 | Crows Remember Your Face for Years 🐦‍⬛ #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2027-01-17-1800-dyk-crows-remember-faces.json` |
 | Mon 18 Jan, 16:00 | BECE Maths: Estimation — Check Any Calculator Answer in 5 Se | ⏳ bet_youtube<br>⏳ bet_facebook | `2027-01-18-1600-bet-approximating-calculations.json` |
+| Mon 18 Jan, 18:00 | Mirrors Don't Flip Left and Right 🪞 #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2027-01-18-1800-dyk-mirrors-dont-flip.json` |
+| Tue 19 Jan, 18:00 | Sunsets on Mars Are Blue 🔵 #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2027-01-19-1800-dyk-mars-blue-sunset.json` |
+| Wed 20 Jan, 18:00 | Your Cat Has Never Tasted Sweet 🐈 #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2027-01-20-1800-dyk-cats-cant-taste-sweet.json` |
+| Thu 21 Jan, 18:00 | You and a Giraffe Have the Same Number of Neck Bones 🦒 #sho | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2027-01-21-1800-dyk-giraffe-neck-bones.json` |
+| Fri 22 Jan, 18:00 | Salt Doesn't Warm Ice. It Tricks It 🧂 #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2027-01-22-1800-dyk-salt-on-ice.json` |
+| Sat 23 Jan, 18:00 | The Planet Where It Rains Glass Sideways #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2027-01-23-1800-dyk-glass-rain-planet.json` |
 | Sun 24 Jan, 16:00 | BECE Maths: 10 Approximation Questions Solved (BECE-Style) | ⏳ bet_youtube<br>⏳ bet_facebook | `2027-01-24-1600-bet-approximation-exam-questions.json` |
+| Sun 24 Jan, 18:00 | Your Body Is Glowing Right Now ✨ #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2027-01-24-1800-dyk-you-are-glowing.json` |
+| Mon 25 Jan, 18:00 | Dolphins Call Each Other by Name 🐬 #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2027-01-25-1800-dyk-dolphin-names.json` |
+| Tue 26 Jan, 18:00 | Your Left Lung Is Smaller Than Your Right 🫁 #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2027-01-26-1800-dyk-left-lung-smaller.json` |
+| Wed 27 Jan, 18:00 | This Moon Has Lakes You Could Never Swim In #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2027-01-27-1800-dyk-titan-lakes.json` |
+| Thu 28 Jan, 18:00 | What Brain Freeze Really Is 🍦 #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2027-01-28-1800-dyk-brain-freeze.json` |
+| Fri 29 Jan, 18:00 | Reindeer Eyes Change Colour With the Seasons 🦌 #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2027-01-29-1800-dyk-reindeer-eyes.json` |
+| Sat 30 Jan, 18:00 | The Biggest Ocean Ever Found Is in Space 💧 #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2027-01-30-1800-dyk-biggest-ocean-space.json` |
 
 ## Needs attention (1)
 | When (Lagos) | Post | Accounts | File |
