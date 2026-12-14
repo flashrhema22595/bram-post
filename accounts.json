@@ -23,10 +23,13 @@
   "dyk_youtube": {
     "brand": "Did You Know Daily",
     "platform": "youtube",
-    "enabled": false,
+    "enabled": true,
     "token_secret": "YT_DYK_TOKEN",
-    "privacy": "private",
-    "category_id": "27"
+    "privacy": "public",
+    "category_id": "28",
+    "ai_disclosure": true,
+    "handle": "@didyouknowdaily_hq",
+    "channel_name": "Did You Know Daily HQ"
   },
   "dyk_x": {
     "brand": "Did You Know Daily",

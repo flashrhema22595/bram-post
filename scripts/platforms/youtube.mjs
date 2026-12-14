@@ -40,6 +40,9 @@ export async function publish({ account, token, videoUrl, caption, post }) {
     status: {
       privacyStatus: account.privacy || 'public',
       selfDeclaredMadeForKids: false,
+      // YouTube's "altered or synthetic content" disclosure (e.g. AI voice). Set per account
+      // in accounts.json ("ai_disclosure": true) or per post ("ai_disclosure": true/false).
+      ...((post.ai_disclosure ?? account.ai_disclosure) ? { containsSyntheticMedia: true } : {}),
     },
   };
 
