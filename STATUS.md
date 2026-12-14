@@ -1,10 +1,10 @@
 # BramPost status
 
-_Last updated: Mon 14 Dec, 15:15 (Lagos time)_
+_Last updated: Mon 14 Dec, 15:30 (Lagos time)_
 
 ✅ posted · ❌ failed · ⏳ waiting · ⏭️ skipped (account not switched on)
 
-## Coming up (25)
+## Coming up (30)
 | When (Lagos) | Post | Accounts | File |
 |---|---|---|---|
 | Mon 14 Dec, 16:00 | Monohybrid Cross & Punnett Square Made Simple (+ Shortcut) / | ⏳ bet_facebook | `2026-12-14-1600-bet-monohybrid-cross-facebook.json` |
@@ -13,14 +13,19 @@ _Last updated: Mon 14 Dec, 15:15 (Lagos time)_
 | Tue 15 Dec, 16:00 | Binary Numbers Made Simple: Base 2 ↔ Base 10 (+ Shortcut) /  | ⏳ bet_facebook | `2026-12-15-1600-bet-binary-full-lesson.json` |
 | Tue 15 Dec, 18:00 | The Mole Concept Made Simple / Chemistry | ⏳ bet_facebook | `2026-12-15-1800-bet-the-mole-facebook.json` |
 | Tue 15 Dec, 18:00 | The Mole Concept Made Simple / Chemistry | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok | `2026-12-15-1800-bet-the-mole.json` |
+| Tue 15 Dec, 18:00 | Why Do Astronauts Float? (It's Not Zero Gravity) #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2026-12-15-1800-dyk-astronauts-are-falling.json` |
 | Wed 16 Dec, 16:00 | How to Convert Binary to Decimal (Base 2 to Base 10) + Short | ⏳ bet_facebook | `2026-12-16-1600-bet-binary-case1-facebook.json` |
 | Wed 16 Dec, 16:00 | How to Convert Binary to Decimal (Base 2 to Base 10) + Short | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok | `2026-12-16-1600-bet-binary-case1.json` |
 | Wed 16 Dec, 18:00 | How to Divide Fractions: Keep, Change, Flip | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-16-1800-bet-dividing-fractions.json` |
+| Wed 16 Dec, 18:00 | Why Do Onions Make You Cry? The Chemistry Explained #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2026-12-16-1800-dyk-why-onions-make-you-cry.json` |
 | Thu 17 Dec, 16:00 | How to Convert Decimal to Binary (Base 10 to Base 2) + Short | ⏳ bet_facebook | `2026-12-17-1600-bet-binary-case2-facebook.json` |
 | Thu 17 Dec, 16:00 | How to Convert Decimal to Binary (Base 10 to Base 2) + Short | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok | `2026-12-17-1600-bet-binary-case2.json` |
 | Thu 17 Dec, 18:00 | How to Write Chemical Formulas (Criss-Cross Method) | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-17-1800-bet-chemical-formulas.json` |
+| Thu 17 Dec, 18:00 | This Paint Keeps Your House Cooler Than the Air #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2026-12-17-1800-dyk-paint-that-cools-your-house.json` |
 | Fri 18 Dec, 16:00 | Respiration vs Breathing: What Is the Difference? / Biology | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-18-1600-bet-respiration-vs-breathing.json` |
 | Fri 18 Dec, 18:00 | RAM vs ROM: What Is the Difference? / Computer Basics | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-18-1800-bet-ram-vs-rom.json` |
+| Fri 18 Dec, 18:00 | Why You're Taller in the Morning Than at Night #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2026-12-18-1800-dyk-taller-in-the-morning.json` |
+| Sat 19 Dec, 18:00 | One Teaspoon of This Weighs a Billion Tonnes #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2026-12-19-1800-dyk-teaspoon-of-neutron-star.json` |
 | Mon 21 Dec, 16:00 | Roman Numerals Made Simple: Read & Write Them Easily / Whole | ⏳ bet_youtube<br>⏳ bet_facebook | `2026-12-21-1600-bet-roman-numerals.json` |
 | Wed 23 Dec, 16:00 | What Is Physics? Measuring Length, SI Units & Parallax Error | ⏳ bet_youtube<br>⏳ bet_facebook | `2026-12-23-1600-bet-what-is-physics.json` |
 | Fri 25 Dec, 16:00 | Parts of a Computer System: System Unit, Monitor, Keyboard & | ⏳ bet_youtube<br>⏳ bet_facebook | `2026-12-25-1600-bet-parts-of-a-computer-system.json` |
