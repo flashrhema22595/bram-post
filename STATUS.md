@@ -1,10 +1,10 @@
 # BramPost status
 
-_Last updated: Mon 14 Dec, 16:03 (Lagos time)_
+_Last updated: Mon 14 Dec, 16:17 (Lagos time)_
 
 ✅ posted · ❌ failed · ⏳ waiting · ⏭️ skipped (account not switched on)
 
-## Coming up (46)
+## Coming up (60)
 | When (Lagos) | Post | Accounts | File |
 |---|---|---|---|
 | Mon 14 Dec, 18:00 | Mass vs Weight: What Is the Difference? (60 kg = 600 N) | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-14-1800-bet-mass-vs-weight.json` |
@@ -45,11 +45,25 @@ _Last updated: Mon 14 Dec, 16:03 (Lagos time)_
 | Fri 25 Dec, 18:00 | BECE Maths: Is 0.5 Smaller Than 0.45? The Decimal Trap | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-25-1800-bet-m25-decimal.json` |
 | Fri 25 Dec, 18:00 | There Are More Trees on Earth Than Stars in Our Galaxy 🌳 #s | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2026-12-25-1800-dyk-more-trees-than-stars.json` |
 | Sat 26 Dec, 18:00 | Your Stomach Rebuilds Its Lining Every Few Days #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2026-12-26-1800-dyk-stomach-rebuilds-itself.json` |
+| Sun 27 Dec, 18:00 | Why Is the Sky Blue and Not Purple? #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2026-12-27-1800-dyk-why-sky-is-blue.json` |
 | Mon 28 Dec, 16:00 | BECE Maths: Rounding Whole Numbers — the 'Rounding in Steps' | ⏳ bet_youtube<br>⏳ bet_facebook | `2026-12-28-1600-bet-comparing-ordering-rounding.json` |
+| Mon 28 Dec, 18:00 | Sharks Are Older Than Trees 🦈 #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2026-12-28-1800-dyk-sharks-older-than-trees.json` |
+| Tue 29 Dec, 18:00 | The Sunlight You See Is 8 Minutes Old ☀️ #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2026-12-29-1800-dyk-sunlight-8-minutes-old.json` |
 | Wed 30 Dec, 16:00 | WAEC Biology: Living Things (MRS GREN) — the Excretion vs Eg | ⏳ bet_youtube<br>⏳ bet_facebook | `2026-12-30-1600-bet-living-and-non-living.json` |
+| Wed 30 Dec, 18:00 | Why Do We Get Goosebumps? #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2026-12-30-1800-dyk-why-goosebumps.json` |
+| Thu 31 Dec, 18:00 | Lightning Is Hotter Than the Sun's Surface ⚡ #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2026-12-31-1800-dyk-lightning-hotter-than-sun.json` |
 | Fri 1 Jan, 16:00 | JAMB Computer Studies: RAM vs ROM vs Storage — Why Unsaved W | ⏳ bet_youtube<br>⏳ bet_facebook | `2027-01-01-1600-bet-memory-vs-storage.json` |
+| Fri 1 Jan, 18:00 | Your Phone vs the Computer That Landed on the Moon 🚀 #short | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2027-01-01-1800-dyk-phone-vs-apollo.json` |
+| Sat 2 Jan, 18:00 | Why Does Ice Float? (It Shouldn't) #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2027-01-02-1800-dyk-why-ice-floats.json` |
+| Sun 3 Jan, 18:00 | The Footprints on the Moon Are Still There 👣 #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2027-01-03-1800-dyk-moon-footprints.json` |
 | Mon 4 Jan, 16:00 | BECE Maths: Rounding to Decimal Places — Why 12.346 Is NOT 1 | ⏳ bet_youtube<br>⏳ bet_facebook | `2027-01-04-1600-bet-approximation-decimal-places.json` |
+| Mon 4 Jan, 18:00 | What Actually Happens When You Hiccup? #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2027-01-04-1800-dyk-what-hiccups-are.json` |
+| Tue 5 Jan, 18:00 | Saturn Would Float in Water 🪐 #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2027-01-05-1800-dyk-saturn-would-float.json` |
 | Wed 6 Jan, 16:00 | WAEC Chemistry: Lab Safety Rules & the Acid-and-Water Mistak | ⏳ bet_youtube<br>⏳ bet_facebook | `2027-01-06-1600-bet-what-is-chemistry.json` |
+| Wed 6 Jan, 18:00 | How a Microwave Really Heats Your Food #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2027-01-06-1800-dyk-how-microwaves-heat.json` |
+| Thu 7 Jan, 18:00 | A Hummingbird's Heart Beats 1,000+ Times a Minute #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2027-01-07-1800-dyk-hummingbird-heart.json` |
+| Fri 8 Jan, 18:00 | Every Window Starts as Sand #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2027-01-08-1800-dyk-glass-from-sand.json` |
+| Sat 9 Jan, 18:00 | Babies Have About 300 Bones. Adults Have 206. #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2027-01-09-1800-dyk-babies-more-bones.json` |
 | Mon 11 Jan, 16:00 | BECE Maths: Significant Figures — Why 4,567 Is NOT 46 | ⏳ bet_youtube<br>⏳ bet_facebook | `2027-01-11-1600-bet-approximation-significant-figures.json` |
 | Mon 18 Jan, 16:00 | BECE Maths: Estimation — Check Any Calculator Answer in 5 Se | ⏳ bet_youtube<br>⏳ bet_facebook | `2027-01-18-1600-bet-approximating-calculations.json` |
 | Sun 24 Jan, 16:00 | BECE Maths: 10 Approximation Questions Solved (BECE-Style) | ⏳ bet_youtube<br>⏳ bet_facebook | `2027-01-24-1600-bet-approximation-exam-questions.json` |
