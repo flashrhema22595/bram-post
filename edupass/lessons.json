@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T17:01:50.712Z",
+  "generated_at": "2026-12-14T15:03:29.179Z",
   "lessons": {
     "MTH-WHOLE-PLACEVALUE": [
       {
@@ -85,6 +85,15 @@
         "youtube_id": "r6Me1J81ngo",
         "url": "https://youtube.com/shorts/r6Me1J81ngo",
         "posted_at": "2026-12-13T17:00:26.843Z"
+      }
+    ],
+    "BIO-GENETICS-MONOHYBRID": [
+      {
+        "title": "Monohybrid Cross & Punnett Square Made Simple (+ Shortcut) | Genetics",
+        "kind": "short",
+        "youtube_id": "6K3s1IJOB1A",
+        "url": "https://youtube.com/shorts/6K3s1IJOB1A",
+        "posted_at": "2026-12-14T15:01:32.487Z"
       }
     ]
   }

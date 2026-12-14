@@ -1,14 +1,12 @@
 # BramPost status
 
-_Last updated: Mon 14 Dec, 15:45 (Lagos time)_
+_Last updated: Mon 14 Dec, 16:03 (Lagos time)_
 
 ✅ posted · ❌ failed · ⏳ waiting · ⏭️ skipped (account not switched on)
 
-## Coming up (41)
+## Coming up (46)
 | When (Lagos) | Post | Accounts | File |
 |---|---|---|---|
-| Mon 14 Dec, 16:00 | Monohybrid Cross & Punnett Square Made Simple (+ Shortcut) / | ⏳ bet_facebook | `2026-12-14-1600-bet-monohybrid-cross-facebook.json` |
-| Mon 14 Dec, 16:00 | Monohybrid Cross & Punnett Square Made Simple (+ Shortcut) / | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok | `2026-12-14-1600-bet-monohybrid-cross.json` |
 | Mon 14 Dec, 18:00 | Mass vs Weight: What Is the Difference? (60 kg = 600 N) | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-14-1800-bet-mass-vs-weight.json` |
 | Tue 15 Dec, 16:00 | Binary Numbers Made Simple: Base 2 ↔ Base 10 (+ Shortcut) /  | ⏳ bet_facebook | `2026-12-15-1600-bet-binary-full-lesson.json` |
 | Tue 15 Dec, 18:00 | The Mole Concept Made Simple / Chemistry | ⏳ bet_facebook | `2026-12-15-1800-bet-the-mole-facebook.json` |
@@ -29,17 +27,24 @@ _Last updated: Mon 14 Dec, 15:45 (Lagos time)_
 | Sat 19 Dec, 18:00 | BECE Maths: 1011 in Base 2 to Base 10 — The Common Mistake | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-19-1800-bet-m19-binary.json` |
 | Sat 19 Dec, 18:00 | One Teaspoon of This Weighs a Billion Tonnes #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2026-12-19-1800-dyk-teaspoon-of-neutron-star.json` |
 | Sun 20 Dec, 18:00 | BECE Maths: Does 4,449 Round to 5,000? The Rounding Trap | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-20-1800-bet-m20-round.json` |
+| Sun 20 Dec, 18:00 | A Day on Venus Is Longer Than Its Year 🤯 #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2026-12-20-1800-dyk-day-on-venus.json` |
 | Mon 21 Dec, 16:00 | BECE Maths: Is 49 = IL in Roman Numerals? | ⏳ bet_instagram<br>⏳ bet_tiktok | `2026-12-21-1600-bet-m21-roman.json` |
 | Mon 21 Dec, 16:00 | BECE Maths: The Roman Numerals Mistake — Why 49 Is NOT IL | ⏳ bet_youtube<br>⏳ bet_facebook | `2026-12-21-1600-bet-roman-numerals.json` |
 | Mon 21 Dec, 18:00 | BECE Maths: 0.596 to 2 Decimal Places — 0.6 or 0.60? | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-21-1800-bet-m21-dp.json` |
+| Mon 21 Dec, 18:00 | Bananas Are Radioactive (And So Are You) #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2026-12-21-1800-dyk-bananas-radioactive.json` |
 | Tue 22 Dec, 16:00 | WAEC English: Neither…Nor — Is or Are? The Concord Trap | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-22-1600-bet-e22-concord.json` |
 | Tue 22 Dec, 18:00 | BECE Maths: 48,962 to 3 Significant Figures — Not 490! | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-22-1800-bet-m22-sf.json` |
+| Tue 22 Dec, 18:00 | Why You Can't Tickle Yourself (Your Brain Explained) #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2026-12-22-1800-dyk-cant-tickle-yourself.json` |
 | Wed 23 Dec, 16:00 | WAEC Physics: Measuring Length & the Parallax Error That Cos | ⏳ bet_youtube<br>⏳ bet_facebook | `2026-12-23-1600-bet-what-is-physics.json` |
 | Wed 23 Dec, 18:00 | BECE Maths: 8 ÷ 2 × 4 = ? The BODMAS Trap | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-23-1800-bet-m23-bodmas.json` |
+| Wed 23 Dec, 18:00 | Octopuses Have 3 Hearts and Blue Blood 🐙 #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2026-12-23-1800-dyk-octopus-three-hearts.json` |
 | Thu 24 Dec, 16:00 | BECE Computer Studies: Is a Scanner Input or Output? | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-24-1600-bet-c24-output.json` |
 | Thu 24 Dec, 18:00 | BECE Maths: 2/3 + 1/4 — Never Add the Bottoms | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-24-1800-bet-m24-frac.json` |
+| Thu 24 Dec, 18:00 | Why Honey Almost Never Goes Bad 🍯 #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2026-12-24-1800-dyk-honey-never-goes-bad.json` |
 | Fri 25 Dec, 16:00 | BECE Computer Studies: Parts of a Computer — Input or Output | ⏳ bet_youtube<br>⏳ bet_facebook | `2026-12-25-1600-bet-parts-of-a-computer-system.json` |
 | Fri 25 Dec, 18:00 | BECE Maths: Is 0.5 Smaller Than 0.45? The Decimal Trap | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-25-1800-bet-m25-decimal.json` |
+| Fri 25 Dec, 18:00 | There Are More Trees on Earth Than Stars in Our Galaxy 🌳 #s | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2026-12-25-1800-dyk-more-trees-than-stars.json` |
+| Sat 26 Dec, 18:00 | Your Stomach Rebuilds Its Lining Every Few Days #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2026-12-26-1800-dyk-stomach-rebuilds-itself.json` |
 | Mon 28 Dec, 16:00 | BECE Maths: Rounding Whole Numbers — the 'Rounding in Steps' | ⏳ bet_youtube<br>⏳ bet_facebook | `2026-12-28-1600-bet-comparing-ordering-rounding.json` |
 | Wed 30 Dec, 16:00 | WAEC Biology: Living Things (MRS GREN) — the Excretion vs Eg | ⏳ bet_youtube<br>⏳ bet_facebook | `2026-12-30-1600-bet-living-and-non-living.json` |
 | Fri 1 Jan, 16:00 | JAMB Computer Studies: RAM vs ROM vs Storage — Why Unsaved W | ⏳ bet_youtube<br>⏳ bet_facebook | `2027-01-01-1600-bet-memory-vs-storage.json` |
@@ -59,6 +64,8 @@ Open the file in `done/` to read the error.
 ## Recently finished
 | When (Lagos) | Post | Accounts | File |
 |---|---|---|---|
+| Mon 14 Dec, 16:00 | Monohybrid Cross & Punnett Square Made Simple (+ Shortcut) / | [✅ bet_facebook](https://www.facebook.com/1117369528126098/videos/2969495916784652) | `2026-12-14-1600-bet-monohybrid-cross-facebook.json` |
+| Mon 14 Dec, 16:00 | Monohybrid Cross & Punnett Square Made Simple (+ Shortcut) / | [✅ bet_youtube](https://youtube.com/shorts/6K3s1IJOB1A)<br>[✅ bet_instagram](https://www.instagram.com/reel/Dg7ul4hxiYe/)<br>✅ bet_tiktok | `2026-12-14-1600-bet-monohybrid-cross.json` |
 | Sun 13 Dec, 18:00 | BODMAS: 6 + 4 × 2 = ? (Order of Operations Explained) | [✅ bet_youtube](https://youtube.com/shorts/r6Me1J81ngo)<br>[✅ bet_instagram](https://www.instagram.com/reel/Dg5XZ1mBazE/)<br>✅ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/1180589247854123) | `2026-12-13-1800-bet-bodmas.json` |
 | Sun 13 Dec, 16:00 | Hardware vs Software, Characteristics & Limitations / Comput | [✅ bet_youtube](https://youtube.com/shorts/Ljqki52J5tw)<br>[✅ bet_facebook](https://www.facebook.com/1117369528126098/videos/1688689539587325) | `2026-12-13-1600-bet-what-is-a-computer-part2.json` |
 | Sat 12 Dec, 18:00 | Who Is Right? 2,000,050 or 2,050 / Place Value Quiz | [✅ bet_youtube](https://youtube.com/shorts/iAeWFnP7g1Q)<br>[✅ bet_instagram](https://www.instagram.com/reel/Dg2ynd_iL-I/)<br>✅ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/1951081319601923) | `2026-12-12-1800-bet-who-is-right.json` |
