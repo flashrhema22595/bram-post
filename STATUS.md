@@ -1,10 +1,10 @@
 # BramPost status
 
-_Last updated: Mon 14 Dec, 15:30 (Lagos time)_
+_Last updated: Mon 14 Dec, 15:45 (Lagos time)_
 
 ✅ posted · ❌ failed · ⏳ waiting · ⏭️ skipped (account not switched on)
 
-## Coming up (30)
+## Coming up (41)
 | When (Lagos) | Post | Accounts | File |
 |---|---|---|---|
 | Mon 14 Dec, 16:00 | Monohybrid Cross & Punnett Square Made Simple (+ Shortcut) / | ⏳ bet_facebook | `2026-12-14-1600-bet-monohybrid-cross-facebook.json` |
@@ -25,18 +25,29 @@ _Last updated: Mon 14 Dec, 15:30 (Lagos time)_
 | Fri 18 Dec, 16:00 | Respiration vs Breathing: What Is the Difference? / Biology | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-18-1600-bet-respiration-vs-breathing.json` |
 | Fri 18 Dec, 18:00 | RAM vs ROM: What Is the Difference? / Computer Basics | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-18-1800-bet-ram-vs-rom.json` |
 | Fri 18 Dec, 18:00 | Why You're Taller in the Morning Than at Night #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2026-12-18-1800-dyk-taller-in-the-morning.json` |
+| Sat 19 Dec, 16:00 | WAEC Physics: Is Your Weight Really 50 kg? | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-19-1600-bet-p19-weight.json` |
+| Sat 19 Dec, 18:00 | BECE Maths: 1011 in Base 2 to Base 10 — The Common Mistake | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-19-1800-bet-m19-binary.json` |
 | Sat 19 Dec, 18:00 | One Teaspoon of This Weighs a Billion Tonnes #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2026-12-19-1800-dyk-teaspoon-of-neutron-star.json` |
-| Mon 21 Dec, 16:00 | Roman Numerals Made Simple: Read & Write Them Easily / Whole | ⏳ bet_youtube<br>⏳ bet_facebook | `2026-12-21-1600-bet-roman-numerals.json` |
-| Wed 23 Dec, 16:00 | What Is Physics? Measuring Length, SI Units & Parallax Error | ⏳ bet_youtube<br>⏳ bet_facebook | `2026-12-23-1600-bet-what-is-physics.json` |
-| Fri 25 Dec, 16:00 | Parts of a Computer System: System Unit, Monitor, Keyboard & | ⏳ bet_youtube<br>⏳ bet_facebook | `2026-12-25-1600-bet-parts-of-a-computer-system.json` |
-| Mon 28 Dec, 16:00 | Comparing, Ordering & Rounding Whole Numbers / Whole Numbers | ⏳ bet_youtube<br>⏳ bet_facebook | `2026-12-28-1600-bet-comparing-ordering-rounding.json` |
-| Wed 30 Dec, 16:00 | Living and Non-living Things: MRS GREN Explained / Biology | ⏳ bet_youtube<br>⏳ bet_facebook | `2026-12-30-1600-bet-living-and-non-living.json` |
-| Fri 1 Jan, 16:00 | Memory vs Storage: RAM, ROM & Hard Disk Explained Simply | ⏳ bet_youtube<br>⏳ bet_facebook | `2027-01-01-1600-bet-memory-vs-storage.json` |
-| Mon 4 Jan, 16:00 | Approximation: Decimal Places Made Simple / Rounding Decimal | ⏳ bet_youtube<br>⏳ bet_facebook | `2027-01-04-1600-bet-approximation-decimal-places.json` |
-| Wed 6 Jan, 16:00 | What Is Chemistry? Branches, Uses & Lab Safety Rules | ⏳ bet_youtube<br>⏳ bet_facebook | `2027-01-06-1600-bet-what-is-chemistry.json` |
-| Mon 11 Jan, 16:00 | Significant Figures Made Simple: Counting & Rounding (JSS1 – | ⏳ bet_youtube<br>⏳ bet_facebook | `2027-01-11-1600-bet-approximation-significant-figures.json` |
-| Mon 18 Jan, 16:00 | Approximating Calculations: Estimate Answers Fast (JSS1 – JS | ⏳ bet_youtube<br>⏳ bet_facebook | `2027-01-18-1600-bet-approximating-calculations.json` |
-| Sun 24 Jan, 16:00 | Approximation: 10 BECE-Style Exam Questions Solved (JSS1 – J | ⏳ bet_youtube<br>⏳ bet_facebook | `2027-01-24-1600-bet-approximation-exam-questions.json` |
+| Sun 20 Dec, 18:00 | BECE Maths: Does 4,449 Round to 5,000? The Rounding Trap | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-20-1800-bet-m20-round.json` |
+| Mon 21 Dec, 16:00 | BECE Maths: Is 49 = IL in Roman Numerals? | ⏳ bet_instagram<br>⏳ bet_tiktok | `2026-12-21-1600-bet-m21-roman.json` |
+| Mon 21 Dec, 16:00 | BECE Maths: The Roman Numerals Mistake — Why 49 Is NOT IL | ⏳ bet_youtube<br>⏳ bet_facebook | `2026-12-21-1600-bet-roman-numerals.json` |
+| Mon 21 Dec, 18:00 | BECE Maths: 0.596 to 2 Decimal Places — 0.6 or 0.60? | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-21-1800-bet-m21-dp.json` |
+| Tue 22 Dec, 16:00 | WAEC English: Neither…Nor — Is or Are? The Concord Trap | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-22-1600-bet-e22-concord.json` |
+| Tue 22 Dec, 18:00 | BECE Maths: 48,962 to 3 Significant Figures — Not 490! | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-22-1800-bet-m22-sf.json` |
+| Wed 23 Dec, 16:00 | WAEC Physics: Measuring Length & the Parallax Error That Cos | ⏳ bet_youtube<br>⏳ bet_facebook | `2026-12-23-1600-bet-what-is-physics.json` |
+| Wed 23 Dec, 18:00 | BECE Maths: 8 ÷ 2 × 4 = ? The BODMAS Trap | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-23-1800-bet-m23-bodmas.json` |
+| Thu 24 Dec, 16:00 | BECE Computer Studies: Is a Scanner Input or Output? | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-24-1600-bet-c24-output.json` |
+| Thu 24 Dec, 18:00 | BECE Maths: 2/3 + 1/4 — Never Add the Bottoms | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-24-1800-bet-m24-frac.json` |
+| Fri 25 Dec, 16:00 | BECE Computer Studies: Parts of a Computer — Input or Output | ⏳ bet_youtube<br>⏳ bet_facebook | `2026-12-25-1600-bet-parts-of-a-computer-system.json` |
+| Fri 25 Dec, 18:00 | BECE Maths: Is 0.5 Smaller Than 0.45? The Decimal Trap | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-25-1800-bet-m25-decimal.json` |
+| Mon 28 Dec, 16:00 | BECE Maths: Rounding Whole Numbers — the 'Rounding in Steps' | ⏳ bet_youtube<br>⏳ bet_facebook | `2026-12-28-1600-bet-comparing-ordering-rounding.json` |
+| Wed 30 Dec, 16:00 | WAEC Biology: Living Things (MRS GREN) — the Excretion vs Eg | ⏳ bet_youtube<br>⏳ bet_facebook | `2026-12-30-1600-bet-living-and-non-living.json` |
+| Fri 1 Jan, 16:00 | JAMB Computer Studies: RAM vs ROM vs Storage — Why Unsaved W | ⏳ bet_youtube<br>⏳ bet_facebook | `2027-01-01-1600-bet-memory-vs-storage.json` |
+| Mon 4 Jan, 16:00 | BECE Maths: Rounding to Decimal Places — Why 12.346 Is NOT 1 | ⏳ bet_youtube<br>⏳ bet_facebook | `2027-01-04-1600-bet-approximation-decimal-places.json` |
+| Wed 6 Jan, 16:00 | WAEC Chemistry: Lab Safety Rules & the Acid-and-Water Mistak | ⏳ bet_youtube<br>⏳ bet_facebook | `2027-01-06-1600-bet-what-is-chemistry.json` |
+| Mon 11 Jan, 16:00 | BECE Maths: Significant Figures — Why 4,567 Is NOT 46 | ⏳ bet_youtube<br>⏳ bet_facebook | `2027-01-11-1600-bet-approximation-significant-figures.json` |
+| Mon 18 Jan, 16:00 | BECE Maths: Estimation — Check Any Calculator Answer in 5 Se | ⏳ bet_youtube<br>⏳ bet_facebook | `2027-01-18-1600-bet-approximating-calculations.json` |
+| Sun 24 Jan, 16:00 | BECE Maths: 10 Approximation Questions Solved (BECE-Style) | ⏳ bet_youtube<br>⏳ bet_facebook | `2027-01-24-1600-bet-approximation-exam-questions.json` |
 
 ## Needs attention (1)
 | When (Lagos) | Post | Accounts | File |
