@@ -1,0 +1,19 @@
+{
+  "publish_at": "2026-12-15T19:58:00+01:00",
+  "video": "media/2026-12-15-astronauts-tiktok-test.mp4",
+  "title": "Why Do Astronauts Float? (It's Not Zero Gravity)",
+  "caption": "Astronauts aren't floating… they're falling 🚀 #space #physics #sciencefacts #didyouknow",
+  "targets": [
+    "dyk_tiktok"
+  ],
+  "status": {
+    "dyk_tiktok": {
+      "state": "posted",
+      "attempts": 1,
+      "posted_at": "2026-12-15T19:01:18.897Z",
+      "id": "v_inbox_file~v2.7719607694587627551",
+      "url": null,
+      "note": "Draft in the TikTok inbox of \"Did You Know Daily\" — open TikTok and tap the notification to post"
+    }
+  }
+}
