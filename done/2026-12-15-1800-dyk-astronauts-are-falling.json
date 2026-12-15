@@ -9,5 +9,22 @@
   "targets": [
     "dyk_youtube",
     "dyk_tiktok"
-  ]
+  ],
+  "status": {
+    "dyk_youtube": {
+      "state": "posted",
+      "attempts": 1,
+      "posted_at": "2026-12-15T17:03:25.385Z",
+      "id": "aHvVlZ51Jw0",
+      "url": "https://youtube.com/shorts/aHvVlZ51Jw0"
+    },
+    "dyk_tiktok": {
+      "state": "posted",
+      "attempts": 1,
+      "posted_at": "2026-12-15T17:03:29.155Z",
+      "id": "v_inbox_file~v2.7719577488082372639",
+      "url": null,
+      "note": "Sent to TikTok inbox — open TikTok and tap the notification to post"
+    }
+  }
 }

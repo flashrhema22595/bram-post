@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T17:02:40.094Z",
+  "generated_at": "2026-12-15T17:03:29.189Z",
   "lessons": {
     "MTH-WHOLE-PLACEVALUE": [
       {
@@ -103,6 +103,15 @@
         "youtube_id": "cdyLDYS-FpE",
         "url": "https://youtube.com/shorts/cdyLDYS-FpE",
         "posted_at": "2026-12-14T17:00:44.828Z"
+      }
+    ],
+    "CHM-MOLE-CONCEPT": [
+      {
+        "title": "The Mole Concept Made Simple | Chemistry",
+        "kind": "short",
+        "youtube_id": "Wi2fup5x4yI",
+        "url": "https://youtube.com/shorts/Wi2fup5x4yI",
+        "posted_at": "2026-12-15T17:01:34.120Z"
       }
     ]
   }
