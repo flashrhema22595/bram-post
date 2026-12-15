@@ -70,7 +70,31 @@ export async function publish({ account, token, videoUrl, post }) {
     });
     if (!r.ok && r.status !== 201 && r.status !== 206) throw new Error(`TikTok upload failed (${r.status})`);
   }
-  return { id: init.publish_id, url: null, note: 'Sent to TikTok inbox — open TikTok and tap the notification to post' };
+  // TikTok checks the video AFTER the upload and can quietly reject it. Ask how it went.
+  const who = await displayName(at);
+  const st = await waitForTikTok(at, init.publish_id);
+  if (st.status === 'FAILED') throw new Error(`TikTok rejected the video for "${who}": ${st.fail_reason || 'no reason given'}`);
+  const where = st.status === 'SEND_TO_USER_INBOX' || st.status === 'PUBLISH_COMPLETE'
+    ? 'in the TikTok inbox' : `still processing at TikTok (${st.status || 'unknown'})`;
+  return { id: init.publish_id, url: null, note: `Draft ${where} of "${who}" — open TikTok and tap the notification to post` };
+}
+
+async function displayName(at) {
+  try {
+    const r = await fetch(`${API}/v2/user/info/?fields=display_name`, { headers: { Authorization: `Bearer ${at}` } });
+    return (await r.json()).data?.user?.display_name || '?';
+  } catch { return '?'; }
+}
+
+async function waitForTikTok(at, publishId) {
+  let last = {};
+  for (let i = 0; i < 24; i++) {            // up to ~2 minutes
+    await new Promise(r => setTimeout(r, 5000));
+    try { last = await call('/v2/post/publish/status/fetch/', at, { publish_id: publishId }); } catch (e) { last = { status: `check failed: ${e.message}` }; }
+    console.log(`    TikTok status: ${last.status}${last.fail_reason ? ' — ' + last.fail_reason : ''}`);
+    if (['SEND_TO_USER_INBOX', 'PUBLISH_COMPLETE', 'FAILED'].includes(last.status)) break;
+  }
+  return last;
 }
 
 export async function whoami({ account }) {
