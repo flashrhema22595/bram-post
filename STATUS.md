@@ -1,13 +1,12 @@
 # BramPost status
 
-_Last updated: Tue 15 Dec, 15:45 (Lagos time)_
+_Last updated: Tue 15 Dec, 16:00 (Lagos time)_
 
 ✅ posted · ❌ failed · ⏳ waiting · ⏭️ skipped (account not switched on)
 
-## Coming up (80)
+## Coming up (79)
 | When (Lagos) | Post | Accounts | File |
 |---|---|---|---|
-| Tue 15 Dec, 16:00 | Binary Numbers Made Simple: Base 2 ↔ Base 10 (+ Shortcut) /  | ⏳ bet_facebook | `2026-12-15-1600-bet-binary-full-lesson.json` |
 | Tue 15 Dec, 18:00 | The Mole Concept Made Simple / Chemistry | ⏳ bet_facebook | `2026-12-15-1800-bet-the-mole-facebook.json` |
 | Tue 15 Dec, 18:00 | The Mole Concept Made Simple / Chemistry | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok | `2026-12-15-1800-bet-the-mole.json` |
 | Tue 15 Dec, 18:00 | Why Do Astronauts Float? (It's Not Zero Gravity) #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2026-12-15-1800-dyk-astronauts-are-falling.json` |
@@ -98,6 +97,7 @@ Open the file in `done/` to read the error.
 ## Recently finished
 | When (Lagos) | Post | Accounts | File |
 |---|---|---|---|
+| Tue 15 Dec, 16:00 | Binary Numbers Made Simple: Base 2 ↔ Base 10 (+ Shortcut) /  | [✅ bet_facebook](https://www.facebook.com/1117369528126098/videos/3742538419229196) | `2026-12-15-1600-bet-binary-full-lesson.json` |
 | Mon 14 Dec, 18:00 | Mass vs Weight: What Is the Difference? (60 kg = 600 N) | [✅ bet_youtube](https://youtube.com/shorts/cdyLDYS-FpE)<br>[✅ bet_instagram](https://www.instagram.com/reel/Dg78R_Ch3NH/)<br>✅ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/1899872007805848) | `2026-12-14-1800-bet-mass-vs-weight.json` |
 | Mon 14 Dec, 16:00 | Monohybrid Cross & Punnett Square Made Simple (+ Shortcut) / | [✅ bet_facebook](https://www.facebook.com/1117369528126098/videos/2969495916784652) | `2026-12-14-1600-bet-monohybrid-cross-facebook.json` |
 | Mon 14 Dec, 16:00 | Monohybrid Cross & Punnett Square Made Simple (+ Shortcut) / | [✅ bet_youtube](https://youtube.com/shorts/6K3s1IJOB1A)<br>[✅ bet_instagram](https://www.instagram.com/reel/Dg7ul4hxiYe/)<br>✅ bet_tiktok | `2026-12-14-1600-bet-monohybrid-cross.json` |
