@@ -5,5 +5,15 @@
   "caption": "Astronauts aren't floating… they're falling 🚀 #space #physics #sciencefacts #didyouknow",
   "targets": [
     "dyk_tiktok"
-  ]
+  ],
+  "status": {
+    "dyk_tiktok": {
+      "state": "posted",
+      "attempts": 1,
+      "posted_at": "2026-12-15T18:45:04.545Z",
+      "id": "v_inbox_file~v2.7719603634182424607",
+      "url": null,
+      "note": "Sent to TikTok inbox — open TikTok and tap the notification to post"
+    }
+  }
 }
