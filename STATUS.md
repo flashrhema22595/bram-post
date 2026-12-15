@@ -1,6 +1,6 @@
 # BramPost status
 
-_Last updated: Tue 15 Dec, 21:30 (Lagos time)_
+_Last updated: Tue 15 Dec, 21:47 (Lagos time)_
 
 ✅ posted · ❌ failed · ⏳ waiting · ⏭️ skipped (account not switched on)
 
@@ -94,6 +94,7 @@ Open the file in `done/` to read the error.
 ## Recently finished
 | When (Lagos) | Post | Accounts | File |
 |---|---|---|---|
+| Tue 15 Dec, 21:40 | Why Do Astronauts Float? | ✅ dyk_tiktok | `2026-12-15-2140-dyk-astronauts-tiktok-test2.json` |
 | Tue 15 Dec, 19:58 | Why Do Astronauts Float? (It's Not Zero Gravity) | ✅ dyk_tiktok | `2026-12-15-1958-dyk-astronauts-tiktok-test.json` |
 | Tue 15 Dec, 19:30 | Why Do Astronauts Float? (It's Not Zero Gravity) | ✅ dyk_tiktok | `2026-12-15-1930-dyk-astronauts-resend-tiktok.json` |
 | Tue 15 Dec, 18:00 | The Mole Concept Made Simple / Chemistry | [✅ bet_facebook](https://www.facebook.com/1117369528126098/videos/2071227876915448) | `2026-12-15-1800-bet-the-mole-facebook.json` |
