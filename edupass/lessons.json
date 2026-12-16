@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T17:03:29.189Z",
+  "generated_at": "2026-12-16T15:04:01.759Z",
   "lessons": {
     "MTH-WHOLE-PLACEVALUE": [
       {
@@ -112,6 +112,15 @@
         "youtube_id": "Wi2fup5x4yI",
         "url": "https://youtube.com/shorts/Wi2fup5x4yI",
         "posted_at": "2026-12-15T17:01:34.120Z"
+      }
+    ],
+    "MTH-BASES-BIN2DEC": [
+      {
+        "title": "How to Convert Binary to Decimal (Base 2 to Base 10) + Shortcut",
+        "kind": "short",
+        "youtube_id": "g7tD3s_8Ha4",
+        "url": "https://youtube.com/shorts/g7tD3s_8Ha4",
+        "posted_at": "2026-12-16T15:00:56.985Z"
       }
     ]
   }
