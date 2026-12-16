@@ -14,6 +14,8 @@ jobs:
     timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # always the latest schedule, so a run that waited never re-posts what the last run already posted
       - uses: actions/setup-node@v4
         with:
           node-version: 22
