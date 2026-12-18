@@ -1,16 +1,12 @@
 # BramPost status
 
-_Last updated: Wed 16 Dec, 20:30 (Lagos time)_
+_Last updated: Fri 18 Dec, 03:53 (Lagos time)_
 
 ✅ posted · ❌ failed · ⏳ waiting · ⏭️ skipped (account not switched on)
 
-## Coming up (73)
+## Coming up (69)
 | When (Lagos) | Post | Accounts | File |
 |---|---|---|---|
-| Thu 17 Dec, 16:00 | How to Convert Decimal to Binary (Base 10 to Base 2) + Short | ⏳ bet_facebook | `2026-12-17-1600-bet-binary-case2-facebook.json` |
-| Thu 17 Dec, 16:00 | How to Convert Decimal to Binary (Base 10 to Base 2) + Short | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok | `2026-12-17-1600-bet-binary-case2.json` |
-| Thu 17 Dec, 18:00 | How to Write Chemical Formulas (Criss-Cross Method) | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-17-1800-bet-chemical-formulas.json` |
-| Thu 17 Dec, 18:00 | This Paint Keeps Your House Cooler Than the Air #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2026-12-17-1800-dyk-paint-that-cools-your-house.json` |
 | Fri 18 Dec, 16:00 | Respiration vs Breathing: What Is the Difference? / Biology | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-18-1600-bet-respiration-vs-breathing.json` |
 | Fri 18 Dec, 18:00 | RAM vs ROM: What Is the Difference? / Computer Basics | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-18-1800-bet-ram-vs-rom.json` |
 | Fri 18 Dec, 18:00 | Why You're Taller in the Morning Than at Night #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2026-12-18-1800-dyk-taller-in-the-morning.json` |
@@ -81,16 +77,16 @@ _Last updated: Wed 16 Dec, 20:30 (Lagos time)_
 | Fri 29 Jan, 18:00 | Reindeer Eyes Change Colour With the Seasons 🦌 #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2027-01-29-1800-dyk-reindeer-eyes.json` |
 | Sat 30 Jan, 18:00 | The Biggest Ocean Ever Found Is in Space 💧 #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2027-01-30-1800-dyk-biggest-ocean-space.json` |
 
-## Needs attention (1)
-| When (Lagos) | Post | Accounts | File |
-|---|---|---|---|
-| Wed 9 Dec, 18:00 | Can You Read This Number? 🤔 #shorts #maths | [✅ bet_youtube](https://youtube.com/shorts/ePFAnxe6ypA)<br>[✅ bet_instagram](https://www.instagram.com/reel/DgvEc1cTlfs/)<br>❌ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/1029263932899211) | `2026-12-09-1800-bet-can-you-read-this-number.json` |
-
-Open the file in `done/` to read the error.
+## Needs attention (0)
+_No failures._ 🎉
 
 ## Recently finished
 | When (Lagos) | Post | Accounts | File |
 |---|---|---|---|
+| Thu 17 Dec, 18:00 | How to Write Chemical Formulas (Criss-Cross Method) | [✅ bet_youtube](https://youtube.com/shorts/7QuERF7CRZs)<br>[✅ bet_instagram](https://www.instagram.com/reel/DhEuLcBFLOy/)<br>✅ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/1808769406845726) | `2026-12-17-1800-bet-chemical-formulas.json` |
+| Thu 17 Dec, 18:00 | This Paint Keeps Your House Cooler Than the Air #shorts | [✅ dyk_youtube](https://youtube.com/shorts/p2qOCRxJ8iw)<br>✅ dyk_tiktok | `2026-12-17-1800-dyk-paint-that-cools-your-house.json` |
+| Thu 17 Dec, 16:00 | How to Convert Decimal to Binary (Base 10 to Base 2) + Short | [✅ bet_facebook](https://www.facebook.com/1117369528126098/videos/1160929776796239) | `2026-12-17-1600-bet-binary-case2-facebook.json` |
+| Thu 17 Dec, 16:00 | How to Convert Decimal to Binary (Base 10 to Base 2) + Short | [✅ bet_youtube](https://youtube.com/shorts/mSiWCl83v-I)<br>[✅ bet_instagram](https://www.instagram.com/reel/DhEt47tnJwg/)<br>✅ bet_tiktok | `2026-12-17-1600-bet-binary-case2.json` |
 | Wed 16 Dec, 18:00 | How to Divide Fractions: Keep, Change, Flip | [✅ bet_youtube](https://youtube.com/shorts/PwgbqTSiVh0)<br>[✅ bet_instagram](https://www.instagram.com/reel/DhBF1CltMBv/)<br>✅ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/1492337489676448) | `2026-12-16-1800-bet-dividing-fractions.json` |
 | Wed 16 Dec, 18:00 | Why Do Onions Make You Cry? The Chemistry Explained #shorts | [✅ dyk_youtube](https://youtube.com/shorts/GTvXz9T_DKc)<br>✅ dyk_tiktok | `2026-12-16-1800-dyk-why-onions-make-you-cry.json` |
 | Wed 16 Dec, 16:00 | How to Convert Binary to Decimal (Base 2 to Base 10) + Short | [✅ bet_facebook](https://www.facebook.com/1117369528126098/videos/2464970494312316) | `2026-12-16-1600-bet-binary-case1-facebook.json` |
@@ -117,7 +113,3 @@ Open the file in `done/` to read the error.
 | Thu 10 Dec, 18:00 | How to Add Fractions with Different Denominators (Easy Metho | [✅ bet_youtube](https://youtube.com/shorts/OV0amttH0q4)<br>[✅ bet_instagram](https://www.instagram.com/reel/DgyVLN3BIZ4/)<br>✅ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/1190413353497679) | `2026-12-10-1800-bet-adding-fractions.json` |
 | Thu 10 Dec, 16:00 | What Is a Computer? Data, Information & the IPO Cycle / Comp | [✅ bet_facebook](https://www.facebook.com/1117369528126098/videos/1452700523721964) | `2026-12-10-1600-bet-what-is-a-computer-part1-facebook.json` |
 | Thu 10 Dec, 15:00 | What Is a Computer? Data, Information & the IPO Cycle / Comp | [✅ bet_youtube](https://youtube.com/shorts/wWCglmNP270) | `2026-12-10-1600-bet-what-is-a-computer-part1.json` |
-| Wed 9 Dec, 18:00 | Can You Read This Number? 🤔 #shorts #maths | [✅ bet_youtube](https://youtube.com/shorts/ePFAnxe6ypA)<br>[✅ bet_instagram](https://www.instagram.com/reel/DgvEc1cTlfs/)<br>❌ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/1029263932899211) | `2026-12-09-1800-bet-can-you-read-this-number.json` |
-| Wed 9 Dec, 17:45 | Place Value & Big Numbers Made Simple / Whole Numbers Part 1 | [✅ bet_facebook](https://www.facebook.com/1117369528126098/videos/2100910673947718) | `2026-12-09-1745-bet-whole-numbers-part1.json` |
-| Wed 9 Dec, 16:15 | BramPost test (will be deleted) | [✅ bet_instagram](https://www.instagram.com/reel/Dgu4okIA0SY/) | `2026-12-09-1615-bet-instagram-test.json` |
-| Wed 9 Dec, 13:45 | BramPost test #test | ✅ bet_tiktok | `2026-12-09-1345-bet-tiktok-test.json` |

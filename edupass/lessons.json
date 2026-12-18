@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T17:02:45.181Z",
+  "generated_at": "2026-12-18T02:53:18.750Z",
   "lessons": {
     "MTH-WHOLE-PLACEVALUE": [
       {
@@ -130,6 +130,24 @@
         "youtube_id": "PwgbqTSiVh0",
         "url": "https://youtube.com/shorts/PwgbqTSiVh0",
         "posted_at": "2026-12-16T17:00:49.471Z"
+      }
+    ],
+    "MTH-BASES-DEC2BIN": [
+      {
+        "title": "How to Convert Decimal to Binary (Base 10 to Base 2) + Shortcut",
+        "kind": "short",
+        "youtube_id": "mSiWCl83v-I",
+        "url": "https://youtube.com/shorts/mSiWCl83v-I",
+        "posted_at": "2026-12-18T02:48:35.049Z"
+      }
+    ],
+    "CHM-FORMULA-WRITING": [
+      {
+        "title": "How to Write Chemical Formulas (Criss-Cross Method)",
+        "kind": "short",
+        "youtube_id": "7QuERF7CRZs",
+        "url": "https://youtube.com/shorts/7QuERF7CRZs",
+        "posted_at": "2026-12-18T02:51:06.860Z"
       }
     ]
   }
