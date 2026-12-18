@@ -1,14 +1,12 @@
 # BramPost status
 
-_Last updated: Fri 18 Dec, 17:57 (Lagos time)_
+_Last updated: Fri 18 Dec, 18:03 (Lagos time)_
 
 ✅ posted · ❌ failed · ⏳ waiting · ⏭️ skipped (account not switched on)
 
-## Coming up (68)
+## Coming up (66)
 | When (Lagos) | Post | Accounts | File |
 |---|---|---|---|
-| Fri 18 Dec, 18:00 | RAM vs ROM: What Is the Difference? / Computer Basics | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-18-1800-bet-ram-vs-rom.json` |
-| Fri 18 Dec, 18:00 | Why You're Taller in the Morning Than at Night #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2026-12-18-1800-dyk-taller-in-the-morning.json` |
 | Sat 19 Dec, 16:00 | WAEC Physics: Is Your Weight Really 50 kg? | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-19-1600-bet-p19-weight.json` |
 | Sat 19 Dec, 18:00 | BECE Maths: 1011 in Base 2 to Base 10 — The Common Mistake | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-19-1800-bet-m19-binary.json` |
 | Sat 19 Dec, 18:00 | One Teaspoon of This Weighs a Billion Tonnes #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2026-12-19-1800-dyk-teaspoon-of-neutron-star.json` |
@@ -82,6 +80,8 @@ _No failures._ 🎉
 ## Recently finished
 | When (Lagos) | Post | Accounts | File |
 |---|---|---|---|
+| Fri 18 Dec, 18:00 | RAM vs ROM: What Is the Difference? / Computer Basics | [✅ bet_youtube](https://youtube.com/shorts/-S7oqeRyPYg)<br>[✅ bet_instagram](https://www.instagram.com/reel/DhGPgARBMWE/)<br>✅ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/1029925233492306) | `2026-12-18-1800-bet-ram-vs-rom.json` |
+| Fri 18 Dec, 18:00 | Why You're Taller in the Morning Than at Night #shorts | [✅ dyk_youtube](https://youtube.com/shorts/5tEun9PeCO8)<br>✅ dyk_tiktok | `2026-12-18-1800-dyk-taller-in-the-morning.json` |
 | Fri 18 Dec, 16:00 | Respiration vs Breathing: What Is the Difference? / Biology | [✅ bet_youtube](https://youtube.com/shorts/5BROUGOIQpI)<br>[✅ bet_instagram](https://www.instagram.com/reel/DhGBxw1hR2N/)<br>✅ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/1155587027085547) | `2026-12-18-1600-bet-respiration-vs-breathing.json` |
 | Thu 17 Dec, 18:00 | How to Write Chemical Formulas (Criss-Cross Method) | [✅ bet_youtube](https://youtube.com/shorts/7QuERF7CRZs)<br>[✅ bet_instagram](https://www.instagram.com/reel/DhEuLcBFLOy/)<br>✅ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/1808769406845726) | `2026-12-17-1800-bet-chemical-formulas.json` |
 | Thu 17 Dec, 18:00 | This Paint Keeps Your House Cooler Than the Air #shorts | [✅ dyk_youtube](https://youtube.com/shorts/p2qOCRxJ8iw)<br>✅ dyk_tiktok | `2026-12-17-1800-dyk-paint-that-cools-your-house.json` |
@@ -110,5 +110,3 @@ _No failures._ 🎉
 | Fri 11 Dec, 16:00 | Electrical Energy & kWh Explained Simply (+ Shortcut) / Phys | [✅ bet_facebook](https://www.facebook.com/1117369528126098/videos/1138737622494653) | `2026-12-11-1600-bet-electrical-energy-kwh-facebook.json` |
 | Fri 11 Dec, 16:00 | Electrical Energy & kWh Explained Simply (+ Shortcut) / Phys | [✅ bet_youtube](https://youtube.com/shorts/PwOFtuCa2ng)<br>[✅ bet_instagram](https://www.instagram.com/reel/Dg0AHZRqzDi/)<br>✅ bet_tiktok | `2026-12-11-1600-bet-electrical-energy-kwh.json` |
 | Fri 11 Dec, 07:30 | Can You Read This Number? 🤔 #shorts #maths | ✅ bet_tiktok | `2026-12-11-0730-bet-can-you-read-this-number-tiktok.json` |
-| Thu 10 Dec, 18:00 | How to Add Fractions with Different Denominators (Easy Metho | [✅ bet_youtube](https://youtube.com/shorts/OV0amttH0q4)<br>[✅ bet_instagram](https://www.instagram.com/reel/DgyVLN3BIZ4/)<br>✅ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/1190413353497679) | `2026-12-10-1800-bet-adding-fractions.json` |
-| Thu 10 Dec, 16:00 | What Is a Computer? Data, Information & the IPO Cycle / Comp | [✅ bet_facebook](https://www.facebook.com/1117369528126098/videos/1452700523721964) | `2026-12-10-1600-bet-what-is-a-computer-part1-facebook.json` |
