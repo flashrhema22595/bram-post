@@ -1,14 +1,12 @@
 # BramPost status
 
-_Last updated: Sat 19 Dec, 17:45 (Lagos time)_
+_Last updated: Sat 19 Dec, 18:02 (Lagos time)_
 
 ✅ posted · ❌ failed · ⏳ waiting · ⏭️ skipped (account not switched on)
 
-## Coming up (65)
+## Coming up (63)
 | When (Lagos) | Post | Accounts | File |
 |---|---|---|---|
-| Sat 19 Dec, 18:00 | BECE Maths: 1011 in Base 2 to Base 10 — The Common Mistake | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-19-1800-bet-m19-binary.json` |
-| Sat 19 Dec, 18:00 | One Teaspoon of This Weighs a Billion Tonnes #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2026-12-19-1800-dyk-teaspoon-of-neutron-star.json` |
 | Sun 20 Dec, 14:00 | 12 Space Facts That Sound Fake (But Are 100% True) | ⏳ dyk_youtube | `2026-12-20-1400-dyk-12-space-facts-long.json` |
 | Sun 20 Dec, 18:00 | BECE Maths: Does 4,449 Round to 5,000? The Rounding Trap | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-20-1800-bet-m20-round.json` |
 | Sun 20 Dec, 18:00 | A Day on Venus Is Longer Than Its Year 🤯 #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2026-12-20-1800-dyk-day-on-venus.json` |
@@ -79,6 +77,8 @@ _No failures._ 🎉
 ## Recently finished
 | When (Lagos) | Post | Accounts | File |
 |---|---|---|---|
+| Sat 19 Dec, 18:00 | BECE Maths: 1011 in Base 2 to Base 10 — The Common Mistake | [✅ bet_youtube](https://youtube.com/shorts/7qcYvLdMCi0)<br>[✅ bet_instagram](https://www.instagram.com/reel/DhI0Ofpl4Et/)<br>✅ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/1527266840478682) | `2026-12-19-1800-bet-m19-binary.json` |
+| Sat 19 Dec, 18:00 | One Teaspoon of This Weighs a Billion Tonnes #shorts | [✅ dyk_youtube](https://youtube.com/shorts/jx6n5szAhHo)<br>✅ dyk_tiktok | `2026-12-19-1800-dyk-teaspoon-of-neutron-star.json` |
 | Sat 19 Dec, 16:00 | WAEC Physics: Is Your Weight Really 50 kg? | [✅ bet_youtube](https://youtube.com/shorts/-GvaG3pU3Ts)<br>[✅ bet_instagram](https://www.instagram.com/reel/DhImfbgHMnT/)<br>✅ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/1511427224411669) | `2026-12-19-1600-bet-p19-weight.json` |
 | Fri 18 Dec, 18:00 | RAM vs ROM: What Is the Difference? / Computer Basics | [✅ bet_youtube](https://youtube.com/shorts/-S7oqeRyPYg)<br>[✅ bet_instagram](https://www.instagram.com/reel/DhGPgARBMWE/)<br>✅ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/1029925233492306) | `2026-12-18-1800-bet-ram-vs-rom.json` |
 | Fri 18 Dec, 18:00 | Why You're Taller in the Morning Than at Night #shorts | [✅ dyk_youtube](https://youtube.com/shorts/5tEun9PeCO8)<br>✅ dyk_tiktok | `2026-12-18-1800-dyk-taller-in-the-morning.json` |
@@ -107,5 +107,3 @@ _No failures._ 🎉
 | Sat 12 Dec, 16:00 | Bearings Made Simple: Compass & 3-Figure Bearings (+ Shortcu | [✅ bet_facebook](https://www.facebook.com/1117369528126098/videos/2002989094444750) | `2026-12-12-1600-bet-bearings-facebook.json` |
 | Sat 12 Dec, 16:00 | Bearings Made Simple: Compass & 3-Figure Bearings (+ Shortcu | [✅ bet_youtube](https://youtube.com/shorts/CZLN86svrVY)<br>[✅ bet_instagram](https://www.instagram.com/reel/Dg2k5dahkY9/)<br>✅ bet_tiktok | `2026-12-12-1600-bet-bearings.json` |
 | Fri 11 Dec, 18:00 | Write 'Two Million and Fifty' in Figures: The Zero Trap | [✅ bet_youtube](https://youtube.com/shorts/AXUnZ_xtWoU)<br>[✅ bet_instagram](https://www.instagram.com/reel/Dg0N1b8ievC/)<br>✅ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/1176331358153744) | `2026-12-11-1800-bet-the-zero-trap.json` |
-| Fri 11 Dec, 16:00 | Electrical Energy & kWh Explained Simply (+ Shortcut) / Phys | [✅ bet_facebook](https://www.facebook.com/1117369528126098/videos/1138737622494653) | `2026-12-11-1600-bet-electrical-energy-kwh-facebook.json` |
-| Fri 11 Dec, 16:00 | Electrical Energy & kWh Explained Simply (+ Shortcut) / Phys | [✅ bet_youtube](https://youtube.com/shorts/PwOFtuCa2ng)<br>[✅ bet_instagram](https://www.instagram.com/reel/Dg0AHZRqzDi/)<br>✅ bet_tiktok | `2026-12-11-1600-bet-electrical-energy-kwh.json` |
