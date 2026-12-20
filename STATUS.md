@@ -1,6 +1,6 @@
 # BramPost status
 
-_Last updated: Sun 20 Dec, 07:45 (Lagos time)_
+_Last updated: Sun 20 Dec, 08:00 (Lagos time)_
 
 ✅ posted · ❌ failed · ⏳ waiting · ⏭️ skipped (account not switched on)
 
@@ -21,7 +21,7 @@ _Last updated: Sun 20 Dec, 07:45 (Lagos time)_
 | Wed 23 Dec, 18:00 | BECE Maths: 8 ÷ 2 × 4 = ? The BODMAS Trap | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-23-1800-bet-m23-bodmas.json` |
 | Wed 23 Dec, 18:00 | Octopuses Have 3 Hearts and Blue Blood 🐙 #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2026-12-23-1800-dyk-octopus-three-hearts.json` |
 | Thu 24 Dec, 16:00 | BECE Computer Studies: Is a Scanner Input or Output? | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-24-1600-bet-c24-output.json` |
-| Thu 24 Dec, 18:00 | BECE Maths: 2/3 + 1/4 — Never Add the Bottoms | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-24-1800-bet-m24-frac.json` |
+| Thu 24 Dec, 18:00 | BECE Maths: 2/3 × 3/5 — Don't Cross-Multiply! | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-24-1800-bet-m24-frac.json` |
 | Thu 24 Dec, 18:00 | Why Honey Almost Never Goes Bad 🍯 #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2026-12-24-1800-dyk-honey-never-goes-bad.json` |
 | Fri 25 Dec, 16:00 | BECE Computer Studies: Parts of a Computer — Input or Output | ⏳ bet_youtube<br>⏳ bet_facebook | `2026-12-25-1600-bet-parts-of-a-computer-system.json` |
 | Fri 25 Dec, 18:00 | BECE Maths: Is 0.5 Smaller Than 0.45? The Decimal Trap | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-25-1800-bet-m25-decimal.json` |
