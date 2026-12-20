@@ -1,14 +1,12 @@
 # BramPost status
 
-_Last updated: Sun 20 Dec, 17:45 (Lagos time)_
+_Last updated: Sun 20 Dec, 18:05 (Lagos time)_
 
 ✅ posted · ❌ failed · ⏳ waiting · ⏭️ skipped (account not switched on)
 
-## Coming up (62)
+## Coming up (60)
 | When (Lagos) | Post | Accounts | File |
 |---|---|---|---|
-| Sun 20 Dec, 18:00 | BECE Maths: Does 4,449 Round to 5,000? The Rounding Trap | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-20-1800-bet-m20-round.json` |
-| Sun 20 Dec, 18:00 | A Day on Venus Is Longer Than Its Year 🤯 #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2026-12-20-1800-dyk-day-on-venus.json` |
 | Mon 21 Dec, 16:00 | BECE Maths: Is 49 = IL in Roman Numerals? | ⏳ bet_instagram<br>⏳ bet_tiktok | `2026-12-21-1600-bet-m21-roman.json` |
 | Mon 21 Dec, 16:00 | BECE Maths: The Roman Numerals Mistake — Why 49 Is NOT IL | ⏳ bet_youtube<br>⏳ bet_facebook | `2026-12-21-1600-bet-roman-numerals.json` |
 | Mon 21 Dec, 18:00 | BECE Maths: 0.596 to 2 Decimal Places — 0.6 or 0.60? | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-21-1800-bet-m21-dp.json` |
@@ -76,6 +74,8 @@ _No failures._ 🎉
 ## Recently finished
 | When (Lagos) | Post | Accounts | File |
 |---|---|---|---|
+| Sun 20 Dec, 18:00 | BECE Maths: Does 4,449 Round to 5,000? The Rounding Trap | [✅ bet_youtube](https://youtube.com/shorts/MVAirX3hUbo)<br>[✅ bet_instagram](https://www.instagram.com/reel/DhLZGMCIF0c/)<br>✅ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/1869376547418462) | `2026-12-20-1800-bet-m20-round.json` |
+| Sun 20 Dec, 18:00 | A Day on Venus Is Longer Than Its Year 🤯 #shorts | [✅ dyk_youtube](https://youtube.com/shorts/31uA-ed1txQ)<br>✅ dyk_tiktok | `2026-12-20-1800-dyk-day-on-venus.json` |
 | Sun 20 Dec, 14:00 | 12 Space Facts That Sound Fake (But Are 100% True) | [✅ dyk_youtube](https://youtube.com/shorts/x1c2cK9nwfc) | `2026-12-20-1400-dyk-12-space-facts-long.json` |
 | Sat 19 Dec, 18:00 | BECE Maths: 1011 in Base 2 to Base 10 — The Common Mistake | [✅ bet_youtube](https://youtube.com/shorts/7qcYvLdMCi0)<br>[✅ bet_instagram](https://www.instagram.com/reel/DhI0Ofpl4Et/)<br>✅ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/1527266840478682) | `2026-12-19-1800-bet-m19-binary.json` |
 | Sat 19 Dec, 18:00 | One Teaspoon of This Weighs a Billion Tonnes #shorts | [✅ dyk_youtube](https://youtube.com/shorts/jx6n5szAhHo)<br>✅ dyk_tiktok | `2026-12-19-1800-dyk-teaspoon-of-neutron-star.json` |
@@ -104,5 +104,3 @@ _No failures._ 🎉
 | Sun 13 Dec, 18:00 | BODMAS: 6 + 4 × 2 = ? (Order of Operations Explained) | [✅ bet_youtube](https://youtube.com/shorts/r6Me1J81ngo)<br>[✅ bet_instagram](https://www.instagram.com/reel/Dg5XZ1mBazE/)<br>✅ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/1180589247854123) | `2026-12-13-1800-bet-bodmas.json` |
 | Sun 13 Dec, 16:00 | Hardware vs Software, Characteristics & Limitations / Comput | [✅ bet_youtube](https://youtube.com/shorts/Ljqki52J5tw)<br>[✅ bet_facebook](https://www.facebook.com/1117369528126098/videos/1688689539587325) | `2026-12-13-1600-bet-what-is-a-computer-part2.json` |
 | Sat 12 Dec, 18:00 | Who Is Right? 2,000,050 or 2,050 / Place Value Quiz | [✅ bet_youtube](https://youtube.com/shorts/iAeWFnP7g1Q)<br>[✅ bet_instagram](https://www.instagram.com/reel/Dg2ynd_iL-I/)<br>✅ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/1951081319601923) | `2026-12-12-1800-bet-who-is-right.json` |
-| Sat 12 Dec, 16:00 | Bearings Made Simple: Compass & 3-Figure Bearings (+ Shortcu | [✅ bet_facebook](https://www.facebook.com/1117369528126098/videos/2002989094444750) | `2026-12-12-1600-bet-bearings-facebook.json` |
-| Sat 12 Dec, 16:00 | Bearings Made Simple: Compass & 3-Figure Bearings (+ Shortcu | [✅ bet_youtube](https://youtube.com/shorts/CZLN86svrVY)<br>[✅ bet_instagram](https://www.instagram.com/reel/Dg2k5dahkY9/)<br>✅ bet_tiktok | `2026-12-12-1600-bet-bearings.json` |
