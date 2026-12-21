@@ -1,14 +1,12 @@
 # BramPost status
 
-_Last updated: Mon 21 Dec, 15:46 (Lagos time)_
+_Last updated: Mon 21 Dec, 16:02 (Lagos time)_
 
 ✅ posted · ❌ failed · ⏳ waiting · ⏭️ skipped (account not switched on)
 
-## Coming up (60)
+## Coming up (58)
 | When (Lagos) | Post | Accounts | File |
 |---|---|---|---|
-| Mon 21 Dec, 16:00 | BECE Maths: Is 49 = IL in Roman Numerals? | ⏳ bet_instagram<br>⏳ bet_tiktok | `2026-12-21-1600-bet-m21-roman.json` |
-| Mon 21 Dec, 16:00 | BECE Maths: The Roman Numerals Mistake — Why 49 Is NOT IL | ⏳ bet_youtube<br>⏳ bet_facebook | `2026-12-21-1600-bet-roman-numerals.json` |
 | Mon 21 Dec, 18:00 | BECE Maths: 0.596 to 2 Decimal Places — 0.6 or 0.60? | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-21-1800-bet-m21-dp.json` |
 | Mon 21 Dec, 18:00 | Bananas Are Radioactive (And So Are You) #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2026-12-21-1800-dyk-bananas-radioactive.json` |
 | Tue 22 Dec, 16:00 | WAEC English: Neither…Nor — Is or Are? The Concord Trap | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-22-1600-bet-e22-concord.json` |
@@ -74,6 +72,8 @@ _No failures._ 🎉
 ## Recently finished
 | When (Lagos) | Post | Accounts | File |
 |---|---|---|---|
+| Mon 21 Dec, 16:00 | BECE Maths: Is 49 = IL in Roman Numerals? | [✅ bet_instagram](https://www.instagram.com/reel/DhNwHF1uZiL/)<br>✅ bet_tiktok | `2026-12-21-1600-bet-m21-roman.json` |
+| Mon 21 Dec, 16:00 | BECE Maths: The Roman Numerals Mistake — Why 49 Is NOT IL | [✅ bet_youtube](https://youtube.com/shorts/goKHX3JQhdg)<br>[✅ bet_facebook](https://www.facebook.com/1117369528126098/videos/2109346743102666) | `2026-12-21-1600-bet-roman-numerals.json` |
 | Sun 20 Dec, 18:00 | BECE Maths: Does 4,449 Round to 5,000? The Rounding Trap | [✅ bet_youtube](https://youtube.com/shorts/MVAirX3hUbo)<br>[✅ bet_instagram](https://www.instagram.com/reel/DhLZGMCIF0c/)<br>✅ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/1869376547418462) | `2026-12-20-1800-bet-m20-round.json` |
 | Sun 20 Dec, 18:00 | A Day on Venus Is Longer Than Its Year 🤯 #shorts | [✅ dyk_youtube](https://youtube.com/shorts/31uA-ed1txQ)<br>✅ dyk_tiktok | `2026-12-20-1800-dyk-day-on-venus.json` |
 | Sun 20 Dec, 14:00 | 12 Space Facts That Sound Fake (But Are 100% True) | [✅ dyk_youtube](https://youtube.com/shorts/x1c2cK9nwfc) | `2026-12-20-1400-dyk-12-space-facts-long.json` |
@@ -102,5 +102,3 @@ _No failures._ 🎉
 | Mon 14 Dec, 16:00 | Monohybrid Cross & Punnett Square Made Simple (+ Shortcut) / | [✅ bet_facebook](https://www.facebook.com/1117369528126098/videos/2969495916784652) | `2026-12-14-1600-bet-monohybrid-cross-facebook.json` |
 | Mon 14 Dec, 16:00 | Monohybrid Cross & Punnett Square Made Simple (+ Shortcut) / | [✅ bet_youtube](https://youtube.com/shorts/6K3s1IJOB1A)<br>[✅ bet_instagram](https://www.instagram.com/reel/Dg7ul4hxiYe/)<br>✅ bet_tiktok | `2026-12-14-1600-bet-monohybrid-cross.json` |
 | Sun 13 Dec, 18:00 | BODMAS: 6 + 4 × 2 = ? (Order of Operations Explained) | [✅ bet_youtube](https://youtube.com/shorts/r6Me1J81ngo)<br>[✅ bet_instagram](https://www.instagram.com/reel/Dg5XZ1mBazE/)<br>✅ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/1180589247854123) | `2026-12-13-1800-bet-bodmas.json` |
-| Sun 13 Dec, 16:00 | Hardware vs Software, Characteristics & Limitations / Comput | [✅ bet_youtube](https://youtube.com/shorts/Ljqki52J5tw)<br>[✅ bet_facebook](https://www.facebook.com/1117369528126098/videos/1688689539587325) | `2026-12-13-1600-bet-what-is-a-computer-part2.json` |
-| Sat 12 Dec, 18:00 | Who Is Right? 2,000,050 or 2,050 / Place Value Quiz | [✅ bet_youtube](https://youtube.com/shorts/iAeWFnP7g1Q)<br>[✅ bet_instagram](https://www.instagram.com/reel/Dg2ynd_iL-I/)<br>✅ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/1951081319601923) | `2026-12-12-1800-bet-who-is-right.json` |

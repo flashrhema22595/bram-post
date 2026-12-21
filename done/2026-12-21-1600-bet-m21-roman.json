@@ -14,5 +14,22 @@
   "targets": [
     "bet_instagram",
     "bet_tiktok"
-  ]
+  ],
+  "status": {
+    "bet_instagram": {
+      "state": "posted",
+      "attempts": 1,
+      "posted_at": "2026-12-21T15:02:02.989Z",
+      "id": "18136274974744633",
+      "url": "https://www.instagram.com/reel/DhNwHF1uZiL/"
+    },
+    "bet_tiktok": {
+      "state": "posted",
+      "attempts": 1,
+      "posted_at": "2026-12-21T15:02:25.886Z",
+      "id": "v_inbox_file~v2.7721772738553382926",
+      "url": null,
+      "note": "Draft in the TikTok inbox of \"bright explains Tv\" — open TikTok and tap the notification to post"
+    }
+  }
 }
