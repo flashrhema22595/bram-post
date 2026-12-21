@@ -1,12 +1,14 @@
 # BramPost status
 
-_Last updated: Mon 21 Dec, 20:46 (Lagos time)_
+_Last updated: Mon 21 Dec, 21:00 (Lagos time)_
 
 ✅ posted · ❌ failed · ⏳ waiting · ⏭️ skipped (account not switched on)
 
-## Coming up (56)
+## Coming up (58)
 | When (Lagos) | Post | Accounts | File |
 |---|---|---|---|
+| Mon 21 Dec, 21:10 | Free BECE, WAEC & JAMB Practice: Watch the Lesson, Then Test | ⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-21-2110-bet-edupasscbt-demo.json` |
+| Tue 22 Dec, 12:00 | Free BECE, WAEC & JAMB Practice: Watch the Lesson, Then Test | ⏳ bet_youtube | `2026-12-22-1200-bet-edupasscbt-demo-yt.json` |
 | Tue 22 Dec, 16:00 | WAEC English: Neither…Nor — Is or Are? The Concord Trap | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-22-1600-bet-e22-concord.json` |
 | Tue 22 Dec, 18:00 | BECE Maths: 48,962 to 3 Significant Figures — Not 490! | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-22-1800-bet-m22-sf.json` |
 | Tue 22 Dec, 18:00 | Why You Can't Tickle Yourself (Your Brain Explained) #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2026-12-22-1800-dyk-cant-tickle-yourself.json` |
