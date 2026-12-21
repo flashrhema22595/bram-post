@@ -1,13 +1,12 @@
 # BramPost status
 
-_Last updated: Mon 21 Dec, 21:00 (Lagos time)_
+_Last updated: Mon 21 Dec, 21:17 (Lagos time)_
 
 ✅ posted · ❌ failed · ⏳ waiting · ⏭️ skipped (account not switched on)
 
-## Coming up (58)
+## Coming up (57)
 | When (Lagos) | Post | Accounts | File |
 |---|---|---|---|
-| Mon 21 Dec, 21:10 | Free BECE, WAEC & JAMB Practice: Watch the Lesson, Then Test | ⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-21-2110-bet-edupasscbt-demo.json` |
 | Tue 22 Dec, 12:00 | Free BECE, WAEC & JAMB Practice: Watch the Lesson, Then Test | ⏳ bet_youtube | `2026-12-22-1200-bet-edupasscbt-demo-yt.json` |
 | Tue 22 Dec, 16:00 | WAEC English: Neither…Nor — Is or Are? The Concord Trap | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-22-1600-bet-e22-concord.json` |
 | Tue 22 Dec, 18:00 | BECE Maths: 48,962 to 3 Significant Figures — Not 490! | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-22-1800-bet-m22-sf.json` |
@@ -72,6 +71,7 @@ _No failures._ 🎉
 ## Recently finished
 | When (Lagos) | Post | Accounts | File |
 |---|---|---|---|
+| Mon 21 Dec, 21:10 | Free BECE, WAEC & JAMB Practice: Watch the Lesson, Then Test | [✅ bet_instagram](https://www.instagram.com/reel/DhOUIl1CJID/)<br>✅ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/2484726168729707) | `2026-12-21-2110-bet-edupasscbt-demo.json` |
 | Mon 21 Dec, 18:00 | BECE Maths: 0.596 to 2 Decimal Places — 0.6 or 0.60? | [✅ bet_youtube](https://youtube.com/shorts/N6QBmXPWrWs)<br>[✅ bet_instagram](https://www.instagram.com/reel/DhN9894HCBR/)<br>✅ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/1162729930082999) | `2026-12-21-1800-bet-m21-dp.json` |
 | Mon 21 Dec, 18:00 | Bananas Are Radioactive (And So Are You) #shorts | [✅ dyk_youtube](https://youtube.com/shorts/0tMG9Ztovys)<br>✅ dyk_tiktok | `2026-12-21-1800-dyk-bananas-radioactive.json` |
 | Mon 21 Dec, 16:00 | BECE Maths: Is 49 = IL in Roman Numerals? | [✅ bet_instagram](https://www.instagram.com/reel/DhNwHF1uZiL/)<br>✅ bet_tiktok | `2026-12-21-1600-bet-m21-roman.json` |
@@ -101,4 +101,3 @@ _No failures._ 🎉
 | Tue 15 Dec, 18:00 | Why Do Astronauts Float? (It's Not Zero Gravity) #shorts | [✅ dyk_youtube](https://youtube.com/shorts/aHvVlZ51Jw0)<br>✅ dyk_tiktok | `2026-12-15-1800-dyk-astronauts-are-falling.json` |
 | Tue 15 Dec, 16:00 | Binary Numbers Made Simple: Base 2 ↔ Base 10 (+ Shortcut) /  | [✅ bet_facebook](https://www.facebook.com/1117369528126098/videos/3742538419229196) | `2026-12-15-1600-bet-binary-full-lesson.json` |
 | Mon 14 Dec, 18:00 | Mass vs Weight: What Is the Difference? (60 kg = 600 N) | [✅ bet_youtube](https://youtube.com/shorts/cdyLDYS-FpE)<br>[✅ bet_instagram](https://www.instagram.com/reel/Dg78R_Ch3NH/)<br>✅ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/1899872007805848) | `2026-12-14-1800-bet-mass-vs-weight.json` |
-| Mon 14 Dec, 16:00 | Monohybrid Cross & Punnett Square Made Simple (+ Shortcut) / | [✅ bet_facebook](https://www.facebook.com/1117369528126098/videos/2969495916784652) | `2026-12-14-1600-bet-monohybrid-cross-facebook.json` |
