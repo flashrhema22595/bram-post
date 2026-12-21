@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T15:02:33.991Z",
+  "generated_at": "2026-12-21T17:04:16.226Z",
   "lessons": {
     "MTH-WHOLE-PLACEVALUE": [
       {
@@ -198,6 +198,15 @@
         "youtube_id": "goKHX3JQhdg",
         "url": "https://www.youtube.com/watch?v=goKHX3JQhdg",
         "posted_at": "2026-12-21T15:02:28.358Z"
+      }
+    ],
+    "MTH-APPROX-DP": [
+      {
+        "title": "BECE Maths: 0.596 to 2 Decimal Places — 0.6 or 0.60?",
+        "kind": "short",
+        "youtube_id": "N6QBmXPWrWs",
+        "url": "https://youtube.com/shorts/N6QBmXPWrWs",
+        "posted_at": "2026-12-21T17:01:24.190Z"
       }
     ]
   }

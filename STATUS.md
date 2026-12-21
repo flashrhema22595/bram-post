@@ -1,14 +1,12 @@
 # BramPost status
 
-_Last updated: Mon 21 Dec, 17:45 (Lagos time)_
+_Last updated: Mon 21 Dec, 18:04 (Lagos time)_
 
 ✅ posted · ❌ failed · ⏳ waiting · ⏭️ skipped (account not switched on)
 
-## Coming up (58)
+## Coming up (56)
 | When (Lagos) | Post | Accounts | File |
 |---|---|---|---|
-| Mon 21 Dec, 18:00 | BECE Maths: 0.596 to 2 Decimal Places — 0.6 or 0.60? | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-21-1800-bet-m21-dp.json` |
-| Mon 21 Dec, 18:00 | Bananas Are Radioactive (And So Are You) #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2026-12-21-1800-dyk-bananas-radioactive.json` |
 | Tue 22 Dec, 16:00 | WAEC English: Neither…Nor — Is or Are? The Concord Trap | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-22-1600-bet-e22-concord.json` |
 | Tue 22 Dec, 18:00 | BECE Maths: 48,962 to 3 Significant Figures — Not 490! | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-22-1800-bet-m22-sf.json` |
 | Tue 22 Dec, 18:00 | Why You Can't Tickle Yourself (Your Brain Explained) #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2026-12-22-1800-dyk-cant-tickle-yourself.json` |
@@ -72,6 +70,8 @@ _No failures._ 🎉
 ## Recently finished
 | When (Lagos) | Post | Accounts | File |
 |---|---|---|---|
+| Mon 21 Dec, 18:00 | BECE Maths: 0.596 to 2 Decimal Places — 0.6 or 0.60? | [✅ bet_youtube](https://youtube.com/shorts/N6QBmXPWrWs)<br>[✅ bet_instagram](https://www.instagram.com/reel/DhN9894HCBR/)<br>✅ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/1162729930082999) | `2026-12-21-1800-bet-m21-dp.json` |
+| Mon 21 Dec, 18:00 | Bananas Are Radioactive (And So Are You) #shorts | [✅ dyk_youtube](https://youtube.com/shorts/0tMG9Ztovys)<br>✅ dyk_tiktok | `2026-12-21-1800-dyk-bananas-radioactive.json` |
 | Mon 21 Dec, 16:00 | BECE Maths: Is 49 = IL in Roman Numerals? | [✅ bet_instagram](https://www.instagram.com/reel/DhNwHF1uZiL/)<br>✅ bet_tiktok | `2026-12-21-1600-bet-m21-roman.json` |
 | Mon 21 Dec, 16:00 | BECE Maths: The Roman Numerals Mistake — Why 49 Is NOT IL | [✅ bet_youtube](https://youtube.com/shorts/goKHX3JQhdg)<br>[✅ bet_facebook](https://www.facebook.com/1117369528126098/videos/2109346743102666) | `2026-12-21-1600-bet-roman-numerals.json` |
 | Sun 20 Dec, 18:00 | BECE Maths: Does 4,449 Round to 5,000? The Rounding Trap | [✅ bet_youtube](https://youtube.com/shorts/MVAirX3hUbo)<br>[✅ bet_instagram](https://www.instagram.com/reel/DhLZGMCIF0c/)<br>✅ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/1869376547418462) | `2026-12-20-1800-bet-m20-round.json` |
@@ -100,5 +100,3 @@ _No failures._ 🎉
 | Tue 15 Dec, 16:00 | Binary Numbers Made Simple: Base 2 ↔ Base 10 (+ Shortcut) /  | [✅ bet_facebook](https://www.facebook.com/1117369528126098/videos/3742538419229196) | `2026-12-15-1600-bet-binary-full-lesson.json` |
 | Mon 14 Dec, 18:00 | Mass vs Weight: What Is the Difference? (60 kg = 600 N) | [✅ bet_youtube](https://youtube.com/shorts/cdyLDYS-FpE)<br>[✅ bet_instagram](https://www.instagram.com/reel/Dg78R_Ch3NH/)<br>✅ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/1899872007805848) | `2026-12-14-1800-bet-mass-vs-weight.json` |
 | Mon 14 Dec, 16:00 | Monohybrid Cross & Punnett Square Made Simple (+ Shortcut) / | [✅ bet_facebook](https://www.facebook.com/1117369528126098/videos/2969495916784652) | `2026-12-14-1600-bet-monohybrid-cross-facebook.json` |
-| Mon 14 Dec, 16:00 | Monohybrid Cross & Punnett Square Made Simple (+ Shortcut) / | [✅ bet_youtube](https://youtube.com/shorts/6K3s1IJOB1A)<br>[✅ bet_instagram](https://www.instagram.com/reel/Dg7ul4hxiYe/)<br>✅ bet_tiktok | `2026-12-14-1600-bet-monohybrid-cross.json` |
-| Sun 13 Dec, 18:00 | BODMAS: 6 + 4 × 2 = ? (Order of Operations Explained) | [✅ bet_youtube](https://youtube.com/shorts/r6Me1J81ngo)<br>[✅ bet_instagram](https://www.instagram.com/reel/Dg5XZ1mBazE/)<br>✅ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/1180589247854123) | `2026-12-13-1800-bet-bodmas.json` |
