@@ -1,13 +1,12 @@
 # BramPost status
 
-_Last updated: Tue 22 Dec, 15:46 (Lagos time)_
+_Last updated: Tue 22 Dec, 16:02 (Lagos time)_
 
 ✅ posted · ❌ failed · ⏳ waiting · ⏭️ skipped (account not switched on)
 
-## Coming up (56)
+## Coming up (55)
 | When (Lagos) | Post | Accounts | File |
 |---|---|---|---|
-| Tue 22 Dec, 16:00 | WAEC English: Neither…Nor — Is or Are? The Concord Trap | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-22-1600-bet-e22-concord.json` |
 | Tue 22 Dec, 18:00 | BECE Maths: 48,962 to 3 Significant Figures — Not 490! | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-22-1800-bet-m22-sf.json` |
 | Tue 22 Dec, 18:00 | Why You Can't Tickle Yourself (Your Brain Explained) #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2026-12-22-1800-dyk-cant-tickle-yourself.json` |
 | Wed 23 Dec, 16:00 | WAEC Physics: Measuring Length & the Parallax Error That Cos | ⏳ bet_youtube<br>⏳ bet_facebook | `2026-12-23-1600-bet-what-is-physics.json` |
@@ -70,6 +69,7 @@ _No failures._ 🎉
 ## Recently finished
 | When (Lagos) | Post | Accounts | File |
 |---|---|---|---|
+| Tue 22 Dec, 16:00 | WAEC English: Neither…Nor — Is or Are? The Concord Trap | [✅ bet_youtube](https://youtube.com/shorts/Yytt1xOdJKU)<br>[✅ bet_instagram](https://www.instagram.com/reel/DhQU6K8irSr/)<br>✅ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/1212845168095926) | `2026-12-22-1600-bet-e22-concord.json` |
 | Tue 22 Dec, 12:00 | Free BECE, WAEC & JAMB Practice: Watch the Lesson, Then Test | [✅ bet_youtube](https://youtube.com/shorts/TfjBraPbYcA) | `2026-12-22-1200-bet-edupasscbt-demo-yt.json` |
 | Mon 21 Dec, 21:10 | Free BECE, WAEC & JAMB Practice: Watch the Lesson, Then Test | [✅ bet_instagram](https://www.instagram.com/reel/DhOUIl1CJID/)<br>✅ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/2484726168729707) | `2026-12-21-2110-bet-edupasscbt-demo.json` |
 | Mon 21 Dec, 18:00 | BECE Maths: 0.596 to 2 Decimal Places — 0.6 or 0.60? | [✅ bet_youtube](https://youtube.com/shorts/N6QBmXPWrWs)<br>[✅ bet_instagram](https://www.instagram.com/reel/DhN9894HCBR/)<br>✅ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/1162729930082999) | `2026-12-21-1800-bet-m21-dp.json` |
@@ -99,4 +99,3 @@ _No failures._ 🎉
 | Tue 15 Dec, 18:00 | The Mole Concept Made Simple / Chemistry | [✅ bet_facebook](https://www.facebook.com/1117369528126098/videos/2071227876915448) | `2026-12-15-1800-bet-the-mole-facebook.json` |
 | Tue 15 Dec, 18:00 | The Mole Concept Made Simple / Chemistry | [✅ bet_youtube](https://youtube.com/shorts/Wi2fup5x4yI)<br>[✅ bet_instagram](https://www.instagram.com/reel/Dg-hH7eowna/)<br>✅ bet_tiktok | `2026-12-15-1800-bet-the-mole.json` |
 | Tue 15 Dec, 18:00 | Why Do Astronauts Float? (It's Not Zero Gravity) #shorts | [✅ dyk_youtube](https://youtube.com/shorts/aHvVlZ51Jw0)<br>✅ dyk_tiktok | `2026-12-15-1800-dyk-astronauts-are-falling.json` |
-| Tue 15 Dec, 16:00 | Binary Numbers Made Simple: Base 2 ↔ Base 10 (+ Shortcut) /  | [✅ bet_facebook](https://www.facebook.com/1117369528126098/videos/3742538419229196) | `2026-12-15-1600-bet-binary-full-lesson.json` |
