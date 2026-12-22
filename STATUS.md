@@ -1,14 +1,12 @@
 # BramPost status
 
-_Last updated: Tue 22 Dec, 17:45 (Lagos time)_
+_Last updated: Tue 22 Dec, 18:03 (Lagos time)_
 
 ✅ posted · ❌ failed · ⏳ waiting · ⏭️ skipped (account not switched on)
 
-## Coming up (55)
+## Coming up (53)
 | When (Lagos) | Post | Accounts | File |
 |---|---|---|---|
-| Tue 22 Dec, 18:00 | BECE Maths: 48,962 to 3 Significant Figures — Not 490! | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-22-1800-bet-m22-sf.json` |
-| Tue 22 Dec, 18:00 | Why You Can't Tickle Yourself (Your Brain Explained) #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2026-12-22-1800-dyk-cant-tickle-yourself.json` |
 | Wed 23 Dec, 16:00 | WAEC Physics: Measuring Length & the Parallax Error That Cos | ⏳ bet_youtube<br>⏳ bet_facebook | `2026-12-23-1600-bet-what-is-physics.json` |
 | Wed 23 Dec, 18:00 | BECE Maths: 8 ÷ 2 × 4 = ? The BODMAS Trap | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-23-1800-bet-m23-bodmas.json` |
 | Wed 23 Dec, 18:00 | Octopuses Have 3 Hearts and Blue Blood 🐙 #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2026-12-23-1800-dyk-octopus-three-hearts.json` |
@@ -69,6 +67,8 @@ _No failures._ 🎉
 ## Recently finished
 | When (Lagos) | Post | Accounts | File |
 |---|---|---|---|
+| Tue 22 Dec, 18:00 | BECE Maths: 48,962 to 3 Significant Figures — Not 490! | [✅ bet_youtube](https://youtube.com/shorts/8h9b-SNdOKg)<br>[✅ bet_instagram](https://www.instagram.com/reel/DhQio6jA9Xe/)<br>✅ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/1522488949844826) | `2026-12-22-1800-bet-m22-sf.json` |
+| Tue 22 Dec, 18:00 | Why You Can't Tickle Yourself (Your Brain Explained) #shorts | [✅ dyk_youtube](https://youtube.com/shorts/aeddq0ZJGi8)<br>✅ dyk_tiktok | `2026-12-22-1800-dyk-cant-tickle-yourself.json` |
 | Tue 22 Dec, 16:00 | WAEC English: Neither…Nor — Is or Are? The Concord Trap | [✅ bet_youtube](https://youtube.com/shorts/Yytt1xOdJKU)<br>[✅ bet_instagram](https://www.instagram.com/reel/DhQU6K8irSr/)<br>✅ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/1212845168095926) | `2026-12-22-1600-bet-e22-concord.json` |
 | Tue 22 Dec, 12:00 | Free BECE, WAEC & JAMB Practice: Watch the Lesson, Then Test | [✅ bet_youtube](https://youtube.com/shorts/TfjBraPbYcA) | `2026-12-22-1200-bet-edupasscbt-demo-yt.json` |
 | Mon 21 Dec, 21:10 | Free BECE, WAEC & JAMB Practice: Watch the Lesson, Then Test | [✅ bet_instagram](https://www.instagram.com/reel/DhOUIl1CJID/)<br>✅ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/2484726168729707) | `2026-12-21-2110-bet-edupasscbt-demo.json` |
@@ -97,5 +97,3 @@ _No failures._ 🎉
 | Tue 15 Dec, 19:58 | Why Do Astronauts Float? (It's Not Zero Gravity) | ✅ dyk_tiktok | `2026-12-15-1958-dyk-astronauts-tiktok-test.json` |
 | Tue 15 Dec, 19:30 | Why Do Astronauts Float? (It's Not Zero Gravity) | ✅ dyk_tiktok | `2026-12-15-1930-dyk-astronauts-resend-tiktok.json` |
 | Tue 15 Dec, 18:00 | The Mole Concept Made Simple / Chemistry | [✅ bet_facebook](https://www.facebook.com/1117369528126098/videos/2071227876915448) | `2026-12-15-1800-bet-the-mole-facebook.json` |
-| Tue 15 Dec, 18:00 | The Mole Concept Made Simple / Chemistry | [✅ bet_youtube](https://youtube.com/shorts/Wi2fup5x4yI)<br>[✅ bet_instagram](https://www.instagram.com/reel/Dg-hH7eowna/)<br>✅ bet_tiktok | `2026-12-15-1800-bet-the-mole.json` |
-| Tue 15 Dec, 18:00 | Why Do Astronauts Float? (It's Not Zero Gravity) #shorts | [✅ dyk_youtube](https://youtube.com/shorts/aHvVlZ51Jw0)<br>✅ dyk_tiktok | `2026-12-15-1800-dyk-astronauts-are-falling.json` |
