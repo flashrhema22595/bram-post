@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T17:03:48.089Z",
+  "generated_at": "2026-12-23T15:01:01.596Z",
   "lessons": {
     "MTH-WHOLE-PLACEVALUE": [
       {
@@ -225,6 +225,24 @@
         "youtube_id": "8h9b-SNdOKg",
         "url": "https://youtube.com/shorts/8h9b-SNdOKg",
         "posted_at": "2026-12-22T17:01:09.560Z"
+      }
+    ],
+    "PHY-INTRO": [
+      {
+        "title": "WAEC Physics: Measuring Length & the Parallax Error That Costs Marks",
+        "kind": "lesson",
+        "youtube_id": "5yW2vhd3V5I",
+        "url": "https://www.youtube.com/watch?v=5yW2vhd3V5I",
+        "posted_at": "2026-12-23T15:00:56.723Z"
+      }
+    ],
+    "PHY-MEAS-LENGTH": [
+      {
+        "title": "WAEC Physics: Measuring Length & the Parallax Error That Costs Marks",
+        "kind": "lesson",
+        "youtube_id": "5yW2vhd3V5I",
+        "url": "https://www.youtube.com/watch?v=5yW2vhd3V5I",
+        "posted_at": "2026-12-23T15:00:56.723Z"
       }
     ]
   }
