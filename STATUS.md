@@ -1,14 +1,12 @@
 # BramPost status
 
-_Last updated: Wed 23 Dec, 17:45 (Lagos time)_
+_Last updated: Wed 23 Dec, 18:03 (Lagos time)_
 
 ✅ posted · ❌ failed · ⏳ waiting · ⏭️ skipped (account not switched on)
 
-## Coming up (52)
+## Coming up (50)
 | When (Lagos) | Post | Accounts | File |
 |---|---|---|---|
-| Wed 23 Dec, 18:00 | BECE Maths: 8 ÷ 2 × 4 = ? The BODMAS Trap | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-23-1800-bet-m23-bodmas.json` |
-| Wed 23 Dec, 18:00 | Octopuses Have 3 Hearts and Blue Blood 🐙 #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2026-12-23-1800-dyk-octopus-three-hearts.json` |
 | Thu 24 Dec, 16:00 | BECE Computer Studies: Is a Scanner Input or Output? | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-24-1600-bet-c24-output.json` |
 | Thu 24 Dec, 18:00 | BECE Maths: 2/3 × 3/5 — Don't Cross-Multiply! | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-24-1800-bet-m24-frac.json` |
 | Thu 24 Dec, 18:00 | Why Honey Almost Never Goes Bad 🍯 #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2026-12-24-1800-dyk-honey-never-goes-bad.json` |
@@ -66,6 +64,8 @@ _No failures._ 🎉
 ## Recently finished
 | When (Lagos) | Post | Accounts | File |
 |---|---|---|---|
+| Wed 23 Dec, 18:00 | BECE Maths: 8 ÷ 2 × 4 = ? The BODMAS Trap | [✅ bet_youtube](https://youtube.com/shorts/Ysupg1YEJG8)<br>[✅ bet_instagram](https://www.instagram.com/reel/DhTHduBR6vM/)<br>✅ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/1156865823919129) | `2026-12-23-1800-bet-m23-bodmas.json` |
+| Wed 23 Dec, 18:00 | Octopuses Have 3 Hearts and Blue Blood 🐙 #shorts | [✅ dyk_youtube](https://youtube.com/shorts/QUKL4gaVe5E)<br>✅ dyk_tiktok | `2026-12-23-1800-dyk-octopus-three-hearts.json` |
 | Wed 23 Dec, 16:00 | WAEC Physics: Measuring Length & the Parallax Error That Cos | [✅ bet_youtube](https://youtube.com/shorts/5yW2vhd3V5I)<br>[✅ bet_facebook](https://www.facebook.com/1117369528126098/videos/1226139573404839) | `2026-12-23-1600-bet-what-is-physics.json` |
 | Tue 22 Dec, 18:00 | BECE Maths: 48,962 to 3 Significant Figures — Not 490! | [✅ bet_youtube](https://youtube.com/shorts/8h9b-SNdOKg)<br>[✅ bet_instagram](https://www.instagram.com/reel/DhQio6jA9Xe/)<br>✅ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/1522488949844826) | `2026-12-22-1800-bet-m22-sf.json` |
 | Tue 22 Dec, 18:00 | Why You Can't Tickle Yourself (Your Brain Explained) #shorts | [✅ dyk_youtube](https://youtube.com/shorts/aeddq0ZJGi8)<br>✅ dyk_tiktok | `2026-12-22-1800-dyk-cant-tickle-yourself.json` |
@@ -94,5 +94,3 @@ _No failures._ 🎉
 | Wed 16 Dec, 16:00 | How to Convert Binary to Decimal (Base 2 to Base 10) + Short | [✅ bet_facebook](https://www.facebook.com/1117369528126098/videos/2464970494312316) | `2026-12-16-1600-bet-binary-case1-facebook.json` |
 | Wed 16 Dec, 16:00 | How to Convert Binary to Decimal (Base 2 to Base 10) + Short | [✅ bet_youtube](https://youtube.com/shorts/g7tD3s_8Ha4)<br>[✅ bet_instagram](https://www.instagram.com/reel/DhA4HW0z2Qb/)<br>✅ bet_tiktok | `2026-12-16-1600-bet-binary-case1.json` |
 | Tue 15 Dec, 21:40 | Why Do Astronauts Float? | ✅ dyk_tiktok | `2026-12-15-2140-dyk-astronauts-tiktok-test2.json` |
-| Tue 15 Dec, 19:58 | Why Do Astronauts Float? (It's Not Zero Gravity) | ✅ dyk_tiktok | `2026-12-15-1958-dyk-astronauts-tiktok-test.json` |
-| Tue 15 Dec, 19:30 | Why Do Astronauts Float? (It's Not Zero Gravity) | ✅ dyk_tiktok | `2026-12-15-1930-dyk-astronauts-resend-tiktok.json` |
