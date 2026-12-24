@@ -1,13 +1,12 @@
 # BramPost status
 
-_Last updated: Thu 24 Dec, 15:45 (Lagos time)_
+_Last updated: Thu 24 Dec, 16:02 (Lagos time)_
 
 ✅ posted · ❌ failed · ⏳ waiting · ⏭️ skipped (account not switched on)
 
-## Coming up (74)
+## Coming up (73)
 | When (Lagos) | Post | Accounts | File |
 |---|---|---|---|
-| Thu 24 Dec, 16:00 | BECE Computer Studies: Is a Scanner Input or Output? | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-24-1600-bet-c24-output.json` |
 | Thu 24 Dec, 18:00 | BECE Maths: 2/3 × 3/5 — Don't Cross-Multiply! | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-24-1800-bet-m24-frac.json` |
 | Thu 24 Dec, 18:00 | Why Honey Almost Never Goes Bad 🍯 #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2026-12-24-1800-dyk-honey-never-goes-bad.json` |
 | Fri 25 Dec, 09:00 | Christmas Maths Puzzle: 12 Days of Gifts, Solved 2 Ways (Pai | ⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-25-0900-bet-m25-xmas.json` |
@@ -88,6 +87,7 @@ _No failures._ 🎉
 ## Recently finished
 | When (Lagos) | Post | Accounts | File |
 |---|---|---|---|
+| Thu 24 Dec, 16:00 | BECE Computer Studies: Is a Scanner Input or Output? | [✅ bet_youtube](https://youtube.com/shorts/pUU9EuSPJ00)<br>[✅ bet_instagram](https://www.instagram.com/reel/DhVeg3Wx6kS/)<br>✅ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/1673615951181126) | `2026-12-24-1600-bet-c24-output.json` |
 | Thu 24 Dec, 15:20 | BECE Maths: 25% Discount on 2,000 — 1,975 or 1,500? | [✅ bet_instagram](https://www.instagram.com/reel/DhVbD9HBvyj/)<br>✅ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/2732202597237900) | `2026-12-24-1520-bet-m24-discount.json` |
 | Wed 23 Dec, 18:00 | BECE Maths: 8 ÷ 2 × 4 = ? The BODMAS Trap | [✅ bet_youtube](https://youtube.com/shorts/Ysupg1YEJG8)<br>[✅ bet_instagram](https://www.instagram.com/reel/DhTHduBR6vM/)<br>✅ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/1156865823919129) | `2026-12-23-1800-bet-m23-bodmas.json` |
 | Wed 23 Dec, 18:00 | Octopuses Have 3 Hearts and Blue Blood 🐙 #shorts | [✅ dyk_youtube](https://youtube.com/shorts/QUKL4gaVe5E)<br>✅ dyk_tiktok | `2026-12-23-1800-dyk-octopus-three-hearts.json` |
@@ -117,4 +117,3 @@ _No failures._ 🎉
 | Wed 16 Dec, 18:00 | How to Divide Fractions: Keep, Change, Flip | [✅ bet_youtube](https://youtube.com/shorts/PwgbqTSiVh0)<br>[✅ bet_instagram](https://www.instagram.com/reel/DhBF1CltMBv/)<br>✅ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/1492337489676448) | `2026-12-16-1800-bet-dividing-fractions.json` |
 | Wed 16 Dec, 18:00 | Why Do Onions Make You Cry? The Chemistry Explained #shorts | [✅ dyk_youtube](https://youtube.com/shorts/GTvXz9T_DKc)<br>✅ dyk_tiktok | `2026-12-16-1800-dyk-why-onions-make-you-cry.json` |
 | Wed 16 Dec, 16:00 | How to Convert Binary to Decimal (Base 2 to Base 10) + Short | [✅ bet_facebook](https://www.facebook.com/1117369528126098/videos/2464970494312316) | `2026-12-16-1600-bet-binary-case1-facebook.json` |
-| Wed 16 Dec, 16:00 | How to Convert Binary to Decimal (Base 2 to Base 10) + Short | [✅ bet_youtube](https://youtube.com/shorts/g7tD3s_8Ha4)<br>[✅ bet_instagram](https://www.instagram.com/reel/DhA4HW0z2Qb/)<br>✅ bet_tiktok | `2026-12-16-1600-bet-binary-case1.json` |

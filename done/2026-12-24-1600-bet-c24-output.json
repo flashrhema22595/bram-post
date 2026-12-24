@@ -16,5 +16,36 @@
     "bet_instagram",
     "bet_tiktok",
     "bet_facebook"
-  ]
+  ],
+  "status": {
+    "bet_youtube": {
+      "state": "posted",
+      "attempts": 1,
+      "posted_at": "2026-12-24T15:01:08.397Z",
+      "id": "pUU9EuSPJ00",
+      "url": "https://youtube.com/shorts/pUU9EuSPJ00"
+    },
+    "bet_instagram": {
+      "state": "posted",
+      "attempts": 1,
+      "posted_at": "2026-12-24T15:02:22.554Z",
+      "id": "18000604269119345",
+      "url": "https://www.instagram.com/reel/DhVeg3Wx6kS/"
+    },
+    "bet_tiktok": {
+      "state": "posted",
+      "attempts": 1,
+      "posted_at": "2026-12-24T15:02:40.528Z",
+      "id": "v_inbox_file~v2.7722886083767224334",
+      "url": null,
+      "note": "Draft in the TikTok inbox of \"bright explains Tv\" — open TikTok and tap the notification to post"
+    },
+    "bet_facebook": {
+      "state": "posted",
+      "attempts": 1,
+      "posted_at": "2026-12-24T15:02:47.422Z",
+      "id": "1673615951181126",
+      "url": "https://www.facebook.com/reel/1673615951181126"
+    }
+  }
 }

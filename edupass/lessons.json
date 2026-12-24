@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T17:03:19.172Z",
+  "generated_at": "2026-12-24T15:02:47.448Z",
   "lessons": {
     "MTH-WHOLE-PLACEVALUE": [
       {
@@ -250,6 +250,15 @@
         "youtube_id": "5yW2vhd3V5I",
         "url": "https://www.youtube.com/watch?v=5yW2vhd3V5I",
         "posted_at": "2026-12-23T15:00:56.723Z"
+      }
+    ],
+    "DT-COMPUTER-PARTS": [
+      {
+        "title": "BECE Computer Studies: Is a Scanner Input or Output?",
+        "kind": "short",
+        "youtube_id": "pUU9EuSPJ00",
+        "url": "https://youtube.com/shorts/pUU9EuSPJ00",
+        "posted_at": "2026-12-24T15:01:08.397Z"
       }
     ]
   }
