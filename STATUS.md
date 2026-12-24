@@ -1,22 +1,22 @@
 # BramPost status
 
-_Last updated: Thu 24 Dec, 15:19 (Lagos time)_
+_Last updated: Thu 24 Dec, 15:32 (Lagos time)_
 
 ✅ posted · ❌ failed · ⏳ waiting · ⏭️ skipped (account not switched on)
 
-## Coming up (72)
+## Coming up (74)
 | When (Lagos) | Post | Accounts | File |
 |---|---|---|---|
-| Thu 24 Dec, 15:20 | BECE Maths: 25% Discount on 2,000 — 1,975 or 1,500? | ⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-24-1520-bet-m24-discount.json` |
 | Thu 24 Dec, 16:00 | BECE Computer Studies: Is a Scanner Input or Output? | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-24-1600-bet-c24-output.json` |
 | Thu 24 Dec, 18:00 | BECE Maths: 2/3 × 3/5 — Don't Cross-Multiply! | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-24-1800-bet-m24-frac.json` |
 | Thu 24 Dec, 18:00 | Why Honey Almost Never Goes Bad 🍯 #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2026-12-24-1800-dyk-honey-never-goes-bad.json` |
+| Fri 25 Dec, 09:00 | Christmas Maths Puzzle: 12 Days of Gifts, Solved 2 Ways (Pai | ⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-25-0900-bet-m25-xmas.json` |
 | Fri 25 Dec, 16:00 | BECE Computer Studies: Parts of a Computer — Input or Output | ⏳ bet_youtube<br>⏳ bet_facebook | `2026-12-25-1600-bet-parts-of-a-computer-system.json` |
 | Fri 25 Dec, 18:00 | BECE Maths: Is 0.5 Smaller Than 0.45? The Decimal Trap | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-25-1800-bet-m25-decimal.json` |
-| Fri 25 Dec, 18:00 | There Are More Trees on Earth Than Stars in Our Galaxy 🌳 #s | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2026-12-25-1800-dyk-more-trees-than-stars.json` |
+| Fri 25 Dec, 18:00 | What Was the Star of Bethlehem? What Astronomers Think ⭐ #sh | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2026-12-25-1800-dyk-star-of-bethlehem.json` |
 | Sat 26 Dec, 16:00 | WAEC Physics: Is a Metal Spoon Colder Than a Wooden Spoon? | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-26-1600-bet-h26-spoon.json` |
 | Sat 26 Dec, 18:00 | BECE Maths: Is 1 a Prime Number? The Prime Trap | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-26-1800-bet-m26-prime.json` |
-| Sat 26 Dec, 18:00 | Your Stomach Rebuilds Its Lining Every Few Days #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2026-12-26-1800-dyk-stomach-rebuilds-itself.json` |
+| Sat 26 Dec, 18:00 | Why Is It Called Boxing Day? (It's Not About Boxing!) 🎁 #sh | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2026-12-26-1800-dyk-why-boxing-day.json` |
 | Sun 27 Dec, 16:00 | BECE Maths: 14 Whole Numbers & Roman Numerals Questions Solv | ⏳ bet_youtube<br>⏳ bet_facebook | `2026-12-27-1600-bet-exam-sunday-whole-numbers.json` |
 | Sun 27 Dec, 18:00 | BECE Maths: HCF of 12 and 18 — 6 or 36? | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-27-1800-bet-m27-hcf.json` |
 | Sun 27 Dec, 18:00 | Why Is the Sky Blue and Not Purple? #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2026-12-27-1800-dyk-why-sky-is-blue.json` |
@@ -79,6 +79,8 @@ _Last updated: Thu 24 Dec, 15:19 (Lagos time)_
 | Thu 28 Jan, 18:00 | What Brain Freeze Really Is 🍦 #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2027-01-28-1800-dyk-brain-freeze.json` |
 | Fri 29 Jan, 18:00 | Reindeer Eyes Change Colour With the Seasons 🦌 #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2027-01-29-1800-dyk-reindeer-eyes.json` |
 | Sat 30 Jan, 18:00 | The Biggest Ocean Ever Found Is in Space 💧 #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2027-01-30-1800-dyk-biggest-ocean-space.json` |
+| Sun 31 Jan, 18:00 | There Are More Trees on Earth Than Stars in Our Galaxy 🌳 #s | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2027-01-31-1800-dyk-more-trees-than-stars.json` |
+| Mon 1 Feb, 18:00 | Your Stomach Rebuilds Its Lining Every Few Days #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2027-02-01-1800-dyk-stomach-rebuilds-itself.json` |
 
 ## Needs attention (0)
 _No failures._ 🎉
@@ -86,6 +88,7 @@ _No failures._ 🎉
 ## Recently finished
 | When (Lagos) | Post | Accounts | File |
 |---|---|---|---|
+| Thu 24 Dec, 15:20 | BECE Maths: 25% Discount on 2,000 — 1,975 or 1,500? | [✅ bet_instagram](https://www.instagram.com/reel/DhVbD9HBvyj/)<br>✅ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/2732202597237900) | `2026-12-24-1520-bet-m24-discount.json` |
 | Wed 23 Dec, 18:00 | BECE Maths: 8 ÷ 2 × 4 = ? The BODMAS Trap | [✅ bet_youtube](https://youtube.com/shorts/Ysupg1YEJG8)<br>[✅ bet_instagram](https://www.instagram.com/reel/DhTHduBR6vM/)<br>✅ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/1156865823919129) | `2026-12-23-1800-bet-m23-bodmas.json` |
 | Wed 23 Dec, 18:00 | Octopuses Have 3 Hearts and Blue Blood 🐙 #shorts | [✅ dyk_youtube](https://youtube.com/shorts/QUKL4gaVe5E)<br>✅ dyk_tiktok | `2026-12-23-1800-dyk-octopus-three-hearts.json` |
 | Wed 23 Dec, 16:00 | WAEC Physics: Measuring Length & the Parallax Error That Cos | [✅ bet_youtube](https://youtube.com/shorts/5yW2vhd3V5I)<br>[✅ bet_facebook](https://www.facebook.com/1117369528126098/videos/1226139573404839) | `2026-12-23-1600-bet-what-is-physics.json` |
@@ -115,4 +118,3 @@ _No failures._ 🎉
 | Wed 16 Dec, 18:00 | Why Do Onions Make You Cry? The Chemistry Explained #shorts | [✅ dyk_youtube](https://youtube.com/shorts/GTvXz9T_DKc)<br>✅ dyk_tiktok | `2026-12-16-1800-dyk-why-onions-make-you-cry.json` |
 | Wed 16 Dec, 16:00 | How to Convert Binary to Decimal (Base 2 to Base 10) + Short | [✅ bet_facebook](https://www.facebook.com/1117369528126098/videos/2464970494312316) | `2026-12-16-1600-bet-binary-case1-facebook.json` |
 | Wed 16 Dec, 16:00 | How to Convert Binary to Decimal (Base 2 to Base 10) + Short | [✅ bet_youtube](https://youtube.com/shorts/g7tD3s_8Ha4)<br>[✅ bet_instagram](https://www.instagram.com/reel/DhA4HW0z2Qb/)<br>✅ bet_tiktok | `2026-12-16-1600-bet-binary-case1.json` |
-| Tue 15 Dec, 21:40 | Why Do Astronauts Float? | ✅ dyk_tiktok | `2026-12-15-2140-dyk-astronauts-tiktok-test2.json` |
