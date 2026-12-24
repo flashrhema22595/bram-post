@@ -1,12 +1,13 @@
 # BramPost status
 
-_Last updated: Thu 24 Dec, 15:15 (Lagos time)_
+_Last updated: Thu 24 Dec, 15:19 (Lagos time)_
 
 ✅ posted · ❌ failed · ⏳ waiting · ⏭️ skipped (account not switched on)
 
-## Coming up (71)
+## Coming up (72)
 | When (Lagos) | Post | Accounts | File |
 |---|---|---|---|
+| Thu 24 Dec, 15:20 | BECE Maths: 25% Discount on 2,000 — 1,975 or 1,500? | ⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-24-1520-bet-m24-discount.json` |
 | Thu 24 Dec, 16:00 | BECE Computer Studies: Is a Scanner Input or Output? | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-24-1600-bet-c24-output.json` |
 | Thu 24 Dec, 18:00 | BECE Maths: 2/3 × 3/5 — Don't Cross-Multiply! | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-24-1800-bet-m24-frac.json` |
 | Thu 24 Dec, 18:00 | Why Honey Almost Never Goes Bad 🍯 #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2026-12-24-1800-dyk-honey-never-goes-bad.json` |
