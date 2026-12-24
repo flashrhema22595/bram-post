@@ -1,10 +1,10 @@
 # BramPost status
 
-_Last updated: Thu 24 Dec, 06:15 (Lagos time)_
+_Last updated: Thu 24 Dec, 06:30 (Lagos time)_
 
 ✅ posted · ❌ failed · ⏳ waiting · ⏭️ skipped (account not switched on)
 
-## Coming up (60)
+## Coming up (61)
 | When (Lagos) | Post | Accounts | File |
 |---|---|---|---|
 | Thu 24 Dec, 16:00 | BECE Computer Studies: Is a Scanner Input or Output? | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-24-1600-bet-c24-output.json` |
@@ -16,6 +16,7 @@ _Last updated: Thu 24 Dec, 06:15 (Lagos time)_
 | Sat 26 Dec, 16:00 | WAEC Physics: Is a Metal Spoon Colder Than a Wooden Spoon? | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-26-1600-bet-h26-spoon.json` |
 | Sat 26 Dec, 18:00 | BECE Maths: Is 1 a Prime Number? The Prime Trap | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-26-1800-bet-m26-prime.json` |
 | Sat 26 Dec, 18:00 | Your Stomach Rebuilds Its Lining Every Few Days #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2026-12-26-1800-dyk-stomach-rebuilds-itself.json` |
+| Sun 27 Dec, 16:00 | BECE Maths: 14 Whole Numbers & Roman Numerals Questions Solv | ⏳ bet_youtube<br>⏳ bet_facebook | `2026-12-27-1600-bet-exam-sunday-whole-numbers.json` |
 | Sun 27 Dec, 18:00 | BECE Maths: HCF of 12 and 18 — 6 or 36? | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-27-1800-bet-m27-hcf.json` |
 | Sun 27 Dec, 18:00 | Why Is the Sky Blue and Not Purple? #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2026-12-27-1800-dyk-why-sky-is-blue.json` |
 | Mon 28 Dec, 16:00 | BECE Maths: Rounding Whole Numbers — the 'Rounding in Steps' | ⏳ bet_youtube<br>⏳ bet_facebook | `2026-12-28-1600-bet-comparing-ordering-rounding.json` |
