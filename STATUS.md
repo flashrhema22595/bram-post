@@ -1,10 +1,10 @@
 # BramPost status
 
-_Last updated: Fri 25 Dec, 00:01 (Lagos time)_
+_Last updated: Fri 25 Dec, 00:15 (Lagos time)_
 
 ✅ posted · ❌ failed · ⏳ waiting · ⏭️ skipped (account not switched on)
 
-## Coming up (71)
+## Coming up (73)
 | When (Lagos) | Post | Accounts | File |
 |---|---|---|---|
 | Fri 25 Dec, 09:00 | Christmas Maths Puzzle: 12 Days of Gifts, Solved 2 Ways (Pai | ⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-25-0900-bet-m25-xmas.json` |
@@ -42,6 +42,7 @@ _Last updated: Fri 25 Dec, 00:01 (Lagos time)_
 | Fri 1 Jan, 18:00 | BECE Maths: √(16 + 9) Is NOT 7 | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2027-01-01-1800-bet-m01-sqrt.json` |
 | Fri 1 Jan, 18:00 | Your Phone vs the Computer That Landed on the Moon 🚀 #short | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2027-01-01-1800-dyk-phone-vs-apollo.json` |
 | Fri 1 Jan, 20:00 | BECE English: Taller or Tallest? | ⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2027-01-01-2000-bet-e01-taller.json` |
+| Sat 2 Jan, 18:00 | Maths Shortcut: 34 × 11 in 3 Seconds (Long Way vs Shortcut) | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2027-01-02-1800-bet-m02-x11.json` |
 | Sat 2 Jan, 18:00 | Why Does Ice Float? (It Shouldn't) #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2027-01-02-1800-dyk-why-ice-floats.json` |
 | Sun 3 Jan, 18:00 | The Footprints on the Moon Are Still There 👣 #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2027-01-03-1800-dyk-moon-footprints.json` |
 | Mon 4 Jan, 16:00 | BECE Maths: Rounding to Decimal Places — Why 12.346 Is NOT 1 | ⏳ bet_youtube<br>⏳ bet_facebook | `2027-01-04-1600-bet-approximation-decimal-places.json` |
@@ -51,6 +52,7 @@ _Last updated: Fri 25 Dec, 00:01 (Lagos time)_
 | Wed 6 Jan, 18:00 | How a Microwave Really Heats Your Food #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2027-01-06-1800-dyk-how-microwaves-heat.json` |
 | Thu 7 Jan, 18:00 | A Hummingbird's Heart Beats 1,000+ Times a Minute #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2027-01-07-1800-dyk-hummingbird-heart.json` |
 | Fri 8 Jan, 18:00 | Every Window Starts as Sand #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2027-01-08-1800-dyk-glass-from-sand.json` |
+| Sat 9 Jan, 18:00 | Maths Shortcut: 35² in 3 Seconds (Long Way vs Shortcut) | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2027-01-09-1800-bet-m09-sq5.json` |
 | Sat 9 Jan, 18:00 | Babies Have About 300 Bones. Adults Have 206. #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2027-01-09-1800-dyk-babies-more-bones.json` |
 | Sun 10 Jan, 18:00 | This Animal Poops Perfect Cubes 🟫 #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2027-01-10-1800-dyk-wombat-cube-poop.json` |
 | Mon 11 Jan, 16:00 | BECE Maths: Significant Figures — Why 4,567 Is NOT 46 | ⏳ bet_youtube<br>⏳ bet_facebook | `2027-01-11-1600-bet-approximation-significant-figures.json` |
