@@ -1,10 +1,10 @@
 # BramPost status
 
-_Last updated: Thu 24 Dec, 05:45 (Lagos time)_
+_Last updated: Thu 24 Dec, 06:00 (Lagos time)_
 
 ✅ posted · ❌ failed · ⏳ waiting · ⏭️ skipped (account not switched on)
 
-## Coming up (50)
+## Coming up (60)
 | When (Lagos) | Post | Accounts | File |
 |---|---|---|---|
 | Thu 24 Dec, 16:00 | BECE Computer Studies: Is a Scanner Input or Output? | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-24-1600-bet-c24-output.json` |
@@ -13,15 +13,25 @@ _Last updated: Thu 24 Dec, 05:45 (Lagos time)_
 | Fri 25 Dec, 16:00 | BECE Computer Studies: Parts of a Computer — Input or Output | ⏳ bet_youtube<br>⏳ bet_facebook | `2026-12-25-1600-bet-parts-of-a-computer-system.json` |
 | Fri 25 Dec, 18:00 | BECE Maths: Is 0.5 Smaller Than 0.45? The Decimal Trap | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-25-1800-bet-m25-decimal.json` |
 | Fri 25 Dec, 18:00 | There Are More Trees on Earth Than Stars in Our Galaxy 🌳 #s | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2026-12-25-1800-dyk-more-trees-than-stars.json` |
+| Sat 26 Dec, 16:00 | WAEC Physics: Is a Metal Spoon Colder Than a Wooden Spoon? | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-26-1600-bet-h26-spoon.json` |
+| Sat 26 Dec, 18:00 | BECE Maths: Is 1 a Prime Number? The Prime Trap | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-26-1800-bet-m26-prime.json` |
 | Sat 26 Dec, 18:00 | Your Stomach Rebuilds Its Lining Every Few Days #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2026-12-26-1800-dyk-stomach-rebuilds-itself.json` |
+| Sun 27 Dec, 18:00 | BECE Maths: HCF of 12 and 18 — 6 or 36? | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-27-1800-bet-m27-hcf.json` |
 | Sun 27 Dec, 18:00 | Why Is the Sky Blue and Not Purple? #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2026-12-27-1800-dyk-why-sky-is-blue.json` |
 | Mon 28 Dec, 16:00 | BECE Maths: Rounding Whole Numbers — the 'Rounding in Steps' | ⏳ bet_youtube<br>⏳ bet_facebook | `2026-12-28-1600-bet-comparing-ordering-rounding.json` |
+| Mon 28 Dec, 18:00 | BECE Maths: Round 3,650 to the Nearest Hundred — 3,600 or 3, | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-28-1800-bet-m28-round.json` |
 | Mon 28 Dec, 18:00 | Sharks Are Older Than Trees 🦈 #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2026-12-28-1800-dyk-sharks-older-than-trees.json` |
+| Tue 29 Dec, 16:00 | WAEC English: Between You and I or Between You and Me? | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-29-1600-bet-e29-pronoun.json` |
+| Tue 29 Dec, 18:00 | BECE Maths: LCM of 4 and 6 Is NOT 24 | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-29-1800-bet-m29-lcm.json` |
 | Tue 29 Dec, 18:00 | The Sunlight You See Is 8 Minutes Old ☀️ #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2026-12-29-1800-dyk-sunlight-8-minutes-old.json` |
 | Wed 30 Dec, 16:00 | WAEC Biology: Living Things (MRS GREN) — the Excretion vs Eg | ⏳ bet_youtube<br>⏳ bet_facebook | `2026-12-30-1600-bet-living-and-non-living.json` |
+| Wed 30 Dec, 18:00 | BECE Maths: Is 36 = 4 × 9 in Prime Factors? The Factor Tree  | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-30-1800-bet-m30-primefact.json` |
 | Wed 30 Dec, 18:00 | Why Do We Get Goosebumps? #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2026-12-30-1800-dyk-why-goosebumps.json` |
+| Thu 31 Dec, 16:00 | WAEC Biology: Which One Is NOT an Insect? (Odd One Out) | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-31-1600-bet-b31-insect.json` |
+| Thu 31 Dec, 18:00 | BECE Maths: −3 − 5 = ? The Negative Numbers Trap | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-31-1800-bet-m31-directed.json` |
 | Thu 31 Dec, 18:00 | Lightning Is Hotter Than the Sun's Surface ⚡ #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2026-12-31-1800-dyk-lightning-hotter-than-sun.json` |
 | Fri 1 Jan, 16:00 | JAMB Computer Studies: RAM vs ROM vs Storage — Why Unsaved W | ⏳ bet_youtube<br>⏳ bet_facebook | `2027-01-01-1600-bet-memory-vs-storage.json` |
+| Fri 1 Jan, 18:00 | BECE Maths: √(16 + 9) Is NOT 7 | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2027-01-01-1800-bet-m01-sqrt.json` |
 | Fri 1 Jan, 18:00 | Your Phone vs the Computer That Landed on the Moon 🚀 #short | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2027-01-01-1800-dyk-phone-vs-apollo.json` |
 | Sat 2 Jan, 18:00 | Why Does Ice Float? (It Shouldn't) #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2027-01-02-1800-dyk-why-ice-floats.json` |
 | Sun 3 Jan, 18:00 | The Footprints on the Moon Are Still There 👣 #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2027-01-03-1800-dyk-moon-footprints.json` |
