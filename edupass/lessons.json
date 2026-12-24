@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T15:02:47.448Z",
+  "generated_at": "2026-12-24T17:03:55.090Z",
   "lessons": {
     "MTH-WHOLE-PLACEVALUE": [
       {
@@ -259,6 +259,15 @@
         "youtube_id": "pUU9EuSPJ00",
         "url": "https://youtube.com/shorts/pUU9EuSPJ00",
         "posted_at": "2026-12-24T15:01:08.397Z"
+      }
+    ],
+    "MTH-FRAC-MULTIPLY": [
+      {
+        "title": "BECE Maths: 2/3 × 3/5 — Don't Cross-Multiply!",
+        "kind": "short",
+        "youtube_id": "Qr-COAPDEUM",
+        "url": "https://youtube.com/shorts/Qr-COAPDEUM",
+        "posted_at": "2026-12-24T17:01:11.543Z"
       }
     ]
   }
