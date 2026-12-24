@@ -1,10 +1,10 @@
 # BramPost status
 
-_Last updated: Thu 24 Dec, 08:15 (Lagos time)_
+_Last updated: Thu 24 Dec, 08:31 (Lagos time)_
 
 ✅ posted · ❌ failed · ⏳ waiting · ⏭️ skipped (account not switched on)
 
-## Coming up (61)
+## Coming up (71)
 | When (Lagos) | Post | Accounts | File |
 |---|---|---|---|
 | Thu 24 Dec, 16:00 | BECE Computer Studies: Is a Scanner Input or Output? | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-24-1600-bet-c24-output.json` |
@@ -19,21 +19,31 @@ _Last updated: Thu 24 Dec, 08:15 (Lagos time)_
 | Sun 27 Dec, 16:00 | BECE Maths: 14 Whole Numbers & Roman Numerals Questions Solv | ⏳ bet_youtube<br>⏳ bet_facebook | `2026-12-27-1600-bet-exam-sunday-whole-numbers.json` |
 | Sun 27 Dec, 18:00 | BECE Maths: HCF of 12 and 18 — 6 or 36? | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-27-1800-bet-m27-hcf.json` |
 | Sun 27 Dec, 18:00 | Why Is the Sky Blue and Not Purple? #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2026-12-27-1800-dyk-why-sky-is-blue.json` |
+| Mon 28 Dec, 12:00 | WAEC Physics: Which One Is NOT an SI Base Unit? | ⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-28-1200-bet-p28-si.json` |
 | Mon 28 Dec, 16:00 | BECE Maths: Rounding Whole Numbers — the 'Rounding in Steps' | ⏳ bet_youtube<br>⏳ bet_facebook | `2026-12-28-1600-bet-comparing-ordering-rounding.json` |
 | Mon 28 Dec, 18:00 | BECE Maths: Round 3,650 to the Nearest Hundred — 3,600 or 3, | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-28-1800-bet-m28-round.json` |
 | Mon 28 Dec, 18:00 | Sharks Are Older Than Trees 🦈 #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2026-12-28-1800-dyk-sharks-older-than-trees.json` |
+| Mon 28 Dec, 20:00 | WAEC Economics: Opportunity Cost — the Book or the Shoes? | ⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-28-2000-bet-e28-oppcost.json` |
+| Tue 29 Dec, 12:00 | WAEC Chemistry: Is Ice Melting a Chemical Change? | ⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-29-1200-bet-c29-ice.json` |
 | Tue 29 Dec, 16:00 | WAEC English: Between You and I or Between You and Me? | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-29-1600-bet-e29-pronoun.json` |
 | Tue 29 Dec, 18:00 | BECE Maths: LCM of 4 and 6 Is NOT 24 | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-29-1800-bet-m29-lcm.json` |
 | Tue 29 Dec, 18:00 | The Sunlight You See Is 8 Minutes Old ☀️ #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2026-12-29-1800-dyk-sunlight-8-minutes-old.json` |
+| Tue 29 Dec, 20:00 | BECE Computer Studies: Is a Flash Drive an Input Device? | ⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-29-2000-bet-d29-flash.json` |
+| Wed 30 Dec, 12:00 | WAEC Biology: A Car Moves and Uses Fuel — Is It Living? | ⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-30-1200-bet-b30-car.json` |
 | Wed 30 Dec, 16:00 | WAEC Biology: Living Things (MRS GREN) — the Excretion vs Eg | ⏳ bet_youtube<br>⏳ bet_facebook | `2026-12-30-1600-bet-living-and-non-living.json` |
 | Wed 30 Dec, 18:00 | BECE Maths: Is 36 = 4 × 9 in Prime Factors? The Factor Tree  | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-30-1800-bet-m30-primefact.json` |
 | Wed 30 Dec, 18:00 | Why Do We Get Goosebumps? #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2026-12-30-1800-dyk-why-goosebumps.json` |
+| Wed 30 Dec, 20:00 | BECE English: Their or They're? | ⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-30-2000-bet-e30-theyre.json` |
+| Thu 31 Dec, 12:00 | WAEC Chemistry: How to Get Salt Back From Salt Water | ⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-31-1200-bet-c31-salt.json` |
 | Thu 31 Dec, 16:00 | WAEC Biology: Which One Is NOT an Insect? (Odd One Out) | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-31-1600-bet-b31-insect.json` |
 | Thu 31 Dec, 18:00 | BECE Maths: −3 − 5 = ? The Negative Numbers Trap | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-31-1800-bet-m31-directed.json` |
 | Thu 31 Dec, 18:00 | Lightning Is Hotter Than the Sun's Surface ⚡ #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2026-12-31-1800-dyk-lightning-hotter-than-sun.json` |
+| Thu 31 Dec, 20:00 | WAEC Economics: Price Goes Up, Do People Buy More? | ⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-31-2000-bet-e31-demand.json` |
+| Fri 1 Jan, 12:00 | WAEC Biology: Which Part Controls the Cell? | ⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2027-01-01-1200-bet-b01-nucleus.json` |
 | Fri 1 Jan, 16:00 | JAMB Computer Studies: RAM vs ROM vs Storage — Why Unsaved W | ⏳ bet_youtube<br>⏳ bet_facebook | `2027-01-01-1600-bet-memory-vs-storage.json` |
 | Fri 1 Jan, 18:00 | BECE Maths: √(16 + 9) Is NOT 7 | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2027-01-01-1800-bet-m01-sqrt.json` |
 | Fri 1 Jan, 18:00 | Your Phone vs the Computer That Landed on the Moon 🚀 #short | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2027-01-01-1800-dyk-phone-vs-apollo.json` |
+| Fri 1 Jan, 20:00 | BECE English: Taller or Tallest? | ⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2027-01-01-2000-bet-e01-taller.json` |
 | Sat 2 Jan, 18:00 | Why Does Ice Float? (It Shouldn't) #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2027-01-02-1800-dyk-why-ice-floats.json` |
 | Sun 3 Jan, 18:00 | The Footprints on the Moon Are Still There 👣 #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2027-01-03-1800-dyk-moon-footprints.json` |
 | Mon 4 Jan, 16:00 | BECE Maths: Rounding to Decimal Places — Why 12.346 Is NOT 1 | ⏳ bet_youtube<br>⏳ bet_facebook | `2027-01-04-1600-bet-approximation-decimal-places.json` |
