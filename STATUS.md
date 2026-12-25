@@ -1,13 +1,12 @@
 # BramPost status
 
-_Last updated: Fri 25 Dec, 15:45 (Lagos time)_
+_Last updated: Fri 25 Dec, 16:00 (Lagos time)_
 
 ✅ posted · ❌ failed · ⏳ waiting · ⏭️ skipped (account not switched on)
 
-## Coming up (72)
+## Coming up (71)
 | When (Lagos) | Post | Accounts | File |
 |---|---|---|---|
-| Fri 25 Dec, 16:00 | BECE Computer Studies: Parts of a Computer — Input or Output | ⏳ bet_youtube<br>⏳ bet_facebook | `2026-12-25-1600-bet-parts-of-a-computer-system.json` |
 | Fri 25 Dec, 18:00 | BECE Maths: Is 0.5 Smaller Than 0.45? The Decimal Trap | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-25-1800-bet-m25-decimal.json` |
 | Fri 25 Dec, 18:00 | What Was the Star of Bethlehem? What Astronomers Think ⭐ #sh | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2026-12-25-1800-dyk-star-of-bethlehem.json` |
 | Sat 26 Dec, 16:00 | WAEC Physics: Is a Metal Spoon Colder Than a Wooden Spoon? | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-26-1600-bet-h26-spoon.json` |
@@ -86,6 +85,7 @@ _No failures._ 🎉
 ## Recently finished
 | When (Lagos) | Post | Accounts | File |
 |---|---|---|---|
+| Fri 25 Dec, 16:00 | BECE Computer Studies: Parts of a Computer — Input or Output | [✅ bet_youtube](https://youtube.com/shorts/L1XS16VHU5g)<br>[✅ bet_facebook](https://www.facebook.com/1117369528126098/videos/1531849545534443) | `2026-12-25-1600-bet-parts-of-a-computer-system.json` |
 | Fri 25 Dec, 09:00 | Christmas Maths Puzzle: 12 Days of Gifts, Solved 2 Ways (Pai | [✅ bet_instagram](https://www.instagram.com/reel/DhXTOmzwTHV/)<br>✅ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/2706627396462958) | `2026-12-25-0900-bet-m25-xmas.json` |
 | Thu 24 Dec, 18:00 | BECE Maths: 2/3 × 3/5 — Don't Cross-Multiply! | [✅ bet_youtube](https://youtube.com/shorts/Qr-COAPDEUM)<br>[✅ bet_instagram](https://www.instagram.com/reel/DhVsO18IZpv/)<br>✅ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/1310608027938744) | `2026-12-24-1800-bet-m24-frac.json` |
 | Thu 24 Dec, 18:00 | Why Honey Almost Never Goes Bad 🍯 #shorts | [✅ dyk_youtube](https://youtube.com/shorts/0oP29u-YpWw)<br>✅ dyk_tiktok | `2026-12-24-1800-dyk-honey-never-goes-bad.json` |
@@ -115,4 +115,3 @@ _No failures._ 🎉
 | Thu 17 Dec, 18:00 | How to Write Chemical Formulas (Criss-Cross Method) | [✅ bet_youtube](https://youtube.com/shorts/7QuERF7CRZs)<br>[✅ bet_instagram](https://www.instagram.com/reel/DhEuLcBFLOy/)<br>✅ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/1808769406845726) | `2026-12-17-1800-bet-chemical-formulas.json` |
 | Thu 17 Dec, 18:00 | This Paint Keeps Your House Cooler Than the Air #shorts | [✅ dyk_youtube](https://youtube.com/shorts/p2qOCRxJ8iw)<br>✅ dyk_tiktok | `2026-12-17-1800-dyk-paint-that-cools-your-house.json` |
 | Thu 17 Dec, 16:00 | How to Convert Decimal to Binary (Base 10 to Base 2) + Short | [✅ bet_facebook](https://www.facebook.com/1117369528126098/videos/1160929776796239) | `2026-12-17-1600-bet-binary-case2-facebook.json` |
-| Thu 17 Dec, 16:00 | How to Convert Decimal to Binary (Base 10 to Base 2) + Short | [✅ bet_youtube](https://youtube.com/shorts/mSiWCl83v-I)<br>[✅ bet_instagram](https://www.instagram.com/reel/DhEt47tnJwg/)<br>✅ bet_tiktok | `2026-12-17-1600-bet-binary-case2.json` |
