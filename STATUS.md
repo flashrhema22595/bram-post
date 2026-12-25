@@ -1,13 +1,13 @@
 # BramPost status
 
-_Last updated: Fri 25 Dec, 19:00 (Lagos time)_
+_Last updated: Fri 25 Dec, 19:15 (Lagos time)_
 
 ✅ posted · ❌ failed · ⏳ waiting · ⏭️ skipped (account not switched on)
 
 ## Coming up (70)
 | When (Lagos) | Post | Accounts | File |
 |---|---|---|---|
-| Fri 25 Dec, 20:30 | Jesus Was Born "Before Christ"? The History of Christmas 🎄  | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2026-12-25-2030-dyk-jesus-why-christmas.json` |
+| Fri 25 Dec, 20:30 | The Story of Jesus and Why We Celebrate Christmas 🎄 #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2026-12-25-2030-dyk-jesus-why-christmas.json` |
 | Sat 26 Dec, 16:00 | WAEC Physics: Is a Metal Spoon Colder Than a Wooden Spoon? | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-26-1600-bet-h26-spoon.json` |
 | Sat 26 Dec, 18:00 | BECE Maths: Is 1 a Prime Number? The Prime Trap | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-26-1800-bet-m26-prime.json` |
 | Sat 26 Dec, 18:00 | Why Is It Called Boxing Day? (It's Not About Boxing!) 🎁 #sh | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2026-12-26-1800-dyk-why-boxing-day.json` |
