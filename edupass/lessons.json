@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T15:00:56.765Z",
+  "generated_at": "2026-12-25T17:03:04.960Z",
   "lessons": {
     "MTH-WHOLE-PLACEVALUE": [
       {
@@ -275,6 +275,15 @@
         "youtube_id": "Qr-COAPDEUM",
         "url": "https://youtube.com/shorts/Qr-COAPDEUM",
         "posted_at": "2026-12-24T17:01:11.543Z"
+      }
+    ],
+    "MTH-FRAC-DECIMALS": [
+      {
+        "title": "BECE Maths: Is 0.5 Smaller Than 0.45? The Decimal Trap",
+        "kind": "short",
+        "youtube_id": "kdDkn_slU78",
+        "url": "https://youtube.com/shorts/kdDkn_slU78",
+        "posted_at": "2026-12-25T17:01:07.432Z"
       }
     ]
   }
