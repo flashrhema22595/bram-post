@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T17:03:04.960Z",
+  "generated_at": "2026-12-26T15:02:15.049Z",
   "lessons": {
     "MTH-WHOLE-PLACEVALUE": [
       {
@@ -284,6 +284,15 @@
         "youtube_id": "kdDkn_slU78",
         "url": "https://youtube.com/shorts/kdDkn_slU78",
         "posted_at": "2026-12-25T17:01:07.432Z"
+      }
+    ],
+    "PHY-HEATTRANS": [
+      {
+        "title": "WAEC Physics: Is a Metal Spoon Colder Than a Wooden Spoon?",
+        "kind": "short",
+        "youtube_id": "wot9O73VdVo",
+        "url": "https://youtube.com/shorts/wot9O73VdVo",
+        "posted_at": "2026-12-26T15:00:42.390Z"
       }
     ]
   }

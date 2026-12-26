@@ -1,13 +1,12 @@
 # BramPost status
 
-_Last updated: Sat 26 Dec, 15:45 (Lagos time)_
+_Last updated: Sat 26 Dec, 16:02 (Lagos time)_
 
 ✅ posted · ❌ failed · ⏳ waiting · ⏭️ skipped (account not switched on)
 
-## Coming up (69)
+## Coming up (68)
 | When (Lagos) | Post | Accounts | File |
 |---|---|---|---|
-| Sat 26 Dec, 16:00 | WAEC Physics: Is a Metal Spoon Colder Than a Wooden Spoon? | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-26-1600-bet-h26-spoon.json` |
 | Sat 26 Dec, 18:00 | BECE Maths: Is 1 a Prime Number? The Prime Trap | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-26-1800-bet-m26-prime.json` |
 | Sat 26 Dec, 18:00 | Why Is It Called Boxing Day? (It's Not About Boxing!) 🎁 #sh | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2026-12-26-1800-dyk-why-boxing-day.json` |
 | Sun 27 Dec, 16:00 | BECE Maths: 14 Whole Numbers & Roman Numerals Questions Solv | ⏳ bet_youtube<br>⏳ bet_facebook | `2026-12-27-1600-bet-exam-sunday-whole-numbers.json` |
@@ -83,6 +82,7 @@ _No failures._ 🎉
 ## Recently finished
 | When (Lagos) | Post | Accounts | File |
 |---|---|---|---|
+| Sat 26 Dec, 16:00 | WAEC Physics: Is a Metal Spoon Colder Than a Wooden Spoon? | [✅ bet_youtube](https://youtube.com/shorts/wot9O73VdVo)<br>[✅ bet_instagram](https://www.instagram.com/reel/DhaoCKRsLtS/)<br>✅ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/1591320089475531) | `2026-12-26-1600-bet-h26-spoon.json` |
 | Fri 25 Dec, 20:30 | The Story of Jesus and Why We Celebrate Christmas 🎄 #shorts | [✅ dyk_youtube](https://youtube.com/shorts/rPJhpwGMthQ)<br>✅ dyk_tiktok | `2026-12-25-2030-dyk-jesus-why-christmas.json` |
 | Fri 25 Dec, 18:00 | BECE Maths: Is 0.5 Smaller Than 0.45? The Decimal Trap | [✅ bet_youtube](https://youtube.com/shorts/kdDkn_slU78)<br>[✅ bet_instagram](https://www.instagram.com/reel/DhYRBJfPSS-/)<br>✅ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/1840570920364400) | `2026-12-25-1800-bet-m25-decimal.json` |
 | Fri 25 Dec, 18:00 | What Was the Star of Bethlehem? What Astronomers Think ⭐ #sh | [✅ dyk_youtube](https://youtube.com/shorts/GXAboYebYe4)<br>✅ dyk_tiktok | `2026-12-25-1800-dyk-star-of-bethlehem.json` |
@@ -112,4 +112,3 @@ _No failures._ 🎉
 | Sat 19 Dec, 16:00 | WAEC Physics: Is Your Weight Really 50 kg? | [✅ bet_youtube](https://youtube.com/shorts/-GvaG3pU3Ts)<br>[✅ bet_instagram](https://www.instagram.com/reel/DhImfbgHMnT/)<br>✅ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/1511427224411669) | `2026-12-19-1600-bet-p19-weight.json` |
 | Fri 18 Dec, 18:00 | RAM vs ROM: What Is the Difference? / Computer Basics | [✅ bet_youtube](https://youtube.com/shorts/-S7oqeRyPYg)<br>[✅ bet_instagram](https://www.instagram.com/reel/DhGPgARBMWE/)<br>✅ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/1029925233492306) | `2026-12-18-1800-bet-ram-vs-rom.json` |
 | Fri 18 Dec, 18:00 | Why You're Taller in the Morning Than at Night #shorts | [✅ dyk_youtube](https://youtube.com/shorts/5tEun9PeCO8)<br>✅ dyk_tiktok | `2026-12-18-1800-dyk-taller-in-the-morning.json` |
-| Fri 18 Dec, 16:00 | Respiration vs Breathing: What Is the Difference? / Biology | [✅ bet_youtube](https://youtube.com/shorts/5BROUGOIQpI)<br>[✅ bet_instagram](https://www.instagram.com/reel/DhGBxw1hR2N/)<br>✅ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/1155587027085547) | `2026-12-18-1600-bet-respiration-vs-breathing.json` |
