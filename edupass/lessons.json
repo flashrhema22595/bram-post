@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T15:00:50.773Z",
+  "generated_at": "2026-12-27T17:02:23.438Z",
   "lessons": {
     "MTH-WHOLE-PLACEVALUE": [
       {
@@ -311,6 +311,15 @@
         "youtube_id": "3xgNaOl_Ouo",
         "url": "https://www.youtube.com/watch?v=3xgNaOl_Ouo",
         "posted_at": "2026-12-27T15:00:44.680Z"
+      }
+    ],
+    "MTH-FACTORS-HCF": [
+      {
+        "title": "BECE Maths: HCF of 12 and 18 — 6 or 36?",
+        "kind": "short",
+        "youtube_id": "55-0B_NvqLs",
+        "url": "https://youtube.com/shorts/55-0B_NvqLs",
+        "posted_at": "2026-12-27T17:00:44.767Z"
       }
     ]
   }
