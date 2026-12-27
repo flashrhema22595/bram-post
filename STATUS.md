@@ -1,13 +1,12 @@
 # BramPost status
 
-_Last updated: Sun 27 Dec, 15:45 (Lagos time)_
+_Last updated: Sun 27 Dec, 16:00 (Lagos time)_
 
 ✅ posted · ❌ failed · ⏳ waiting · ⏭️ skipped (account not switched on)
 
-## Coming up (66)
+## Coming up (65)
 | When (Lagos) | Post | Accounts | File |
 |---|---|---|---|
-| Sun 27 Dec, 16:00 | BECE Maths: 14 Whole Numbers & Roman Numerals Questions Solv | ⏳ bet_youtube<br>⏳ bet_facebook | `2026-12-27-1600-bet-exam-sunday-whole-numbers.json` |
 | Sun 27 Dec, 18:00 | BECE Maths: HCF of 12 and 18 — 6 or 36? | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-27-1800-bet-m27-hcf.json` |
 | Sun 27 Dec, 18:00 | Why Is the Sky Blue and Not Purple? #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2026-12-27-1800-dyk-why-sky-is-blue.json` |
 | Mon 28 Dec, 12:00 | WAEC Physics: Which One Is NOT an SI Base Unit? | ⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-28-1200-bet-p28-si.json` |
@@ -80,6 +79,7 @@ _No failures._ 🎉
 ## Recently finished
 | When (Lagos) | Post | Accounts | File |
 |---|---|---|---|
+| Sun 27 Dec, 16:00 | BECE Maths: 14 Whole Numbers & Roman Numerals Questions Solv | [✅ bet_youtube](https://youtube.com/shorts/3xgNaOl_Ouo)<br>[✅ bet_facebook](https://www.facebook.com/1117369528126098/videos/1520971573237469) | `2026-12-27-1600-bet-exam-sunday-whole-numbers.json` |
 | Sat 26 Dec, 18:00 | BECE Maths: Is 1 a Prime Number? The Prime Trap | [✅ bet_youtube](https://youtube.com/shorts/l-Helnt0Ttw)<br>[✅ bet_instagram](https://www.instagram.com/reel/Dha1yWlMA7f/)<br>✅ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/1155475487495394) | `2026-12-26-1800-bet-m26-prime.json` |
 | Sat 26 Dec, 18:00 | Why Is It Called Boxing Day? (It's Not About Boxing!) 🎁 #sh | [✅ dyk_youtube](https://youtube.com/shorts/iGwyU4xmcUU)<br>✅ dyk_tiktok | `2026-12-26-1800-dyk-why-boxing-day.json` |
 | Sat 26 Dec, 16:00 | WAEC Physics: Is a Metal Spoon Colder Than a Wooden Spoon? | [✅ bet_youtube](https://youtube.com/shorts/wot9O73VdVo)<br>[✅ bet_instagram](https://www.instagram.com/reel/DhaoCKRsLtS/)<br>✅ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/1591320089475531) | `2026-12-26-1600-bet-h26-spoon.json` |
@@ -109,4 +109,3 @@ _No failures._ 🎉
 | Sun 20 Dec, 14:00 | 12 Space Facts That Sound Fake (But Are 100% True) | [✅ dyk_youtube](https://youtube.com/shorts/x1c2cK9nwfc) | `2026-12-20-1400-dyk-12-space-facts-long.json` |
 | Sat 19 Dec, 18:00 | BECE Maths: 1011 in Base 2 to Base 10 — The Common Mistake | [✅ bet_youtube](https://youtube.com/shorts/7qcYvLdMCi0)<br>[✅ bet_instagram](https://www.instagram.com/reel/DhI0Ofpl4Et/)<br>✅ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/1527266840478682) | `2026-12-19-1800-bet-m19-binary.json` |
 | Sat 19 Dec, 18:00 | One Teaspoon of This Weighs a Billion Tonnes #shorts | [✅ dyk_youtube](https://youtube.com/shorts/jx6n5szAhHo)<br>✅ dyk_tiktok | `2026-12-19-1800-dyk-teaspoon-of-neutron-star.json` |
-| Sat 19 Dec, 16:00 | WAEC Physics: Is Your Weight Really 50 kg? | [✅ bet_youtube](https://youtube.com/shorts/-GvaG3pU3Ts)<br>[✅ bet_instagram](https://www.instagram.com/reel/DhImfbgHMnT/)<br>✅ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/1511427224411669) | `2026-12-19-1600-bet-p19-weight.json` |
