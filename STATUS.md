@@ -1,13 +1,12 @@
 # BramPost status
 
-_Last updated: Mon 28 Dec, 11:45 (Lagos time)_
+_Last updated: Mon 28 Dec, 12:03 (Lagos time)_
 
 ✅ posted · ❌ failed · ⏳ waiting · ⏭️ skipped (account not switched on)
 
-## Coming up (63)
+## Coming up (62)
 | When (Lagos) | Post | Accounts | File |
 |---|---|---|---|
-| Mon 28 Dec, 12:00 | WAEC Physics: Which One Is NOT an SI Base Unit? | ⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-28-1200-bet-p28-si.json` |
 | Mon 28 Dec, 16:00 | BECE Maths: Rounding Whole Numbers — the 'Rounding in Steps' | ⏳ bet_youtube<br>⏳ bet_facebook | `2026-12-28-1600-bet-comparing-ordering-rounding.json` |
 | Mon 28 Dec, 18:00 | BECE Maths: Round 3,650 to the Nearest Hundred — 3,600 or 3, | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-28-1800-bet-m28-round.json` |
 | Mon 28 Dec, 18:00 | Sharks Are Older Than Trees 🦈 #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2026-12-28-1800-dyk-sharks-older-than-trees.json` |
@@ -77,6 +76,7 @@ _No failures._ 🎉
 ## Recently finished
 | When (Lagos) | Post | Accounts | File |
 |---|---|---|---|
+| Mon 28 Dec, 12:00 | WAEC Physics: Which One Is NOT an SI Base Unit? | [✅ bet_instagram](https://www.instagram.com/reel/DhfWQpSTr02/)<br>✅ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/4317488848551267) | `2026-12-28-1200-bet-p28-si.json` |
 | Sun 27 Dec, 18:00 | BECE Maths: HCF of 12 and 18 — 6 or 36? | [✅ bet_youtube](https://youtube.com/shorts/55-0B_NvqLs)<br>[✅ bet_instagram](https://www.instagram.com/reel/DhdakPYgNG3/)<br>✅ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/1080756038372244) | `2026-12-27-1800-bet-m27-hcf.json` |
 | Sun 27 Dec, 18:00 | Why Is the Sky Blue and Not Purple? #shorts | [✅ dyk_youtube](https://youtube.com/shorts/Jr9iea4ACWI)<br>✅ dyk_tiktok | `2026-12-27-1800-dyk-why-sky-is-blue.json` |
 | Sun 27 Dec, 16:00 | BECE Maths: 14 Whole Numbers & Roman Numerals Questions Solv | [✅ bet_youtube](https://youtube.com/shorts/3xgNaOl_Ouo)<br>[✅ bet_facebook](https://www.facebook.com/1117369528126098/videos/1520971573237469) | `2026-12-27-1600-bet-exam-sunday-whole-numbers.json` |
@@ -106,4 +106,3 @@ _No failures._ 🎉
 | Mon 21 Dec, 16:00 | BECE Maths: The Roman Numerals Mistake — Why 49 Is NOT IL | [✅ bet_youtube](https://youtube.com/shorts/goKHX3JQhdg)<br>[✅ bet_facebook](https://www.facebook.com/1117369528126098/videos/2109346743102666) | `2026-12-21-1600-bet-roman-numerals.json` |
 | Sun 20 Dec, 18:00 | BECE Maths: Does 4,449 Round to 5,000? The Rounding Trap | [✅ bet_youtube](https://youtube.com/shorts/MVAirX3hUbo)<br>[✅ bet_instagram](https://www.instagram.com/reel/DhLZGMCIF0c/)<br>✅ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/1869376547418462) | `2026-12-20-1800-bet-m20-round.json` |
 | Sun 20 Dec, 18:00 | A Day on Venus Is Longer Than Its Year 🤯 #shorts | [✅ dyk_youtube](https://youtube.com/shorts/31uA-ed1txQ)<br>✅ dyk_tiktok | `2026-12-20-1800-dyk-day-on-venus.json` |
-| Sun 20 Dec, 14:00 | 12 Space Facts That Sound Fake (But Are 100% True) | [✅ dyk_youtube](https://youtube.com/shorts/x1c2cK9nwfc) | `2026-12-20-1400-dyk-12-space-facts-long.json` |
