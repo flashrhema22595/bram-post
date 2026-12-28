@@ -1,13 +1,12 @@
 # BramPost status
 
-_Last updated: Mon 28 Dec, 19:45 (Lagos time)_
+_Last updated: Mon 28 Dec, 20:02 (Lagos time)_
 
 ✅ posted · ❌ failed · ⏳ waiting · ⏭️ skipped (account not switched on)
 
-## Coming up (59)
+## Coming up (58)
 | When (Lagos) | Post | Accounts | File |
 |---|---|---|---|
-| Mon 28 Dec, 20:00 | WAEC Economics: Opportunity Cost — the Book or the Shoes? | ⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-28-2000-bet-e28-oppcost.json` |
 | Tue 29 Dec, 12:00 | WAEC Chemistry: Is Ice Melting a Chemical Change? | ⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-29-1200-bet-c29-ice.json` |
 | Tue 29 Dec, 16:00 | WAEC English: Between You and I or Between You and Me? | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-29-1600-bet-e29-pronoun.json` |
 | Tue 29 Dec, 18:00 | BECE Maths: LCM of 4 and 6 Is NOT 24 | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-29-1800-bet-m29-lcm.json` |
@@ -77,6 +76,7 @@ Open the file in `done/` to read the error.
 ## Recently finished
 | When (Lagos) | Post | Accounts | File |
 |---|---|---|---|
+| Mon 28 Dec, 20:00 | WAEC Economics: Opportunity Cost — the Book or the Shoes? | [✅ bet_instagram](https://www.instagram.com/reel/DhgNLfppnjN/)<br>✅ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/1695702355292407) | `2026-12-28-2000-bet-e28-oppcost.json` |
 | Mon 28 Dec, 18:00 | BECE Maths: Round 3,650 to the Nearest Hundred — 3,600 or 3, | [✅ bet_youtube](https://youtube.com/shorts/_YoBVlqI8RA)<br>[✅ bet_instagram](https://www.instagram.com/reel/Dhf_bSdhdtP/)<br>✅ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/2416813932059492) | `2026-12-28-1800-bet-m28-round.json` |
 | Mon 28 Dec, 18:00 | Sharks Are Older Than Trees 🦈 #shorts | [✅ dyk_youtube](https://youtube.com/shorts/1odazp0dDog)<br>✅ dyk_tiktok | `2026-12-28-1800-dyk-sharks-older-than-trees.json` |
 | Mon 28 Dec, 16:00 | BECE Maths: Rounding Whole Numbers — the 'Rounding in Steps' | ❌ bet_youtube<br>[✅ bet_facebook](https://www.facebook.com/1117369528126098/videos/30075412795397235) | `2026-12-28-1600-bet-comparing-ordering-rounding.json` |
@@ -106,4 +106,3 @@ Open the file in `done/` to read the error.
 | Mon 21 Dec, 21:10 | Free BECE, WAEC & JAMB Practice: Watch the Lesson, Then Test | [✅ bet_instagram](https://www.instagram.com/reel/DhOUIl1CJID/)<br>✅ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/2484726168729707) | `2026-12-21-2110-bet-edupasscbt-demo.json` |
 | Mon 21 Dec, 18:00 | BECE Maths: 0.596 to 2 Decimal Places — 0.6 or 0.60? | [✅ bet_youtube](https://youtube.com/shorts/N6QBmXPWrWs)<br>[✅ bet_instagram](https://www.instagram.com/reel/DhN9894HCBR/)<br>✅ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/1162729930082999) | `2026-12-21-1800-bet-m21-dp.json` |
 | Mon 21 Dec, 18:00 | Bananas Are Radioactive (And So Are You) #shorts | [✅ dyk_youtube](https://youtube.com/shorts/0tMG9Ztovys)<br>✅ dyk_tiktok | `2026-12-21-1800-dyk-bananas-radioactive.json` |
-| Mon 21 Dec, 16:00 | BECE Maths: Is 49 = IL in Roman Numerals? | [✅ bet_instagram](https://www.instagram.com/reel/DhNwHF1uZiL/)<br>✅ bet_tiktok | `2026-12-21-1600-bet-m21-roman.json` |
