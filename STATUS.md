@@ -1,13 +1,13 @@
 # BramPost status
 
-_Last updated: Mon 28 Dec, 15:46 (Lagos time)_
+_Last updated: Mon 28 Dec, 16:00 (Lagos time)_
 
 ✅ posted · ❌ failed · ⏳ waiting · ⏭️ skipped (account not switched on)
 
 ## Coming up (62)
 | When (Lagos) | Post | Accounts | File |
 |---|---|---|---|
-| Mon 28 Dec, 16:00 | BECE Maths: Rounding Whole Numbers — the 'Rounding in Steps' | ⏳ bet_youtube<br>⏳ bet_facebook | `2026-12-28-1600-bet-comparing-ordering-rounding.json` |
+| Mon 28 Dec, 16:00 | BECE Maths: Rounding Whole Numbers — the 'Rounding in Steps' | ⏳ bet_youtube<br>[✅ bet_facebook](https://www.facebook.com/1117369528126098/videos/30075412795397235) | `2026-12-28-1600-bet-comparing-ordering-rounding.json` |
 | Mon 28 Dec, 18:00 | BECE Maths: Round 3,650 to the Nearest Hundred — 3,600 or 3, | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-28-1800-bet-m28-round.json` |
 | Mon 28 Dec, 18:00 | Sharks Are Older Than Trees 🦈 #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2026-12-28-1800-dyk-sharks-older-than-trees.json` |
 | Mon 28 Dec, 20:00 | WAEC Economics: Opportunity Cost — the Book or the Shoes? | ⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-28-2000-bet-e28-oppcost.json` |

@@ -12,5 +12,19 @@
   "targets": [
     "bet_youtube",
     "bet_facebook"
-  ]
+  ],
+  "status": {
+    "bet_youtube": {
+      "state": "pending",
+      "attempts": 1,
+      "last_error": "YouTube refused the upload (400): {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The request metadata specifies an invalid video description.\",\n    \"errors\": [\n      {\n        \"message\": \"The request metadata specifies an invalid video description.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"invalidDescription\",\n       "
+    },
+    "bet_facebook": {
+      "state": "posted",
+      "attempts": 1,
+      "posted_at": "2026-12-28T15:00:46.638Z",
+      "id": "30075412795397235",
+      "url": "https://www.facebook.com/1117369528126098/videos/30075412795397235"
+    }
+  }
 }
