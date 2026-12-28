@@ -15,8 +15,8 @@
   ],
   "status": {
     "bet_youtube": {
-      "state": "pending",
-      "attempts": 2,
+      "state": "failed",
+      "attempts": 3,
       "last_error": "YouTube refused the upload (400): {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The request metadata specifies an invalid video description.\",\n    \"errors\": [\n      {\n        \"message\": \"The request metadata specifies an invalid video description.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"invalidDescription\",\n       "
     },
     "bet_facebook": {

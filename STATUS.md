@@ -1,13 +1,12 @@
 # BramPost status
 
-_Last updated: Mon 28 Dec, 16:15 (Lagos time)_
+_Last updated: Mon 28 Dec, 16:30 (Lagos time)_
 
 ✅ posted · ❌ failed · ⏳ waiting · ⏭️ skipped (account not switched on)
 
-## Coming up (62)
+## Coming up (61)
 | When (Lagos) | Post | Accounts | File |
 |---|---|---|---|
-| Mon 28 Dec, 16:00 | BECE Maths: Rounding Whole Numbers — the 'Rounding in Steps' | ⏳ bet_youtube<br>[✅ bet_facebook](https://www.facebook.com/1117369528126098/videos/30075412795397235) | `2026-12-28-1600-bet-comparing-ordering-rounding.json` |
 | Mon 28 Dec, 18:00 | BECE Maths: Round 3,650 to the Nearest Hundred — 3,600 or 3, | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-28-1800-bet-m28-round.json` |
 | Mon 28 Dec, 18:00 | Sharks Are Older Than Trees 🦈 #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2026-12-28-1800-dyk-sharks-older-than-trees.json` |
 | Mon 28 Dec, 20:00 | WAEC Economics: Opportunity Cost — the Book or the Shoes? | ⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-28-2000-bet-e28-oppcost.json` |
@@ -70,12 +69,17 @@ _Last updated: Mon 28 Dec, 16:15 (Lagos time)_
 | Sun 31 Jan, 18:00 | There Are More Trees on Earth Than Stars in Our Galaxy 🌳 #s | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2027-01-31-1800-dyk-more-trees-than-stars.json` |
 | Mon 1 Feb, 18:00 | Your Stomach Rebuilds Its Lining Every Few Days #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2027-02-01-1800-dyk-stomach-rebuilds-itself.json` |
 
-## Needs attention (0)
-_No failures._ 🎉
+## Needs attention (1)
+| When (Lagos) | Post | Accounts | File |
+|---|---|---|---|
+| Mon 28 Dec, 16:00 | BECE Maths: Rounding Whole Numbers — the 'Rounding in Steps' | ❌ bet_youtube<br>[✅ bet_facebook](https://www.facebook.com/1117369528126098/videos/30075412795397235) | `2026-12-28-1600-bet-comparing-ordering-rounding.json` |
+
+Open the file in `done/` to read the error.
 
 ## Recently finished
 | When (Lagos) | Post | Accounts | File |
 |---|---|---|---|
+| Mon 28 Dec, 16:00 | BECE Maths: Rounding Whole Numbers — the 'Rounding in Steps' | ❌ bet_youtube<br>[✅ bet_facebook](https://www.facebook.com/1117369528126098/videos/30075412795397235) | `2026-12-28-1600-bet-comparing-ordering-rounding.json` |
 | Mon 28 Dec, 12:00 | WAEC Physics: Which One Is NOT an SI Base Unit? | [✅ bet_instagram](https://www.instagram.com/reel/DhfWQpSTr02/)<br>✅ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/4317488848551267) | `2026-12-28-1200-bet-p28-si.json` |
 | Sun 27 Dec, 18:00 | BECE Maths: HCF of 12 and 18 — 6 or 36? | [✅ bet_youtube](https://youtube.com/shorts/55-0B_NvqLs)<br>[✅ bet_instagram](https://www.instagram.com/reel/DhdakPYgNG3/)<br>✅ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/1080756038372244) | `2026-12-27-1800-bet-m27-hcf.json` |
 | Sun 27 Dec, 18:00 | Why Is the Sky Blue and Not Purple? #shorts | [✅ dyk_youtube](https://youtube.com/shorts/Jr9iea4ACWI)<br>✅ dyk_tiktok | `2026-12-27-1800-dyk-why-sky-is-blue.json` |
@@ -105,4 +109,3 @@ _No failures._ 🎉
 | Mon 21 Dec, 16:00 | BECE Maths: Is 49 = IL in Roman Numerals? | [✅ bet_instagram](https://www.instagram.com/reel/DhNwHF1uZiL/)<br>✅ bet_tiktok | `2026-12-21-1600-bet-m21-roman.json` |
 | Mon 21 Dec, 16:00 | BECE Maths: The Roman Numerals Mistake — Why 49 Is NOT IL | [✅ bet_youtube](https://youtube.com/shorts/goKHX3JQhdg)<br>[✅ bet_facebook](https://www.facebook.com/1117369528126098/videos/2109346743102666) | `2026-12-21-1600-bet-roman-numerals.json` |
 | Sun 20 Dec, 18:00 | BECE Maths: Does 4,449 Round to 5,000? The Rounding Trap | [✅ bet_youtube](https://youtube.com/shorts/MVAirX3hUbo)<br>[✅ bet_instagram](https://www.instagram.com/reel/DhLZGMCIF0c/)<br>✅ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/1869376547418462) | `2026-12-20-1800-bet-m20-round.json` |
-| Sun 20 Dec, 18:00 | A Day on Venus Is Longer Than Its Year 🤯 #shorts | [✅ dyk_youtube](https://youtube.com/shorts/31uA-ed1txQ)<br>✅ dyk_tiktok | `2026-12-20-1800-dyk-day-on-venus.json` |
