@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T15:02:52.798Z",
+  "generated_at": "2026-12-29T17:03:28.752Z",
   "lessons": {
     "MTH-WHOLE-PLACEVALUE": [
       {
@@ -336,6 +336,15 @@
         "youtube_id": "ilsxpKFjQG0",
         "url": "https://youtube.com/shorts/ilsxpKFjQG0",
         "posted_at": "2026-12-29T15:00:43.509Z"
+      }
+    ],
+    "MTH-FACTORS-LCM": [
+      {
+        "title": "BECE Maths: LCM of 4 and 6 Is NOT 24",
+        "kind": "short",
+        "youtube_id": "YaH9ZEnVeTI",
+        "url": "https://youtube.com/shorts/YaH9ZEnVeTI",
+        "posted_at": "2026-12-29T17:00:47.336Z"
       }
     ]
   }

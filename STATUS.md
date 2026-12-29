@@ -1,14 +1,12 @@
 # BramPost status
 
-_Last updated: Tue 29 Dec, 17:45 (Lagos time)_
+_Last updated: Tue 29 Dec, 18:03 (Lagos time)_
 
 ✅ posted · ❌ failed · ⏳ waiting · ⏭️ skipped (account not switched on)
 
-## Coming up (56)
+## Coming up (54)
 | When (Lagos) | Post | Accounts | File |
 |---|---|---|---|
-| Tue 29 Dec, 18:00 | BECE Maths: LCM of 4 and 6 Is NOT 24 | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-29-1800-bet-m29-lcm.json` |
-| Tue 29 Dec, 18:00 | The Sunlight You See Is 8 Minutes Old ☀️ #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2026-12-29-1800-dyk-sunlight-8-minutes-old.json` |
 | Tue 29 Dec, 20:00 | BECE Computer Studies: Is a Flash Drive an Input Device? | ⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-29-2000-bet-d29-flash.json` |
 | Wed 30 Dec, 12:00 | WAEC Biology: A Car Moves and Uses Fuel — Is It Living? | ⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-30-1200-bet-b30-car.json` |
 | Wed 30 Dec, 16:00 | WAEC Biology: Living Things (MRS GREN) — the Excretion vs Eg | ⏳ bet_youtube<br>⏳ bet_facebook | `2026-12-30-1600-bet-living-and-non-living.json` |
@@ -74,6 +72,8 @@ Open the file in `done/` to read the error.
 ## Recently finished
 | When (Lagos) | Post | Accounts | File |
 |---|---|---|---|
+| Tue 29 Dec, 18:00 | BECE Maths: LCM of 4 and 6 Is NOT 24 | [✅ bet_youtube](https://youtube.com/shorts/YaH9ZEnVeTI)<br>[✅ bet_instagram](https://www.instagram.com/reel/DhikK4xRhj0/)<br>✅ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/1528225825851944) | `2026-12-29-1800-bet-m29-lcm.json` |
+| Tue 29 Dec, 18:00 | The Sunlight You See Is 8 Minutes Old ☀️ #shorts | [✅ dyk_youtube](https://youtube.com/shorts/YT5TYCyjfqQ)<br>✅ dyk_tiktok | `2026-12-29-1800-dyk-sunlight-8-minutes-old.json` |
 | Tue 29 Dec, 16:00 | WAEC English: Between You and I or Between You and Me? | [✅ bet_youtube](https://youtube.com/shorts/ilsxpKFjQG0)<br>[✅ bet_instagram](https://www.instagram.com/reel/DhiWaxSgIdf/)<br>✅ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/1901437427534957) | `2026-12-29-1600-bet-e29-pronoun.json` |
 | Tue 29 Dec, 12:00 | WAEC Chemistry: Is Ice Melting a Chemical Change? | [✅ bet_instagram](https://www.instagram.com/reel/Dhh6-AeorqN/)<br>✅ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/1568804365298948) | `2026-12-29-1200-bet-c29-ice.json` |
 | Mon 28 Dec, 20:00 | WAEC Economics: Opportunity Cost — the Book or the Shoes? | [✅ bet_instagram](https://www.instagram.com/reel/DhgNLfppnjN/)<br>✅ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/1695702355292407) | `2026-12-28-2000-bet-e28-oppcost.json` |
@@ -102,5 +102,3 @@ Open the file in `done/` to read the error.
 | Tue 22 Dec, 18:00 | BECE Maths: 48,962 to 3 Significant Figures — Not 490! | [✅ bet_youtube](https://youtube.com/shorts/8h9b-SNdOKg)<br>[✅ bet_instagram](https://www.instagram.com/reel/DhQio6jA9Xe/)<br>✅ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/1522488949844826) | `2026-12-22-1800-bet-m22-sf.json` |
 | Tue 22 Dec, 18:00 | Why You Can't Tickle Yourself (Your Brain Explained) #shorts | [✅ dyk_youtube](https://youtube.com/shorts/aeddq0ZJGi8)<br>✅ dyk_tiktok | `2026-12-22-1800-dyk-cant-tickle-yourself.json` |
 | Tue 22 Dec, 16:00 | WAEC English: Neither…Nor — Is or Are? The Concord Trap | [✅ bet_youtube](https://youtube.com/shorts/Yytt1xOdJKU)<br>[✅ bet_instagram](https://www.instagram.com/reel/DhQU6K8irSr/)<br>✅ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/1212845168095926) | `2026-12-22-1600-bet-e22-concord.json` |
-| Tue 22 Dec, 12:00 | Free BECE, WAEC & JAMB Practice: Watch the Lesson, Then Test | [✅ bet_youtube](https://youtube.com/shorts/TfjBraPbYcA) | `2026-12-22-1200-bet-edupasscbt-demo-yt.json` |
-| Mon 21 Dec, 21:10 | Free BECE, WAEC & JAMB Practice: Watch the Lesson, Then Test | [✅ bet_instagram](https://www.instagram.com/reel/DhOUIl1CJID/)<br>✅ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/2484726168729707) | `2026-12-21-2110-bet-edupasscbt-demo.json` |
