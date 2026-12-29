@@ -1,13 +1,12 @@
 # BramPost status
 
-_Last updated: Tue 29 Dec, 15:45 (Lagos time)_
+_Last updated: Tue 29 Dec, 16:02 (Lagos time)_
 
 ✅ posted · ❌ failed · ⏳ waiting · ⏭️ skipped (account not switched on)
 
-## Coming up (57)
+## Coming up (56)
 | When (Lagos) | Post | Accounts | File |
 |---|---|---|---|
-| Tue 29 Dec, 16:00 | WAEC English: Between You and I or Between You and Me? | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-29-1600-bet-e29-pronoun.json` |
 | Tue 29 Dec, 18:00 | BECE Maths: LCM of 4 and 6 Is NOT 24 | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-29-1800-bet-m29-lcm.json` |
 | Tue 29 Dec, 18:00 | The Sunlight You See Is 8 Minutes Old ☀️ #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2026-12-29-1800-dyk-sunlight-8-minutes-old.json` |
 | Tue 29 Dec, 20:00 | BECE Computer Studies: Is a Flash Drive an Input Device? | ⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-29-2000-bet-d29-flash.json` |
@@ -75,6 +74,7 @@ Open the file in `done/` to read the error.
 ## Recently finished
 | When (Lagos) | Post | Accounts | File |
 |---|---|---|---|
+| Tue 29 Dec, 16:00 | WAEC English: Between You and I or Between You and Me? | [✅ bet_youtube](https://youtube.com/shorts/ilsxpKFjQG0)<br>[✅ bet_instagram](https://www.instagram.com/reel/DhiWaxSgIdf/)<br>✅ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/1901437427534957) | `2026-12-29-1600-bet-e29-pronoun.json` |
 | Tue 29 Dec, 12:00 | WAEC Chemistry: Is Ice Melting a Chemical Change? | [✅ bet_instagram](https://www.instagram.com/reel/Dhh6-AeorqN/)<br>✅ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/1568804365298948) | `2026-12-29-1200-bet-c29-ice.json` |
 | Mon 28 Dec, 20:00 | WAEC Economics: Opportunity Cost — the Book or the Shoes? | [✅ bet_instagram](https://www.instagram.com/reel/DhgNLfppnjN/)<br>✅ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/1695702355292407) | `2026-12-28-2000-bet-e28-oppcost.json` |
 | Mon 28 Dec, 18:00 | BECE Maths: Round 3,650 to the Nearest Hundred — 3,600 or 3, | [✅ bet_youtube](https://youtube.com/shorts/_YoBVlqI8RA)<br>[✅ bet_instagram](https://www.instagram.com/reel/Dhf_bSdhdtP/)<br>✅ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/2416813932059492) | `2026-12-28-1800-bet-m28-round.json` |
@@ -104,4 +104,3 @@ Open the file in `done/` to read the error.
 | Tue 22 Dec, 16:00 | WAEC English: Neither…Nor — Is or Are? The Concord Trap | [✅ bet_youtube](https://youtube.com/shorts/Yytt1xOdJKU)<br>[✅ bet_instagram](https://www.instagram.com/reel/DhQU6K8irSr/)<br>✅ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/1212845168095926) | `2026-12-22-1600-bet-e22-concord.json` |
 | Tue 22 Dec, 12:00 | Free BECE, WAEC & JAMB Practice: Watch the Lesson, Then Test | [✅ bet_youtube](https://youtube.com/shorts/TfjBraPbYcA) | `2026-12-22-1200-bet-edupasscbt-demo-yt.json` |
 | Mon 21 Dec, 21:10 | Free BECE, WAEC & JAMB Practice: Watch the Lesson, Then Test | [✅ bet_instagram](https://www.instagram.com/reel/DhOUIl1CJID/)<br>✅ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/2484726168729707) | `2026-12-21-2110-bet-edupasscbt-demo.json` |
-| Mon 21 Dec, 18:00 | BECE Maths: 0.596 to 2 Decimal Places — 0.6 or 0.60? | [✅ bet_youtube](https://youtube.com/shorts/N6QBmXPWrWs)<br>[✅ bet_instagram](https://www.instagram.com/reel/DhN9894HCBR/)<br>✅ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/1162729930082999) | `2026-12-21-1800-bet-m21-dp.json` |
