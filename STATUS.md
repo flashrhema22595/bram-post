@@ -1,13 +1,12 @@
 # BramPost status
 
-_Last updated: Wed 30 Dec, 15:45 (Lagos time)_
+_Last updated: Wed 30 Dec, 16:00 (Lagos time)_
 
 ✅ posted · ❌ failed · ⏳ waiting · ⏭️ skipped (account not switched on)
 
-## Coming up (52)
+## Coming up (51)
 | When (Lagos) | Post | Accounts | File |
 |---|---|---|---|
-| Wed 30 Dec, 16:00 | WAEC Biology: Living Things (MRS GREN) — the Excretion vs Eg | ⏳ bet_youtube<br>⏳ bet_facebook | `2026-12-30-1600-bet-living-and-non-living.json` |
 | Wed 30 Dec, 18:00 | BECE Maths: Is 36 = 4 × 9 in Prime Factors? The Factor Tree  | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-30-1800-bet-m30-primefact.json` |
 | Wed 30 Dec, 18:00 | Why Do We Get Goosebumps? #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2026-12-30-1800-dyk-why-goosebumps.json` |
 | Wed 30 Dec, 20:00 | BECE English: Their or They're? | ⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-30-2000-bet-e30-theyre.json` |
@@ -70,6 +69,7 @@ Open the file in `done/` to read the error.
 ## Recently finished
 | When (Lagos) | Post | Accounts | File |
 |---|---|---|---|
+| Wed 30 Dec, 16:00 | WAEC Biology: Living Things (MRS GREN) — the Excretion vs Eg | [✅ bet_youtube](https://youtube.com/shorts/MZM64SQmN2g)<br>[✅ bet_facebook](https://www.facebook.com/1117369528126098/videos/1177161288459003) | `2026-12-30-1600-bet-living-and-non-living.json` |
 | Wed 30 Dec, 12:00 | WAEC Biology: A Car Moves and Uses Fuel — Is It Living? | [✅ bet_instagram](https://www.instagram.com/reel/DhkfvMVHLeL/)<br>✅ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/1219990400560193) | `2026-12-30-1200-bet-b30-car.json` |
 | Tue 29 Dec, 20:00 | BECE Computer Studies: Is a Flash Drive an Input Device? | [✅ bet_instagram](https://www.instagram.com/reel/Dhix8K3wXc7/)<br>✅ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/1898738997985803) | `2026-12-29-2000-bet-d29-flash.json` |
 | Tue 29 Dec, 18:00 | BECE Maths: LCM of 4 and 6 Is NOT 24 | [✅ bet_youtube](https://youtube.com/shorts/YaH9ZEnVeTI)<br>[✅ bet_instagram](https://www.instagram.com/reel/DhikK4xRhj0/)<br>✅ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/1528225825851944) | `2026-12-29-1800-bet-m29-lcm.json` |
@@ -99,4 +99,3 @@ Open the file in `done/` to read the error.
 | Wed 23 Dec, 18:00 | BECE Maths: 8 ÷ 2 × 4 = ? The BODMAS Trap | [✅ bet_youtube](https://youtube.com/shorts/Ysupg1YEJG8)<br>[✅ bet_instagram](https://www.instagram.com/reel/DhTHduBR6vM/)<br>✅ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/1156865823919129) | `2026-12-23-1800-bet-m23-bodmas.json` |
 | Wed 23 Dec, 18:00 | Octopuses Have 3 Hearts and Blue Blood 🐙 #shorts | [✅ dyk_youtube](https://youtube.com/shorts/QUKL4gaVe5E)<br>✅ dyk_tiktok | `2026-12-23-1800-dyk-octopus-three-hearts.json` |
 | Wed 23 Dec, 16:00 | WAEC Physics: Measuring Length & the Parallax Error That Cos | [✅ bet_youtube](https://youtube.com/shorts/5yW2vhd3V5I)<br>[✅ bet_facebook](https://www.facebook.com/1117369528126098/videos/1226139573404839) | `2026-12-23-1600-bet-what-is-physics.json` |
-| Tue 22 Dec, 18:00 | BECE Maths: 48,962 to 3 Significant Figures — Not 490! | [✅ bet_youtube](https://youtube.com/shorts/8h9b-SNdOKg)<br>[✅ bet_instagram](https://www.instagram.com/reel/DhQio6jA9Xe/)<br>✅ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/1522488949844826) | `2026-12-22-1800-bet-m22-sf.json` |

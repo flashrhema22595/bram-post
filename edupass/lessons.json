@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T17:03:28.752Z",
+  "generated_at": "2026-12-30T15:00:48.200Z",
   "lessons": {
     "MTH-WHOLE-PLACEVALUE": [
       {
@@ -345,6 +345,15 @@
         "youtube_id": "YaH9ZEnVeTI",
         "url": "https://youtube.com/shorts/YaH9ZEnVeTI",
         "posted_at": "2026-12-29T17:00:47.336Z"
+      }
+    ],
+    "BIO-LIVING-CHARACTERISTICS": [
+      {
+        "title": "WAEC Biology: Living Things (MRS GREN) — the Excretion vs Egestion Trap",
+        "kind": "lesson",
+        "youtube_id": "MZM64SQmN2g",
+        "url": "https://www.youtube.com/watch?v=MZM64SQmN2g",
+        "posted_at": "2026-12-30T15:00:42.685Z"
       }
     ]
   }

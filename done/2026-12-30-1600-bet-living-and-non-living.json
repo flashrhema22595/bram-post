@@ -12,5 +12,21 @@
   "targets": [
     "bet_youtube",
     "bet_facebook"
-  ]
+  ],
+  "status": {
+    "bet_youtube": {
+      "state": "posted",
+      "attempts": 1,
+      "posted_at": "2026-12-30T15:00:42.685Z",
+      "id": "MZM64SQmN2g",
+      "url": "https://youtube.com/shorts/MZM64SQmN2g"
+    },
+    "bet_facebook": {
+      "state": "posted",
+      "attempts": 1,
+      "posted_at": "2026-12-30T15:00:48.162Z",
+      "id": "1177161288459003",
+      "url": "https://www.facebook.com/1117369528126098/videos/1177161288459003"
+    }
+  }
 }
