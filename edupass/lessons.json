@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T15:00:48.200Z",
+  "generated_at": "2026-12-30T17:02:56.373Z",
   "lessons": {
     "MTH-WHOLE-PLACEVALUE": [
       {
@@ -354,6 +354,15 @@
         "youtube_id": "MZM64SQmN2g",
         "url": "https://www.youtube.com/watch?v=MZM64SQmN2g",
         "posted_at": "2026-12-30T15:00:42.685Z"
+      }
+    ],
+    "MTH-FACTORS-PRIMEFACT": [
+      {
+        "title": "BECE Maths: Is 36 = 4 × 9 in Prime Factors? The Factor Tree Trap",
+        "kind": "short",
+        "youtube_id": "zbaLW8JAx70",
+        "url": "https://youtube.com/shorts/zbaLW8JAx70",
+        "posted_at": "2026-12-30T17:00:35.982Z"
       }
     ]
   }
