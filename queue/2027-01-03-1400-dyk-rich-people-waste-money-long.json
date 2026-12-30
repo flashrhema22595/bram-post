@@ -1,0 +1,10 @@
+{
+  "publish_at": "2027-01-03T14:00:00+01:00",
+  "video": "media/2027-01-03-rich-people-waste-money-long.mp4",
+  "type": "long",
+  "title": "Do Rich People Really Waste Money? The Mathematics of Spending",
+  "caption": "Do rich people really waste money? A ₦5 million watch can be two weeks of income for one person and almost a year and a half for another. In this video: the Money Regeneration Rule, a simple framework (not an official law of economics) for judging spending by more than the price tag.\n\n0:00 Intro\n0:18 The price tag trap\n0:33 Step 1: Recovery time (T = E ÷ S)\n0:56 Step 2: Reliability (T = E ÷ (S × Q))\n1:26 Step 3: Two people, same watch\n2:02 Step 4: Is it waste? (Waste = (C + O) − V)\n2:43 Step 5: The weight of waste\n3:09 3 traps\n3:31 The real lesson\n3:57 Your turn\n\nFormulas:\n• Recovery time: T = E ÷ (S × Q) — E = amount spent, S = average monthly surplus, Q = reliability estimate (0–1)\n• Waste: W = (C + O) − V — C = cost, O = what the money could have earned elsewhere, V = all value received\n• Weight of waste: W ÷ (S × Q) — months of reliable income\n\nNote: Q and V are estimates; enjoyment is personal. This is a way to think clearly, not an exact measurement.\n\nSomeone earns ₦50m a month, spends ₦30m on luxury and saves ₦20m. Wasteful or successful? Tell me in the comments 👇\n\nGraphics: Twemoji (CC-BY 4.0). Voice: AI narration.\n\n#money #personalfinance #wealth #maths #didyouknow",
+  "targets": [
+    "dyk_youtube"
+  ]
+}
