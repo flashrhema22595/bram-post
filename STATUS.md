@@ -1,10 +1,10 @@
 # BramPost status
 
-_Last updated: Wed 30 Dec, 21:00 (Lagos time)_
+_Last updated: Wed 30 Dec, 21:15 (Lagos time)_
 
 ✅ posted · ❌ failed · ⏳ waiting · ⏭️ skipped (account not switched on)
 
-## Coming up (48)
+## Coming up (50)
 | When (Lagos) | Post | Accounts | File |
 |---|---|---|---|
 | Thu 31 Dec, 12:00 | WAEC Chemistry: How to Get Salt Back From Salt Water | ⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-31-1200-bet-c31-salt.json` |
@@ -19,9 +19,10 @@ _Last updated: Wed 30 Dec, 21:00 (Lagos time)_
 | Fri 1 Jan, 20:00 | BECE English: Taller or Tallest? | ⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2027-01-01-2000-bet-e01-taller.json` |
 | Sat 2 Jan, 18:00 | Maths Shortcut: 34 × 11 in 3 Seconds (Long Way vs Shortcut) | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2027-01-02-1800-bet-m02-x11.json` |
 | Sat 2 Jan, 18:00 | Why Does Ice Float? (It Shouldn't) #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2027-01-02-1800-dyk-why-ice-floats.json` |
+| Sun 3 Jan, 14:00 | Do Rich People Really Waste Money? The Mathematics of Spendi | ⏳ dyk_youtube | `2027-01-03-1400-dyk-rich-people-waste-money-long.json` |
 | Sun 3 Jan, 18:00 | The Footprints on the Moon Are Still There 👣 #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2027-01-03-1800-dyk-moon-footprints.json` |
 | Mon 4 Jan, 16:00 | BECE Maths: Rounding to Decimal Places — Why 12.346 Is NOT 1 | ⏳ bet_youtube<br>⏳ bet_facebook | `2027-01-04-1600-bet-approximation-decimal-places.json` |
-| Mon 4 Jan, 18:00 | What Actually Happens When You Hiccup? #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2027-01-04-1800-dyk-what-hiccups-are.json` |
+| Mon 4 Jan, 18:00 | Stop Saying Rich People Waste Money (Here's the Maths) #shor | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2027-01-04-1800-dyk-rich-people-waste-money.json` |
 | Tue 5 Jan, 18:00 | Saturn Would Float in Water 🪐 #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2027-01-05-1800-dyk-saturn-would-float.json` |
 | Wed 6 Jan, 16:00 | WAEC Chemistry: Lab Safety Rules & the Acid-and-Water Mistak | ⏳ bet_youtube<br>⏳ bet_facebook | `2027-01-06-1600-bet-what-is-chemistry.json` |
 | Wed 6 Jan, 18:00 | How a Microwave Really Heats Your Food #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2027-01-06-1800-dyk-how-microwaves-heat.json` |
@@ -55,6 +56,7 @@ _Last updated: Wed 30 Dec, 21:00 (Lagos time)_
 | Sat 30 Jan, 18:00 | The Biggest Ocean Ever Found Is in Space 💧 #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2027-01-30-1800-dyk-biggest-ocean-space.json` |
 | Sun 31 Jan, 18:00 | There Are More Trees on Earth Than Stars in Our Galaxy 🌳 #s | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2027-01-31-1800-dyk-more-trees-than-stars.json` |
 | Mon 1 Feb, 18:00 | Your Stomach Rebuilds Its Lining Every Few Days #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2027-02-01-1800-dyk-stomach-rebuilds-itself.json` |
+| Tue 2 Feb, 18:00 | What Actually Happens When You Hiccup? #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2027-02-02-1800-dyk-what-hiccups-are.json` |
 
 ## Needs attention (1)
 | When (Lagos) | Post | Accounts | File |
