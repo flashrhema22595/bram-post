@@ -1,6 +1,6 @@
 # BramPost status
 
-_Last updated: Thu 31 Dec, 23:45 (Lagos time)_
+_Last updated: Fri 1 Jan, 00:00 (Lagos time)_
 
 ✅ posted · ❌ failed · ⏳ waiting · ⏭️ skipped (account not switched on)
 
