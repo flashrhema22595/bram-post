@@ -1,13 +1,12 @@
 # BramPost status
 
-_Last updated: Thu 31 Dec, 11:46 (Lagos time)_
+_Last updated: Thu 31 Dec, 12:03 (Lagos time)_
 
 ✅ posted · ❌ failed · ⏳ waiting · ⏭️ skipped (account not switched on)
 
-## Coming up (52)
+## Coming up (51)
 | When (Lagos) | Post | Accounts | File |
 |---|---|---|---|
-| Thu 31 Dec, 12:00 | WAEC Chemistry: How to Get Salt Back From Salt Water | ⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-31-1200-bet-c31-salt.json` |
 | Thu 31 Dec, 16:00 | WAEC Biology: Which One Is NOT an Insect? (Odd One Out) | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-31-1600-bet-b31-insect.json` |
 | Thu 31 Dec, 18:00 | BECE Maths: −3 − 5 = ? The Negative Numbers Trap | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2026-12-31-1800-bet-m31-directed.json` |
 | Thu 31 Dec, 18:00 | Lightning Is Hotter Than the Sun's Surface ⚡ #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2026-12-31-1800-dyk-lightning-hotter-than-sun.json` |
@@ -70,6 +69,7 @@ Open the file in `done/` to read the error.
 ## Recently finished
 | When (Lagos) | Post | Accounts | File |
 |---|---|---|---|
+| Thu 31 Dec, 12:00 | WAEC Chemistry: How to Get Salt Back From Salt Water | [✅ bet_instagram](https://www.instagram.com/reel/DhnElfpS-RD/)<br>✅ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/972664709173960) | `2026-12-31-1200-bet-c31-salt.json` |
 | Wed 30 Dec, 20:00 | BECE English: Their or They're? | [✅ bet_instagram](https://www.instagram.com/reel/DhlWywhqK9W/)<br>✅ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/2957214111345133) | `2026-12-30-2000-bet-e30-theyre.json` |
 | Wed 30 Dec, 18:00 | BECE Maths: Is 36 = 4 × 9 in Prime Factors? The Factor Tree  | [✅ bet_youtube](https://youtube.com/shorts/zbaLW8JAx70)<br>[✅ bet_instagram](https://www.instagram.com/reel/DhlI_6FhOZB/)<br>✅ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/1936271524409887) | `2026-12-30-1800-bet-m30-primefact.json` |
 | Wed 30 Dec, 18:00 | Why Do We Get Goosebumps? #shorts | [✅ dyk_youtube](https://youtube.com/shorts/gTb64lG3CdE)<br>✅ dyk_tiktok | `2026-12-30-1800-dyk-why-goosebumps.json` |
@@ -99,4 +99,3 @@ Open the file in `done/` to read the error.
 | Thu 24 Dec, 18:00 | BECE Maths: 2/3 × 3/5 — Don't Cross-Multiply! | [✅ bet_youtube](https://youtube.com/shorts/Qr-COAPDEUM)<br>[✅ bet_instagram](https://www.instagram.com/reel/DhVsO18IZpv/)<br>✅ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/1310608027938744) | `2026-12-24-1800-bet-m24-frac.json` |
 | Thu 24 Dec, 18:00 | Why Honey Almost Never Goes Bad 🍯 #shorts | [✅ dyk_youtube](https://youtube.com/shorts/0oP29u-YpWw)<br>✅ dyk_tiktok | `2026-12-24-1800-dyk-honey-never-goes-bad.json` |
 | Thu 24 Dec, 16:00 | BECE Computer Studies: Is a Scanner Input or Output? | [✅ bet_youtube](https://youtube.com/shorts/pUU9EuSPJ00)<br>[✅ bet_instagram](https://www.instagram.com/reel/DhVeg3Wx6kS/)<br>✅ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/1673615951181126) | `2026-12-24-1600-bet-c24-output.json` |
-| Thu 24 Dec, 15:20 | BECE Maths: 25% Discount on 2,000 — 1,975 or 1,500? | [✅ bet_instagram](https://www.instagram.com/reel/DhVbD9HBvyj/)<br>✅ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/2732202597237900) | `2026-12-24-1520-bet-m24-discount.json` |
