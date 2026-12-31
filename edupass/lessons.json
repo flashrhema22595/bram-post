@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T15:02:55.785Z",
+  "generated_at": "2026-12-31T17:03:41.584Z",
   "lessons": {
     "MTH-WHOLE-PLACEVALUE": [
       {
@@ -372,6 +372,15 @@
         "youtube_id": "KGKlzMTo040",
         "url": "https://youtube.com/shorts/KGKlzMTo040",
         "posted_at": "2026-12-31T15:00:53.675Z"
+      }
+    ],
+    "MTH-DIRECTED": [
+      {
+        "title": "BECE Maths: −3 − 5 = ? The Negative Numbers Trap",
+        "kind": "short",
+        "youtube_id": "_zh8jSMB7uk",
+        "url": "https://youtube.com/shorts/_zh8jSMB7uk",
+        "posted_at": "2026-12-31T17:01:31.240Z"
       }
     ]
   }
