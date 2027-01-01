@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T17:03:41.584Z",
+  "generated_at": "2027-01-01T15:01:01.452Z",
   "lessons": {
     "MTH-WHOLE-PLACEVALUE": [
       {
@@ -381,6 +381,15 @@
         "youtube_id": "_zh8jSMB7uk",
         "url": "https://youtube.com/shorts/_zh8jSMB7uk",
         "posted_at": "2026-12-31T17:01:31.240Z"
+      }
+    ],
+    "DT-MEMORY-STORAGE": [
+      {
+        "title": "JAMB Computer Studies: RAM vs ROM vs Storage — Why Unsaved Work Disappears",
+        "kind": "lesson",
+        "youtube_id": "xCfnfyexO9c",
+        "url": "https://www.youtube.com/watch?v=xCfnfyexO9c",
+        "posted_at": "2027-01-01T15:00:56.358Z"
       }
     ]
   }
