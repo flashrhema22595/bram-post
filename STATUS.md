@@ -1,13 +1,12 @@
 # BramPost status
 
-_Last updated: Fri 1 Jan, 19:45 (Lagos time)_
+_Last updated: Fri 1 Jan, 20:02 (Lagos time)_
 
 ✅ posted · ❌ failed · ⏳ waiting · ⏭️ skipped (account not switched on)
 
-## Coming up (43)
+## Coming up (42)
 | When (Lagos) | Post | Accounts | File |
 |---|---|---|---|
-| Fri 1 Jan, 20:00 | BECE English: Taller or Tallest? | ⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2027-01-01-2000-bet-e01-taller.json` |
 | Sat 2 Jan, 18:00 | Maths Shortcut: 34 × 11 in 3 Seconds (Long Way vs Shortcut) | ⏳ bet_youtube<br>⏳ bet_instagram<br>⏳ bet_tiktok<br>⏳ bet_facebook | `2027-01-02-1800-bet-m02-x11.json` |
 | Sat 2 Jan, 18:00 | Why Does Ice Float? (It Shouldn't) #shorts | ⏳ dyk_youtube<br>⏳ dyk_tiktok | `2027-01-02-1800-dyk-why-ice-floats.json` |
 | Sun 3 Jan, 14:00 | Your Money Is a Bucket of Water (The Simplest Money Lesson) | ⏳ dyk_youtube | `2027-01-03-1400-dyk-money-bucket-long.json` |
@@ -61,6 +60,7 @@ Open the file in `done/` to read the error.
 ## Recently finished
 | When (Lagos) | Post | Accounts | File |
 |---|---|---|---|
+| Fri 1 Jan, 20:00 | BECE English: Taller or Tallest? | [✅ bet_instagram](https://www.instagram.com/reel/DhqgXm6poSB/)<br>✅ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/1450419150212354) | `2027-01-01-2000-bet-e01-taller.json` |
 | Fri 1 Jan, 18:00 | BECE Maths: √(16 + 9) Is NOT 7 | [✅ bet_youtube](https://youtube.com/shorts/zzTHBeeSv2w)<br>[✅ bet_instagram](https://www.instagram.com/reel/DhqSkKbujmE/)<br>✅ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/1188666230410372) | `2027-01-01-1800-bet-m01-sqrt.json` |
 | Fri 1 Jan, 18:00 | Your Phone vs the Computer That Landed on the Moon 🚀 #short | [✅ dyk_youtube](https://youtube.com/shorts/2bGfFCvhl7g)<br>✅ dyk_tiktok | `2027-01-01-1800-dyk-phone-vs-apollo.json` |
 | Fri 1 Jan, 16:00 | JAMB Computer Studies: RAM vs ROM vs Storage — Why Unsaved W | [✅ bet_youtube](https://youtube.com/shorts/xCfnfyexO9c)<br>[✅ bet_facebook](https://www.facebook.com/1117369528126098/videos/1884804119336635) | `2027-01-01-1600-bet-memory-vs-storage.json` |
@@ -90,4 +90,3 @@ Open the file in `done/` to read the error.
 | Sun 27 Dec, 16:00 | BECE Maths: 14 Whole Numbers & Roman Numerals Questions Solv | [✅ bet_youtube](https://youtube.com/shorts/3xgNaOl_Ouo)<br>[✅ bet_facebook](https://www.facebook.com/1117369528126098/videos/1520971573237469) | `2026-12-27-1600-bet-exam-sunday-whole-numbers.json` |
 | Sat 26 Dec, 18:00 | BECE Maths: Is 1 a Prime Number? The Prime Trap | [✅ bet_youtube](https://youtube.com/shorts/l-Helnt0Ttw)<br>[✅ bet_instagram](https://www.instagram.com/reel/Dha1yWlMA7f/)<br>✅ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/1155475487495394) | `2026-12-26-1800-bet-m26-prime.json` |
 | Sat 26 Dec, 18:00 | Why Is It Called Boxing Day? (It's Not About Boxing!) 🎁 #sh | [✅ dyk_youtube](https://youtube.com/shorts/iGwyU4xmcUU)<br>✅ dyk_tiktok | `2026-12-26-1800-dyk-why-boxing-day.json` |
-| Sat 26 Dec, 16:00 | WAEC Physics: Is a Metal Spoon Colder Than a Wooden Spoon? | [✅ bet_youtube](https://youtube.com/shorts/wot9O73VdVo)<br>[✅ bet_instagram](https://www.instagram.com/reel/DhaoCKRsLtS/)<br>✅ bet_tiktok<br>[✅ bet_facebook](https://www.facebook.com/reel/1591320089475531) | `2026-12-26-1600-bet-h26-spoon.json` |
