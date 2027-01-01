@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T15:01:01.452Z",
+  "generated_at": "2027-01-01T17:02:36.082Z",
   "lessons": {
     "MTH-WHOLE-PLACEVALUE": [
       {
@@ -390,6 +390,15 @@
         "youtube_id": "xCfnfyexO9c",
         "url": "https://www.youtube.com/watch?v=xCfnfyexO9c",
         "posted_at": "2027-01-01T15:00:56.358Z"
+      }
+    ],
+    "MTH-SQUARES": [
+      {
+        "title": "BECE Maths: √(16 + 9) Is NOT 7",
+        "kind": "short",
+        "youtube_id": "zzTHBeeSv2w",
+        "url": "https://youtube.com/shorts/zzTHBeeSv2w",
+        "posted_at": "2027-01-01T17:00:45.714Z"
       }
     ]
   }
