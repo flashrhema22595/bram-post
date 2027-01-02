@@ -9,5 +9,22 @@
   "targets": [
     "dyk_youtube",
     "dyk_tiktok"
-  ]
+  ],
+  "status": {
+    "dyk_youtube": {
+      "state": "posted",
+      "attempts": 1,
+      "posted_at": "2027-01-02T17:03:15.349Z",
+      "id": "y1ykuXwrTqo",
+      "url": "https://youtube.com/shorts/y1ykuXwrTqo"
+    },
+    "dyk_tiktok": {
+      "state": "posted",
+      "attempts": 1,
+      "posted_at": "2027-01-02T17:03:34.062Z",
+      "id": "v_inbox_file~v2.7726256999536789518",
+      "url": null,
+      "note": "Draft in the TikTok inbox of \"Did You Know Daily\" — open TikTok and tap the notification to post"
+    }
+  }
 }
